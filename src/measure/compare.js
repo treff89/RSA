@@ -9,7 +9,7 @@
 //   4. glenoid height on both, no calibration           → percent of glenoid height
 // otherwise distances are not compared. Angles and Schippers' ratios need no scale.
 import { angleAt, signedDistToLine } from './geom.js';
-import { bandFor } from './core.js';
+import { bandFor, normOf } from './core.js';
 import { C, sub, dot, unit, dist, lateral, supInf, tiltVsFossa, hara, shara, humeralLine, varusAngle, shaftAxis } from './protocols/xray-common.js';
 import { schippers } from './protocols/pyc-ap.js';
 import { neutralise, SHARA_NEUTRAL } from './neutral.js';
@@ -314,7 +314,7 @@ function keyResults(byId, c, type, scale) {
     const m = (c.protocol.metrics || []).find((x) => x.id === id);
     if (!m || !Number.isFinite(v)) return null;
     const b = bandFor(m.bands, v);
-    return b ? { status: b.status, tag: b.tag || '', target: m.target || '', norm: m.norm || null } : null;
+    return b ? { status: b.status, tag: b.tag || '', target: m.target || '', norm: normOf(m, c.ctx) } : null;
   };
   const card = (id, title, angleId, distId, word) => {
     const a = byId[angleId], d = byId[distId];

@@ -290,17 +290,38 @@ test('population reference range grades metrics with no cut-off and adds a z-sco
   assert.match(n.text, /Outside the range of 95%/);
 });
 
-test('training: adapt() moves a learned landmark towards reader corrections, weighted', async () => {
+test('training: adapt() moves a learned landmark towards reader corrections, the corpus counting as a few films', async () => {
   const { adapt } = await import('../../src/detect/learned.js');
-  const model = { landmarks: { acr: { frame: 'scap', method: 'prior', q: [0, 0], sd: [0.2, 0.2], n: 9 }, gts: { frame: 'hum', method: 'heuristic', q: [1, 1], sd: [0.2, 0.2] } }, lines: {} };
-  const rec = [{ type: 'reverse', id: 'acr', frame: 'scap', q: [1, 2] }, { type: 'hemi', id: 'acr', frame: 'scap', q: [9, 9] }, { type: 'reverse', id: 'gts', frame: 'hum', q: [2, 2] }];
-  const a = adapt(model, rec, 'reverse', 3);
-  assert.deepEqual(a.landmarks.acr.q, [0.25, 0.5]);            // (9·0 + 3·1) / 12, (9·0 + 3·2) / 12
+  const model = { landmarks: { acr: { frame: 'scap', method: 'prior', q: [0, 0], sd: [0.2, 0.2], n: 90 }, gts: { frame: 'hum', method: 'heuristic', q: [1, 1], sd: [0.2, 0.2] } }, lines: {} };
+  const rec = [{ type: 'reverse', id: 'acr', frame: 'scap', q: [1, 2], t: 1 }, { type: 'reverse', id: 'acr', frame: 'scap', q: [1, 2], t: 1 }, { type: 'hemi', id: 'acr', frame: 'scap', q: [9, 9] }, { type: 'reverse', id: 'gts', frame: 'hum', q: [2, 2] }];
+  const a = adapt(model, rec, 'reverse', { prior: 3 });
+  assert.deepEqual(a.landmarks.acr.q, [0.25, 0.5]);            // (3·0 + 1) / 4, (3·0 + 2) / 4: the repeated record counts once
+  assert.equal(a.landmarks.acr.adapted, 1);
+  assert.ok(a.landmarks.acr.sd[1] >= 0.75);                     // the search still reaches the corrected position
   assert.equal(a.landmarks.gts.method, 'heuristic');            // fewer than three corrections: left alone
   assert.deepEqual(model.landmarks.acr.q, [0, 0]);              // input untouched
-  const b = adapt(model, [1, 2, 3].map(() => ({ type: 'reverse', id: 'gts', frame: 'hum', q: [2, 3] })), 'reverse');
+  const b = adapt(model, [1, 2, 3].map((t) => ({ type: 'reverse', id: 'gts', frame: 'hum', q: [2, 3], t })), 'reverse');
   assert.equal(b.landmarks.gts.method, 'prior');
   assert.deepEqual(b.landmarks.gts.q, [2, 3]);
+});
+
+test('training: corrected patches are kept as examples and found again on the same image', async () => {
+  const { adapt, frames, patch, placeLearned, toFrame, DEFAULT_PATCH } = await import('../../src/detect/learned.js');
+  // a textured synthetic image; a landmark the model only knows by position
+  const w = 400, h = 400, data = new Float32Array(w * h);
+  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) data[y * w + x] = 100 + 60 * Math.sin(x / 7) * Math.cos(y / 11) + 40 * Math.sin((x + 2 * y) / 23) + ((x * 7919 + y * 104729) % 97) / 5;
+  const g = { width: w, height: h, data };
+  const F = frames({ centre: [200, 200], r: 40, stem: { a: [230, 260], b: [250, 390] } }, 1);
+  const model = { landmarks: { gtl: { frame: 'hum', method: 'prior', q: [1, 0.7], sd: [0.37, 0.55], n: 100 } }, lines: {} };
+  const truth = [1.5, 1.05];
+  const p = Array.from(patch(g, F.hum, truth, DEFAULT_PATCH.N, DEFAULT_PATCH.half));
+  const m = adapt(model, [{ type: 'reverse', id: 'gtl', frame: 'hum', q: truth, patch: p, t: 1 }], 'reverse');
+  assert.equal(m.landmarks.gtl.method, 'template');
+  assert.equal(m.landmarks.gtl.exemplars.length, 1);
+  const est = placeLearned(g, F, m).gtl;
+  const q = toFrame(F.hum, [est.x, est.y]);
+  assert.ok(Math.hypot(q[0] - truth[0], q[1] - truth[1]) < 0.05, `found at ${q}`);
+  assert.ok(est.confidence > 0.5);
 });
 
 test('training: build-time merge validates records and lists what it merged', async () => {
@@ -310,9 +331,23 @@ test('training: build-time merge validates records and lists what it merged', as
   assert.equal(recs.length, 1);
   assert.deepEqual(validRecords({ kind: 'other', records: [good] }), []);
   const model = { version: 1, types: { reverse: { landmarks: { acr: { frame: 'scap', method: 'prior', q: [0, 0], sd: [0.2, 0.2], n: 9 } }, lines: {} } } };
-  const m = mergeModel(model, recs);
+  const m = mergeModel(model, [...recs, ...recs], { prior: 3 });
   assert.deepEqual(m.types.reverse.landmarks.acr.q, [0.25, 0.5]);
   assert.equal(m.types.reverse.landmarks.acr.adapted, undefined);
   assert.deepEqual(m.merged, ['reverse:acr:5']);
   assert.equal(mergeModel(model, []), model);
+});
+
+test('reverse: mDSA at the superior glenoid tubercle, and the LSA reference follows the chosen humeral design', async () => {
+  const { evaluate } = await import('../../src/measure/core.js');
+  const P = (await import('../../src/measure/protocols/rsa-ap.js')).default;
+  const L = { sgt: { x: 0, y: 0 }, acr: { x: 10, y: -10 }, hoc: { x: 0, y: 10 }, gtl: { x: 20, y: 12 } };
+  const get = (findings) => Object.fromEntries(evaluate(P, { L, state: {}, mm: 0.2, findings }).map((r) => [r.id, r]));
+  const r = get({});
+  near(r.mdsa.value, 135, 1e-9);                                   // 45° above the horizontal + 90° below
+  assert.equal(r.mdsa.norm.src, 'Yanagi 2026');
+  assert.equal(r.lsa.norm.src, 'Sahin 2025');
+  assert.equal(get({ design: 'onlay' }).lsa.norm.mean, 79);
+  assert.equal(get({ design: 'inlay' }).lsa.norm.mean, 85);
+  assert.match(get({ design: 'inlay' }).lsa.normText, /Yanagi 2026 \(inlay\)/);
 });

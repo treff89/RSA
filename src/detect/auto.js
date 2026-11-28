@@ -1010,7 +1010,39 @@ function reverseLandmarks(P, M, g, stem, L) {
   if (iu !== null && uy0 - iu > out.acr.y - 0.2 * R) out.acu = pt([ux, uy0 - iu], BONY);
   else out.acu = pt([ux, out.acr.y + 0.3 * R], PRIOR);
   if (stem) stemLandmarks(P, M, stem, out);
+  out.hoc = humeralCutMedial(P, M, g, stem, L);
   return out;
+}
+
+/**
+ * Medial end of the humeral osteotomy (the far point of the modified distalisation shoulder angle, Yanagi 2026): the
+ * most medial point of the humeral component's metal, measured square to the stem, near the top of the stem. The
+ * glenosphere and anything on the glenoid side of its back face (baseplate, screws) are left out. Without a stem or
+ * metal there, a proportion of the glenosphere radius below and medial to the stem's top.
+ */
+function humeralCutMedial(P, M, g, stem, L) {
+  const C = [g.cx, g.cy], R = g.r;
+  if (!stem) return pt([C[0] - L * 0.2 * R, C[1] + 1.25 * R], PRIOR);
+  const { w, h } = P, d = stem.d;
+  let md = stem.n;
+  if (md[0] * L > 0) md = [-md[0], -md[1]];                             // square to the stem, towards the glenoid
+  const fa = g.face.a, fb = g.face.b, fn = [fb[1] - fa[1], fa[0] - fb[0]], fl = Math.hypot(fn[0], fn[1]) || 1;
+  const latOfFace = (x, y) => (((x - fa[0]) * fn[0] + (y - fa[1]) * fn[1]) / fl) * Math.sign(fn[0] * L || 1);
+  const inStem = M.stemMask || null;
+  let best = null, bv = -Infinity;
+  const x0 = Math.max(0, Math.floor(C[0] - 3 * R)), x1 = Math.min(w - 1, Math.ceil(C[0] + 3 * R));
+  const y0 = Math.max(0, Math.floor(C[1] - 0.5 * R)), y1 = Math.min(h - 1, Math.ceil(C[1] + 3 * R));
+  for (let y = y0; y <= y1; y++) for (let x = x0; x <= x1; x++) {
+    const i = y * w + x;
+    if (!M.mask[i] || (inStem && !inStem(i))) continue;
+    if (Math.hypot(x - C[0], y - C[1]) < 1.08 * R || latOfFace(x, y) < 0.05 * R) continue;
+    const s = (x - stem.prox[0]) * d[0] + (y - stem.prox[1]) * d[1];        // along the stem, up from its top
+    if (s < -1.0 * R || s > 1.2 * R) continue;
+    const v = (x - stem.prox[0]) * md[0] + (y - stem.prox[1]) * md[1];
+    if (v > bv) { bv = v; best = [x, y]; }
+  }
+  if (best && bv > 0.15 * R) return pt(best, BONY);
+  return pt([stem.prox[0] + md[0] * 0.9 * R - d[0] * 0.4 * R, stem.prox[1] + md[1] * 0.9 * R - d[1] * 0.4 * R], PRIOR);
 }
 
 function headLandmarks(P, M, c, stem, L, isImplant) {

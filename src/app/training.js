@@ -4,7 +4,7 @@
 //
 // A record holds no image and nothing identifying: the landmark, the implant type, its corrected position in the
 // implant's own frame (units of the glenosphere / head radius) and a small normalised appearance patch at that spot.
-import { frames as learnedFrames, toFrame, patch, adapt } from '../detect/learned.js';
+import { frames as learnedFrames, toFrame, patch, adapt, DEFAULT_PATCH } from '../detect/learned.js';
 import MODEL from '../detect/model.json' with { type: 'json' };
 
 const KEY = 'rsa-check-training-v1';
@@ -35,7 +35,8 @@ export function framesFor(kind, values, lateralSign) {
 /** The model for a type with this reader's corrections folded in (the shipped model when there are none). */
 // corrections already folded into the shipped model (committed to training/ and built in) are not counted again
 const MERGED = new Set(MODEL.merged || []);
-const pending = () => T.rec.filter((r) => !MERGED.has(`${r.type}:${r.id}:${r.t}`));
+const keyOf = (r) => `${r.type}:${r.id}:${r.t}`;
+const pending = () => T.rec.filter((r) => !MERGED.has(keyOf(r)));
 
 export function modelFor(kind) {
   const m = MODEL.types && MODEL.types[kind];
@@ -43,6 +44,9 @@ export function modelFor(kind) {
   if (!m || !rec.length) return m;
   return adapt(m, rec, kind);
 }
+
+/** Reader corrections (from training/) built into the shipped model for a type. */
+export const sharedCount = (kind) => (MODEL.merged || []).filter((k) => k.startsWith(`${kind}:`)).length;
 
 /** How many of the saved corrections are already in the shipped model. */
 export const inShipped = () => T.rec.length - pending().length;
@@ -66,8 +70,10 @@ export function record(film, kind, id, pt, values, lateralSign, image) {
   if (!Fr) return false;
   const q = toFrame(Fr, [pt.x, pt.y]).map((v) => Math.round(v * 1000) / 1000);
   let p = null;
-  if (m.patch && image) {
-    const v = patch({ width: image.width, height: image.height, data: image.data }, Fr, q, m.patch.N, m.patch.half);
+  if (image) {
+    // landmarks the model places by position alone get a patch too: with a few of them they become image-searched
+    const P = m.patch || DEFAULT_PATCH;
+    const v = patch({ width: image.width, height: image.height, data: image.data }, Fr, q, P.N, P.half);
     if (v) p = Array.from(v, (x) => Math.round(x * 1000) / 1000);
   }
   T.rec = T.rec.filter((r) => !(r.film === film && r.id === id));
@@ -88,8 +94,11 @@ export function importText(text) {
   const j = JSON.parse(text);
   if (!j || j.kind !== 'landmark-corrections' || !Array.isArray(j.records)) throw new Error('Not an RSA Check training file.');
   let n = 0;
+  const have = new Set(T.rec.map(keyOf));
   for (const r of j.records) {
     if (!r || typeof r.id !== 'string' || !Array.isArray(r.q) || r.q.length !== 2 || !r.q.every(Number.isFinite)) continue;
+    if (r.t && have.has(keyOf(r))) continue;   // already saved here (export files are cumulative)
+    have.add(keyOf(r));
     T.rec.push({ film: `import-${Date.now()}-${n}`, type: r.type, id: r.id, frame: r.frame, q: r.q, patch: Array.isArray(r.patch) ? r.patch : null, t: r.t || Date.now() });
     n++;
   }

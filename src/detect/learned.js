@@ -123,22 +123,47 @@ export function outlineExtreme(g, F, q0, sd, kind, span) {
 
 /** Template search near the learned position; λ weighs the learned position against appearance. */
 export function templateSearch(g, F, m, opts = {}) {
-  const { N, half } = m.patch;
+  const { N, half } = m.patch || DEFAULT_PATCH;
   const lambda = opts.lambda ?? m.lambda ?? 0.15;
-  const T = m.template;
-  let best = null, bv = -Infinity, bc = 0;
+  const T = m.template, E = (m.exemplars || []).map((e) => e.p).filter((p) => p && p.length === N * N);
+  if (!T && !E.length) return null;
+  let best = null, bv = -Infinity, bc = 0, bx = false;
   const [sx, sy] = m.sd;
-  for (let dx = -2.5 * sx; dx <= 2.5 * sx; dx += 0.04) for (let dy = -2.5 * sy; dy <= 2.5 * sy; dy += 0.04) {
+  const tops = new Array(1 + E.length).fill(null);   // best coarse position per source (template, each example)
+  const at = (dx, dy) => {
     const q = [m.q[0] + dx, m.q[1] + dy];
     const p = patch(g, F, q, N, half);
-    if (!p) continue;
-    let c = 0;
-    for (let t = 0; t < T.length; t++) c += p[t] * T[t];
-    c /= T.length;
-    const v = c - lambda * ((dx / sx) ** 2 + (dy / sy) ** 2) / 2;
-    if (v > bv) { bv = v; best = q; bc = c; }
+    if (!p) return;
+    // An example that matches almost perfectly is the film the reader corrected: where they put it outweighs the
+    // learned position (the penalty fades out between a match of 0.8 and 1). Later examples win ties.
+    const pen = lambda * ((dx / sx) ** 2 + (dy / sy) ** 2) / 2;
+    let c = -Infinity, v = -Infinity, ex = false;
+    if (T) {
+      c = 0; for (let t = 0; t < T.length; t++) c += p[t] * T[t]; c /= T.length; v = c - pen;
+      if (!tops[0] || v > tops[0].v) tops[0] = { v, dx, dy };
+    }
+    for (let i = 0; i < E.length; i++) {
+      const e = E[i];
+      let ce = 0;
+      for (let t = 0; t < e.length; t++) ce += p[t] * e[t];
+      ce /= e.length;
+      const ve = ce - pen * Math.min(1, Math.max(0, (1 - ce) / 0.2));
+      if (!tops[i + 1] || ve > tops[i + 1].v) tops[i + 1] = { v: ve, dx, dy };
+      if (ve >= v) { v = ve; c = ce; ex = true; }
+    }
+    if (v > bv) { bv = v; best = q; bc = c; bx = ex; }
+  };
+  for (let dx = -2.5 * sx; dx <= 2.5 * sx; dx += 0.04) for (let dy = -2.5 * sy; dy <= 2.5 * sy; dy += 0.04) at(dx, dy);
+  if (E.length) {
+    // examples match sharply: refine on a finer grid around each source's best coarse position
+    const seen = new Set();
+    for (const t of tops) {
+      if (!t || seen.has(`${t.dx}:${t.dy}`)) continue;
+      seen.add(`${t.dx}:${t.dy}`);
+      for (let i = -4; i <= 4; i++) for (let j = -4; j <= 4; j++) if (i || j) at(t.dx + i * 0.01, t.dy + j * 0.01);
+    }
   }
-  return best ? { q: best, match: bc } : null;
+  return best ? { q: best, match: bc, exemplar: bx } : null;
 }
 
 /**
@@ -153,9 +178,10 @@ export function placeLearned(g, F, model) {
     const Fr = F[m.frame];
     if (!Fr || m.method === 'heuristic') continue;   // the hand-written estimate did better in testing: keep it
     let q = m.q, conf = 0.3;
-    if (m.method === 'template' && m.template) {
+    if (m.method === 'template' && (m.template || m.exemplars)) {
       const r = templateSearch(g, Fr, m);
-      if (r) { q = r.q; conf = r.match > 0.3 ? 0.45 : 0.35; }
+      // learned from corrected examples only (no corpus template): trust the image only on a clear match
+      if (r && (m.template || r.match > 0.4)) { q = r.q; conf = r.exemplar && r.match > 0.6 ? 0.55 : r.match > 0.3 ? 0.45 : 0.35; }
     } else if (m.method === 'outline') {
       const r = outlineExtreme(g, Fr, m.q, m.sd, m.outline, span);
       if (r) { q = r; conf = 0.45; }
@@ -172,33 +198,53 @@ export function placeLearned(g, F, model) {
 }
 
 /**
- * Training mode: fold a reader's own corrections into a model. records = [{ type, id, frame, q:[x,y], patch? }],
- * q in frame units, patch = the normalised local appearance at the corrected position (see patch()). Each
- * correction counts `weight` times as much as one annotated corpus film. Positions move to the weighted mean,
- * templates to the weighted mean appearance; a landmark the model left to the hand-written estimate becomes a
- * learned one once there are three corrections. Returns a new model; the input is not changed.
+ * Training mode: fold a reader's own corrections into a model. records = [{ type, id, frame, q:[x,y], patch?, t }],
+ * q in frame units, patch = the normalised local appearance at the corrected position (see patch()).
+ *
+ * The reader's films are what the detector has to get right, so their corrections outweigh the annotated corpus:
+ * the corpus counts as `prior` films (default CORPUS_PRIOR) however many it holds. Positions move to the weighted
+ * mean, the averaged appearance to the weighted mean appearance, and every corrected patch is also kept as an
+ * example of its own (the most recent MAX_EXEMPLARS): a film that looks like one the reader corrected finds the
+ * landmark where the reader put it. A landmark the model placed by position alone, or left to the hand-written
+ * estimate, becomes an image-searched one once corrections carry patches (three for a hand-written one).
+ * Repeated records (the same correction in several export files) count once. Returns a new model; the input is
+ * not changed.
  */
-export function adapt(model, records, type, weight = 3) {
+export const DEFAULT_PATCH = { N: 21, half: 0.45 };
+export const CORPUS_PRIOR = 8;
+export const MAX_EXEMPLARS = 16;
+
+export function adapt(model, records, type, { prior = CORPUS_PRIOR } = {}) {
   if (!model || !records || !records.length) return model;
   const out = { ...model, landmarks: { ...model.landmarks } };
-  const by = new Map();
+  const by = new Map(), seen = new Set();
   for (const r of records) {
     if (r.type !== type || !Array.isArray(r.q) || !out.landmarks[r.id] || out.landmarks[r.id].frame !== r.frame) continue;
+    const key = `${r.id}:${r.t}:${r.q}`;
+    if (seen.has(key)) continue;
+    seen.add(key);
     if (!by.has(r.id)) by.set(r.id, []);
     by.get(r.id).push(r);
   }
   for (const [id, rs] of by) {
     const m = out.landmarks[id];
-    const n0 = m.method === 'heuristic' ? 0 : Math.max(1, m.n || 1), w = weight * rs.length, W = n0 + w;
     if (m.method === 'heuristic' && rs.length < 3) continue;
-    const q = [0, 1].map((k) => (n0 * m.q[k] + weight * rs.reduce((s, r) => s + r.q[k], 0)) / W);
-    const nm = { ...m, q, n: (m.n || 0) + rs.length, adapted: rs.length };
-    if (m.method === 'heuristic') nm.method = m.template ? 'template' : 'prior';
-    const ps = rs.filter((r) => Array.isArray(r.patch) && m.template && r.patch.length === m.template.length);
-    if (ps.length && nm.method === 'template') {
-      const wp = weight * ps.length, Wp = n0 + wp;
-      nm.template = m.template.map((t, k) => (n0 * t + weight * ps.reduce((s, r) => s + r.patch[k], 0)) / Wp);
-    }
+    const K = m.method === 'heuristic' ? 0 : Math.min(prior, Math.max(1, m.n || 1)), k = rs.length;
+    const q = [0, 1].map((j) => (K * m.q[j] + rs.reduce((s, r) => s + r.q[j], 0)) / (K + k));
+    // the search must still reach every corrected position from the new centre
+    const sd = [0, 1].map((j) => Math.max(m.sd ? m.sd[j] : 0.15, ...rs.map((r) => Math.abs(r.q[j] - q[j]) / 2)));
+    const nm = { ...m, q, sd, n: (m.n || 0) + k, adapted: k };
+    const P = m.patch || DEFAULT_PATCH, len = P.N * P.N;
+    const ps = rs.filter((r) => Array.isArray(r.patch) && r.patch.length === len);
+    if (ps.length) {
+      const sum = (j) => ps.reduce((s, r) => s + r.patch[j], 0);
+      nm.template = m.template && m.template.length === len
+        ? m.template.map((t, j) => (K * t + sum(j)) / (K + ps.length))
+        : Array.from({ length: len }, (_, j) => sum(j) / ps.length);
+      nm.exemplars = [...(m.exemplars || []), ...ps.map((r) => ({ q: r.q, p: r.patch }))].slice(-MAX_EXEMPLARS);
+      if (!m.patch) nm.patch = DEFAULT_PATCH;
+      if (m.method !== 'template' && (m.method !== 'heuristic' || k >= 3)) { nm.method = 'template'; nm.lambda = m.lambda ?? 0.15; }
+    } else if (m.method === 'heuristic') nm.method = m.template ? 'template' : 'prior';
     out.landmarks[id] = nm;
   }
   return out;

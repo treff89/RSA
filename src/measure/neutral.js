@@ -24,7 +24,7 @@ export const TARGETS = {
 };
 
 /** Landmarks that move with the humerus. */
-export const HUMERAL = new Set(['stem', 'gts', 'gtl', 'canalM', 'canalD', 'stemM', 'stemD', 'dtu', 'hcl', 'shaftD', 'pcA', 'pcB', 'pcC', 'osteo', 'dtO', 'dtI', 'head']);
+export const HUMERAL = new Set(['stem', 'gts', 'gtl', 'hoc', 'canalM', 'canalD', 'stemM', 'stemD', 'dtu', 'hcl', 'shaftD', 'pcA', 'pcB', 'pcC', 'osteo', 'dtO', 'dtI', 'head']);
 
 /** Centre of rotation of an AP protocol's landmark set, or null. */
 export function rotationCentre(protocol, L) {

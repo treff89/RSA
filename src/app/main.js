@@ -23,7 +23,7 @@ const STATUS_COLOR = { good: '#4ecb8f', borderline: '#f2c14e', out: '#ff7b72', i
 const LM_COLOR = { auto: '#4ecb8f', estimated: '#f2c14e', manual: '#6aa9f2' };
 const ACTIVE = '#f0a23b';
 const SHORT = {
-  gs: 'GS', face: 'face', stem: 'stem', sgt: 'SGT', igr: 'IGR', acr: 'ACR', acu: 'ACU', ssf: 'SSF', gts: 'GT top', gtl: 'GT lat',
+  gs: 'GS', face: 'face', stem: 'stem', sgt: 'SGT', igr: 'IGR', acr: 'ACR', acu: 'ACU', ssf: 'SSF', gts: 'GT top', gtl: 'GT lat', hoc: 'cut',
   canalM: 'canal', canalD: 'canal', stemM: '', stemD: '', head: 'head', pcA: '1', pcB: '2', pcC: '3', gmid: 'G mid', osteo: 'osteophyte',
   dtO: 'outer', dtI: 'inner', ga: 'Ant', gp: 'Post', scapAx: 'axis', post: 'post', tri: 'TS', ia: 'IA', gsup: 'Sup', ginf: 'Inf', sgr: 'Sup',
   dtu: 'DT', acLine: 'acromion', hcl: 'shaft', shaftD: 'd', yc: 'Y', pa: 'post', aa: 'ant',
@@ -250,7 +250,8 @@ function assess(item) {
   const p = proto(item);
   const set = lmSet(item);
   const sc = scaleInfo(item, p, set);
-  let ctx = { L: set.values, state: set.state, mm: sc.mm, mmSource: sc.source, dicomMm: sc.dicomMm, nominal: sc.nominal, scaleNote: sc.note || '', lateralSign: item.lateralSign || 1 };
+  if (!item.findings[p.id]) item.findings[p.id] = {};
+  let ctx = { L: set.values, state: set.state, mm: sc.mm, mmSource: sc.source, dicomMm: sc.dicomMm, nominal: sc.nominal, scaleNote: sc.note || '', lateralSign: item.lateralSign || 1, findings: item.findings[p.id] };
   let neutral = null;
   if (state.neutral !== 'off' && item.kind === 'xray' && p.view === 'ap') {
     neutral = neutralise(p, ctx, state.neutral);
@@ -988,8 +989,9 @@ function renderTraining(item, p) {
     ? `Drag a misplaced landmark to where it belongs; the correction is learned. ${n} saved for ${name} films${n ? ', used to place landmarks' : ''}.`
     : n ? `${n} saved corrections for ${name} films are used to place landmarks.` : 'Teach the detector with your own corrections.';
   $('train-export').hidden = $('train-clear').hidden = $('train-repo').hidden = !all;
-  const shipped = training.inShipped();
+  const shipped = training.inShipped(), shared = training.sharedCount(kind);
   if (shipped) $('train-info').textContent += ` ${shipped} of them ${shipped === 1 ? 'is' : 'are'} already built into the shared model.`;
+  else if (shared) $('train-info').textContent += ` The shared model already includes ${shared} reader correction${shared === 1 ? '' : 's'} for ${name} films.`;
 }
 
 function toast(text) {

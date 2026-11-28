@@ -29,6 +29,12 @@ function glenosphereInferiorEdge(ctx) {
 
 const glenoidLine = (ctx) => supInf({ a: ctx.L.sgt, b: ctx.L.igr });
 
+/** The humeral design the reader picked (Findings: onlay / inlay), if any. */
+const design = (ctx) => (ctx && ctx.findings && ctx.findings.design) || '';
+// Yanagi 2026 (one centre, 36-mm lateralised glenospheres, 145° total neck–shaft angle): reference by design
+const LSA_NORM = { onlay: { mean: 79, sd: 7.2, n: 98, src: 'Yanagi 2026 (onlay)' }, inlay: { mean: 85, sd: 9.2, n: 41, src: 'Yanagi 2026 (inlay)' } };
+const MDSA_NORM = { onlay: { mean: 103, sd: 8.4, n: 98, src: 'Yanagi 2026 (onlay)' }, inlay: { mean: 103, sd: 7.7, n: 41, src: 'Yanagi 2026 (inlay)' } };
+
 export default {
   id: 'rsa-ap',
   title: 'Reverse shoulder arthroplasty — AP radiograph',
@@ -53,6 +59,7 @@ export default {
     { id: 'ssf', kind: 'line', label: 'Supraspinatus fossa floor', group: 'Scapula', help: HELP.ssf },
     { id: 'gts', kind: 'point', label: 'Greater tuberosity — top', group: 'Humerus', help: HELP.gts },
     { id: 'gtl', kind: 'point', label: 'Greater tuberosity — lateral', group: 'Humerus', help: HELP.gtl },
+    { id: 'hoc', kind: 'point', label: 'Humeral cut — medial end', group: 'Humerus', optional: true, help: 'Medial end of the humeral osteotomy: where the medial (calcar) cortex meets the humeral component.' },
     { id: 'dtu', kind: 'point', label: 'Deltoid tuberosity — midpoint', group: 'Humerus', optional: true, help: HELP.dtu },
     { id: 'canalM', kind: 'line', label: 'Canal width — metaphysis', group: 'Stem fit', help: HELP.canalM, optional: true },
     { id: 'stemM', kind: 'line', label: 'Stem width — metaphysis', group: 'Stem fit', help: HELP.stemM, optional: true, auto: true },
@@ -65,9 +72,9 @@ export default {
       id: 'lsa', label: 'Lateralisation shoulder angle (LSA)', unit: '°', group: G_LAT,
       needs: ['sgt', 'acr', 'gtl'],
       compute: ({ L }) => angleAt(L.sgt, L.acr, L.gtl),
-      target: '75–95°', norm: { mean: 88.4, sd: 11.8, n: 135, src: 'Sahin 2025' }, gauge: { min: 55, max: 115 }, evidence: 'contested', refs: ['boutsiadis2018', 'imiolczyk2024', 'erickson2022', 'sahin2025', 'okutan2024'],
+      target: '75–95°', norm: (ctx) => LSA_NORM[design(ctx)] || { mean: 88.4, sd: 11.8, n: 135, src: 'Sahin 2025' }, gauge: { min: 55, max: 115 }, evidence: 'contested', refs: ['boutsiadis2018', 'imiolczyk2024', 'erickson2022', 'sahin2025', 'yanagi2026', 'okutan2024'],
       what: 'Angle at the lateral acromion between the line to the superior glenoid tubercle and the line to the most lateral point of the greater tuberosity. It rises as the humerus is lateralised (glenoid side, humeral side or both).',
-      caveat: 'The 75–95° range comes from one series of 46 cuff-arthropathy shoulders. Larger series since (630 and 203 shoulders) found little or no link between this angle and outcome, a CT study found it tracks true lateralisation only weakly (r = 0.36), and typical values differ by design (about 79° for 145° onlay, 85° for 135° inlay stems). Read it as a reference band, not a target. It also changes with arm abduction and rotation.',
+      caveat: 'The 75–95° range comes from one series of 46 cuff-arthropathy shoulders. Larger series since (630 and 203 shoulders) found little or no link between this angle and outcome, a CT study found it tracks true lateralisation only weakly (r = 0.36), and typical values differ by design (79 ± 7° onlay, 85 ± 9° inlay in one series; pick the design under Findings to compare with it). Read it as a reference band, not a target. It also changes with arm abduction and rotation.',
       bands: [
         { upTo: 70, status: 'out', tag: 'Low', say: 'Clearly below the 75–95° range: the humerus sits medial under the acromion. In the original series this went with weaker active external rotation; a medialised construct also loses deltoid wrap and tension on any remaining posterior cuff.' },
         { upTo: 75, status: 'borderline', tag: 'Slightly low', say: 'Just under the 75–95° range — on the medial side, within measurement error of acceptable.' },
@@ -92,6 +99,15 @@ export default {
         { status: 'out', tag: 'High', say: 'Well above the 40–65° range: marked distalisation. Excessive lengthening is the mechanism proposed for acromial stress fractures, deltoid over-tension and traction neurapraxia.' },
       ],
       draw: ({ L }) => [shape.line(L.sgt, L.acr), shape.line(L.sgt, L.gts), shape.arc(L.sgt, L.acr, L.gts)],
+    },
+    {
+      id: 'mdsa', label: 'Modified distalisation shoulder angle (mDSA)', unit: '°', group: G_LAT,
+      needs: ['sgt', 'acr', 'hoc'],
+      compute: ({ L }) => angleAt(L.acr, L.sgt, L.hoc),
+      norm: (ctx) => MDSA_NORM[design(ctx)] || { mean: 103, sd: 8.2, n: 139, src: 'Yanagi 2026' }, gauge: { min: 70, max: 135 }, evidence: 'descriptive', refs: ['yanagi2026'],
+      what: 'Angle at the superior glenoid tubercle between the line to the lateral acromion and the line to the medial end of the humeral cut. Like the DSA it rises as the humerus is brought down, but its far point is the implant–bone junction, which stays visible when the tuberosity is resorbed or hard to see.',
+      caveat: 'Reference values come from one Japanese series with one glenosphere size and a 145° total neck–shaft angle; there is no outcome-linked range. Abducting the arm changes it.',
+      draw: ({ L }) => [shape.line(L.sgt, L.acr), shape.line(L.sgt, L.hoc), shape.arc(L.sgt, L.acr, L.hoc)],
     },
     {
       id: 'ahd', label: 'Acromion–tuberosity distance', unit: 'mm', group: G_LAT, scale: true,
@@ -276,6 +292,14 @@ export default {
   ],
 
   findings: [
+    {
+      id: 'design', label: 'Humeral component design', group: G_HUM, refs: ['yanagi2026'],
+      help: 'From the operation note. Onlay: the humeral tray sits on the cut surface. Inlay: the cup is recessed into the metaphysis. Sets the reference used for the lateralisation and modified distalisation angles.',
+      options: [
+        { v: 'onlay', label: 'Onlay', status: 'info', say: 'Onlay humeral component: the angles are compared with onlay reverses.' },
+        { v: 'inlay', label: 'Inlay', status: 'info', say: 'Inlay humeral component: the angles are compared with inlay reverses, which sit about 6° more lateral on the LSA.' },
+      ],
+    },
     {
       id: 'notching', label: 'Scapular notching (Sirveaux)', group: G_GLEN, refs: ['sirveaux2004'],
       help: 'Erosion of the scapular pillar under the glenosphere.',

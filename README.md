@@ -92,7 +92,10 @@ analysed as that type. On a radiograph **every landmark is placed automatically*
 * **Training mode teaches it your way.** Switch on *Training mode* in the Landmarks tab and every bony landmark you
   drag is recorded in this browser (localStorage): its corrected position in the implant's frame and a small
   normalised appearance patch — no image, nothing identifying. Later films are placed with the model adapted to your
-  corrections (each counts three times a corpus film). *Export corrections* writes them to a file and *Add to the
+  corrections: the annotated corpus counts as only eight films against them, and every corrected patch is kept as
+  an example of its own, so a film like one you corrected (or the same film opened again) gets the landmark where you
+  put it, and landmarks the model placed by position alone (the tuberosity on reverse films) become image-searched.
+  *Export corrections* writes them to a file and *Add to the
   repo* opens GitHub's upload page for `training/`: commit the file there and every build folds all of
   `training/` into the shipped model, so the next deploy places landmarks that way for everyone. (The page itself
   never uploads anything; that step is deliberately yours.)
@@ -137,11 +140,15 @@ Each measurement carries its definition, its reference band, an **evidence level
 
 Colours: green within range, amber borderline, red outside in the direction the literature links to a problem, blue
 descriptive. Where a published series gives a mean and SD (LSA and DSA: Sahin 2025, n = 135; deltoid moment arm and
-wrapping angle: Rhee 2025, n = 156), the gauge also shows the **range of 95% of reverse shoulders** (mean ± 1.96 SD) as a
+wrapping angle: Rhee 2025, n = 156; mDSA, and the LSA once the humeral design is picked under Findings — onlay
+79 ± 7°, inlay 85 ± 9°: Yanagi 2026, n = 139), the gauge also shows the **range of 95% of reverse shoulders** (mean ± 1.96 SD) as a
 bracket under the bar, with the film's z-score; metrics with no outcome-linked cut-off are then coloured by it
 (green inside, amber outside). This is a population reference range, not a confidence interval and not a target. Each citation is tagged with how it was checked while the tool was written — *checked against the paper*,
 *quoted second-hand* or *from memory — verify* — see `src/measure/refs.js`. Some honest highlights:
 
+* **mDSA** (Yanagi 2026) swaps the DSA's far point, the top of the tuberosity, for the medial end of the humeral cut,
+  which the detector takes from the implant's metal and which stays visible when the tuberosity is resorbed. It is
+  descriptive: one series, no outcome link.
 * **LSA 75–95° / DSA 40–65°** (Boutsiadis 2018) come from 46 shoulders. Series of 630 and 203 shoulders found little
   or no link with outcome, and on CT the angles track true lateralisation and distalisation only weakly. They are
   shown as reference bands, not targets.

@@ -30,6 +30,9 @@ export function fmt(value, unit, decimals) {
 }
 
 /** Population reference range: norm = { mean, sd, n, src }. Returns { lo, hi, z, inside, text } or null. */
+/** A metric's population reference; it may depend on the study (e.g. the implant design the reader chose). */
+export const normOf = (m, ctx) => (typeof m.norm === 'function' ? m.norm(ctx || {}) : m.norm || null);
+
 export function normRange(norm, value) {
   if (!norm || !(norm.sd > 0)) return null;
   const lo = norm.mean - 1.96 * norm.sd, hi = norm.mean + 1.96 * norm.sd;
@@ -59,7 +62,7 @@ export function evaluateMetric(m, ctx) {
   const base = {
     id: m.id, label: m.label, unit: m.unit, group: m.group, target: m.target || '', evidence: m.evidence || 'descriptive',
     what: m.what || '', caveat: m.caveat || '', refs: m.refs || [], gauge: m.gauge || null, bands: m.bands || null,
-    norm: m.norm || null,
+    norm: normOf(m, ctx),
     value: NaN, text: '—', status: 'pending', tag: '', say: '', missing: [], provisional: false, needsScale: false,
   };
   const missing = (m.needs || []).filter((id) => !has(ctx, id));
@@ -74,7 +77,7 @@ export function evaluateMetric(m, ctx) {
   let status = band ? band.status : 'info', tag = band ? band.tag || '' : '';
   // population reference: where the value sits among published shoulders (mean ± 1.96 SD holds 95% of them).
   // Metrics with no outcome-linked cut-off are graded by it: inside → typical, outside → unusual.
-  const nr = normRange(m.norm, value);
+  const nr = normRange(base.norm, value);
   if (nr && status === 'info') { status = nr.inside ? 'good' : 'borderline'; tag = nr.inside ? 'Typical' : 'Unusual'; }
   return {
     ...base,

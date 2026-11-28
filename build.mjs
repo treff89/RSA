@@ -48,8 +48,9 @@ const trainedModel = {
       for (const f of files) {
         try { recs.push(...validRecords(JSON.parse(await readFile(join('training', f), 'utf8')))); } catch (e) { console.warn(`training/${f}: skipped (${e.message})`); }
       }
-      if (recs.length && !b.initialOptions.outfile.endsWith('app.js')) console.log(`landmark model: ${recs.length} reader corrections from ${files.length} file(s) in training/`);
-      return { contents: JSON.stringify(mergeModel(model, recs)), loader: 'json' };
+      const merged = mergeModel(model, recs);
+      if (recs.length && !b.initialOptions.outfile.endsWith('app.js')) console.log(`landmark model: ${(merged.merged || []).length} distinct reader corrections (${recs.length} records) from ${files.length} file(s) in training/`);
+      return { contents: JSON.stringify(merged), loader: 'json' };
     });
   },
 };

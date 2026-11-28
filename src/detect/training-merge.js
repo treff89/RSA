@@ -19,14 +19,24 @@ export function validRecords(j) {
 }
 
 /** The model with all records folded in; `merged` lists their keys so the app does not count them twice. */
-export function mergeModel(model, records, weight = 3) {
+export function mergeModel(model, records, opts) {
   if (!records.length) return model;
+  // export files are cumulative: the same correction usually arrives in several of them, and counts once
+  const key = (r) => `${r.type}:${r.id}:${r.t}`, uniq = new Map();
+  for (const r of records) if (!uniq.has(key(r))) uniq.set(key(r), r);
+  const recs = [...uniq.values()].sort((a, b) => a.t - b.t);
   const out = { ...model, types: { ...model.types } };
+  const r1 = (v) => Math.round(v * 10) / 10, r3 = (v) => Math.round(v * 1000) / 1000;
   for (const type of Object.keys(out.types)) {
-    const a = adapt(out.types[type], records, type, weight);
-    for (const l of Object.values(a.landmarks || {})) delete l.adapted;
+    const a = adapt(out.types[type], recs, type, opts);
+    for (const [id, l] of Object.entries(a.landmarks || {})) {
+      if (!l.adapted) continue;
+      // compact: examples to one decimal (they are z-scores), positions and templates to three
+      a.landmarks[id] = { ...l, q: l.q.map(r3), sd: l.sd.map(r3), template: l.template && l.template.map(r3), exemplars: l.exemplars && l.exemplars.map((e) => ({ q: e.q.map(r3), p: e.p.map(r1) })) };
+      delete a.landmarks[id].adapted;
+    }
     out.types[type] = a;
   }
-  out.merged = records.map((r) => `${r.type}:${r.id}:${r.t}`);
+  out.merged = recs.map(key);
   return out;
 }
