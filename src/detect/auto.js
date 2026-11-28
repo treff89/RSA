@@ -739,6 +739,21 @@ function fill(P, M, cx, cy, r) {
   return tot ? inside / tot : 0;
 }
 
+/** Metal fraction of the half-disc (80% radius) facing angle `deg` (image angle, as in coverage()). */
+function halfFill(P, M, cx, cy, r, deg) {
+  const { w, h } = P, ux = Math.cos(deg * Math.PI / 180), uy = Math.sin(deg * Math.PI / 180);
+  let inside = 0, tot = 0;
+  const R = 0.8 * r;
+  for (let y = Math.max(0, Math.floor(cy - R)); y <= Math.min(h - 1, Math.ceil(cy + R)); y++) {
+    for (let x = Math.max(0, Math.floor(cx - R)); x <= Math.min(w - 1, Math.ceil(cx + R)); x++) {
+      const dx = x - cx, dy = y - cy;
+      if (dx * dx + dy * dy > R * R || dx * ux + dy * uy < 0.1 * R) continue;
+      tot++; if (M.mask[y * w + x]) inside++;
+    }
+  }
+  return tot ? inside / tot : 0;
+}
+
 /** Longest covered run of a circular 2°-bin coverage, bridging gaps of up to `gap` bins. Returns [startDeg, endDeg]. */
 function longestArc(bins, gap = 5) {
   const N = bins.length;
@@ -805,6 +820,7 @@ function findCircle(P, M, stem, opts, log = () => {}) {
     cands.push({ cx: ox, cy: oy, r, deg: cov.deg });
   }
   log(`outline ${B.n} px; radius ${rmin.toFixed(1)}–${rmax.toFixed(1)}; ${cands.length} candidates`);
+  if (opts.debug) Object.assign(opts.debug, { P, M, B, cands, rmin, rmax });
   if (!cands.length) return null;
   cands.sort((p, q) => q.deg - p.deg);
   let best = null;
@@ -820,10 +836,17 @@ function findCircle(P, M, stem, opts, log = () => {}) {
       if (fit && fit.r >= rmin * 0.9 && fit.r <= rmax * 1.1) cur = { cx: fit.cx, cy: fit.cy, r: fit.r };
     }
     const cov = coverage(B, cur.cx, cur.cy, cur.r, tol, dotMin);
-    const fl = fill(P, M, cur.cx, cur.cy, cur.r);
-    if (fl < 0.7) continue;
     const arc = longestArc(cov.bins);
     const run = arc ? arc[1] - arc[0] : 0;
+    let fl = fill(P, M, cur.cx, cur.cy, cur.r);
+    if (opts.debug) (opts.debug.evals ||= []).push({ cx: cur.cx, cy: cur.cy, r: cur.r, run, fl, hf: arc ? halfFill(P, M, cur.cx, cur.cy, cur.r, (arc[0] + arc[1]) / 2) : 0, arc });
+    if (fl < 0.7) {
+      // A hemispherical glenosphere has its centre on its own flat back face: only the dome half of the circle is
+      // metal. Accept a solid dome-side half-disc under a long arc, scored a little down.
+      const hf = arc && run >= 100 ? halfFill(P, M, cur.cx, cur.cy, cur.r, (arc[0] + arc[1]) / 2) : 0;
+      if (hf < 0.85) continue;
+      fl = 0.85 * hf;
+    }
     // a long unbroken convex arc of a metal-filled disc — and not a small one: tray corners and collars are
     // round too, but a dome or head is at least about 1.6 distal stem widths in radius
     const score = run * fl * (stem ? Math.min(1, cur.r / (1.6 * stem.wd)) : 1);
@@ -1116,7 +1139,7 @@ export function autoLandmarks(img, opts = {}) {
   addNear(P, M);
   dropLabelBoxes(P, M, log);
   if (!M.area) { log('only label boxes'); if (opts.status) opts.status.noMetal = true; return null; }
-  const stem = traceStem(P, M);
+  let stem = traceStem(P, M);
   if (opts.debug) Object.assign(opts.debug, { P, M, stem });
   log(`metal T ${M.T} fraction ${M.fraction.toFixed(3)} stability ${M.stability.toFixed(3)}; stem ${stem ? `wd ${stem.wd.toFixed(1)} len ${stem.len}` : 'none'}`);
   let circle = findCircle(P, M, stem, opts, log);
@@ -1140,8 +1163,27 @@ export function autoLandmarks(img, opts = {}) {
       log(`  circle (${c.cx.toFixed(0)},${c.cy.toFixed(0)}) r ${c.r.toFixed(0)}: ${(along / stem.len).toFixed(2)} up the stem, ${(off / c.r).toFixed(2)} R off its axis, value ${v.toFixed(1)}`);
       if (v > pv) { pv = v; pick = c; }
     }
+    if (!pick && opts.implant === 'reverse') {
+      // Every candidate fell foul of the stem. On a reverse film a clean dome is more trustworthy than a stem traced
+      // on a frame line, wire or label: take the strongest dome (long arc, solid, a plausible size, not at the stem
+      // tip) at lower confidence, and drop the stem if the dome is nowhere near its axis.
+      const short = Math.min(P.w, P.h);
+      for (const c of circle.alts) {
+        const along = (c.cx - stem.tip[0]) * stem.d[0] + (c.cy - stem.tip[1]) * stem.d[1];
+        if (c.run < 150 || c.fill < 0.85 || c.r < 0.06 * short || along < 0.25 * stem.len) continue;
+        if (!pick || c.q > pick.q) pick = c;
+      }
+      if (pick) {
+        // a stem that ruled out a clean dome is suspect unless it is long (a real stem spans much of the film)
+        const off = Math.abs((pick.cx - stem.tip[0]) * stem.n[0] + (pick.cy - stem.tip[1]) * stem.n[1]);
+        const drop = off > 3 * pick.r || stem.len < 0.4 * Math.max(P.w, P.h);
+        log(`  no circle fits the stem: taking the dome (${pick.cx.toFixed(0)},${pick.cy.toFixed(0)}) r ${pick.r.toFixed(0)}${drop ? ' and dropping the stem' : ''}`);
+        pick = { ...pick, score: pick.score * 0.6, dropStem: drop };
+      }
+    }
     circle = pick ? { ...pick, alts: circle.alts } : null;
   }
+  if (circle && circle.dropStem) stem = null;
   if (!circle && stem && opts.headFinder) {
     // A head less dense than the stem (some pyrocarbon heads) is not part of the metal mask. Fall back to a
     // gradient-voted circle and accept it if it sits at the proximal end of the stem.
