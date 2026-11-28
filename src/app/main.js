@@ -530,7 +530,11 @@ function dragXray(key, pt, phase) {
   if (phase !== 'move' && !part && training.isOn()) {
     const item = cur(), kind = training.kindOf(proto(item).id);
     if (kind && training.record(item.film, kind, id, pt, set.values, item.lateralSign, item.image)) {
-      toast(`Correction saved for training (${training.count(kind)} for ${kind === 'hemi' ? 'hemiarthroplasty' : kind} films).`);
+      // learned at once: the same landmark is placed again on the other open films of this type where it is still
+      // an estimate
+      let others = 0;
+      for (const it of state.items) if (it !== item && it.kind === 'xray' && training.kindOf(proto(it).id) === kind) others += relandmark(it, true, new Set([id])) || 0;
+      toast(`Correction saved for training (${training.count(kind)} for ${kind === 'hemi' ? 'hemiarthroplasty' : kind} films)${others ? `; re-placed on ${others} other open film${others === 1 ? '' : 's'}` : ''}.`);
     }
   }
   if (phase !== 'move' && (id === 'sgt' || id === 'igr')) ssfPrior(proto(), set, cur().lateralSign);
@@ -567,8 +571,9 @@ function relandmark(item = cur(), quiet = false, only = null) {
     moved++;
   }
   ssfPrior(p, set, item.lateralSign);
-  if (quiet) return;
+  if (quiet) return moved;
   if (moved) { refresh(); toast(`${moved} estimated landmark${moved === 1 ? '' : 's'} re-placed around the corrected implant.`); }
+  return moved;
 }
 
 // ───────────────────────── overlays: CT ─────────────────────────
