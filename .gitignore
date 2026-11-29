@@ -6,3 +6,4 @@ dist/
 testdata/
 .DS_Store
 __pycache__/
+test/corpus/oa/img/

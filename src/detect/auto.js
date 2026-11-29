@@ -1142,6 +1142,7 @@ export function autoLandmarks(img, opts = {}) {
   let stem = traceStem(P, M);
   if (opts.debug) Object.assign(opts.debug, { P, M, stem });
   log(`metal T ${M.T} fraction ${M.fraction.toFixed(3)} stability ${M.stability.toFixed(3)}; stem ${stem ? `wd ${stem.wd.toFixed(1)} len ${stem.len}` : 'none'}`);
+  if (opts.status) Object.assign(opts.status, { metalFraction: M.fraction, stemRel: stem ? stem.len / Math.max(P.w, P.h) : 0, stemElong: stem ? stem.len / Math.max(1, stem.wd) : 0 });
   let circle = findCircle(P, M, stem, opts, log);
   if (!circle && stem && opts.implant === 'reverse') { log('no clean arc: relaxed circle search'); circle = findCircle(P, M, stem, { ...opts, relax: true }, log); }
   if (circle && stem && circle.alts.length) {

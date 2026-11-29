@@ -1085,22 +1085,27 @@ function headInfo(ctx, opts = {}) {
       px.push(x); py.push(y); nx.push(g.gx[i] / mg); ny.push(g.gy[i] / mg); wt.push(Math.min(1, mg / p97));
     }
   }
-  const cands = houghCircles(ctx, { px, py, nx, ny, wt, n: px.length }, rmin, rmax, 8);
+  const cands = houghCircles(ctx, { px, py, nx, ny, wt, n: px.length }, rmin, rmax, opts.peaks || 8);
   let best = null;
   const none = { present: false, mask: M.mask };
+  const tr = opts.trace || (() => {});
+  tr(`bone: r ${rmin.toFixed(0)}–${rmax.toFixed(0)} (work px, f ${f}); ${px.length} edge px; ${cands.length} Hough peaks`);
   for (const c of cands) {
     const as = arcSupport(ctx, near ? M : none, c.cx, c.cy, c.r, 0.6 * p80);
     const st = supportStats(as.sup);
-    if (st.n1 < 90) continue;
+    const at = `(${c.cx.toFixed(0)},${c.cy.toFixed(0)}) r ${c.r.toFixed(0)}`;
+    if (st.n1 < 90) { tr(`  ${at}: arc ${st.n1}° < 90`); continue; }
     const fit = refineHead(ctx, ctx.toFull(c.cx), ctx.toFull(c.cy), c.r * f, as.sup, 2);
-    if (!fit || fit.r / f < rmin * 0.9 || fit.r / f > rmax * 1.1) continue;
+    if (!fit || fit.r / f < rmin * 0.9 || fit.r / f > rmax * 1.1) { tr(`  ${at}: refine failed`); continue; }
     // interior must be brighter than the ring outside it
     const cwx = ctx.toWork(fit.cx), cwy = ctx.toWork(fit.cy), rw = fit.r / f;
     const li = discMedian(ctx, cwx, cwy, 0.5 * rw, 0.9 * rw, false, M);
     const lo = discMedian(ctx, cwx, cwy, 1.1 * rw, 1.35 * rw, false, M);
-    if (!(li > lo)) continue;
-    if (opts.noImplant && M.present && li >= M.T) continue;   // a metal-dense disc is an implant the implant path missed, not bone
+    if (!(li > lo)) { tr(`  ${at}: inside ${li.toFixed(2)} not brighter than outside ${lo.toFixed(2)}`); continue; }
+    if (opts.noImplant && M.present && li >= M.T) { tr(`  ${at}: metal-dense`); continue; }   // a metal-dense disc is an implant the implant path missed, not bone
     const score = Math.min(1, (fit.inliers / 360) * Math.max(0, 1 - fit.rms / (0.04 * fit.r + 0.5)));
+    if (opts.cands) opts.cands.push({ cx: fit.cx, cy: fit.cy, r: fit.r, inliers: fit.inliers, rms: fit.rms, score, li, lo, arc: st.n1 });
+    tr(`  ${at}: fit (${ctx.toWork(fit.cx).toFixed(0)},${ctx.toWork(fit.cy).toFixed(0)}) r ${(fit.r / f).toFixed(0)} inliers ${fit.inliers} rms ${fit.rms.toFixed(1)} score ${score.toFixed(2)}`);
     if (!best || score > best.score) best = { cx: fit.cx, cy: fit.cy, r: fit.r, score, kind: 'bone', arcDeg: st.n1 };
   }
   if (best && best.score >= 0.2) res.result = best;

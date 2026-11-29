@@ -1,0 +1,7332 @@
+[
+{
+"file": "pmc/PMC10030983_fig1_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/dd4c/10030983/69997756cd52/cise-2021-00556f1.jpg",
+"box": [
+0,
+0,
+355,
+410
+],
+"src_size": [
+755,
+410
+],
+"pmcid": "PMC10030983",
+"doi": "10.5397/cise.2021.00556",
+"first_author": "White AE",
+"year": "2023",
+"figure": "Fig. 1",
+"licence": "CC BY-NC 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+"pre_or_post": "pre",
+"view": "AP",
+"side": "R",
+"design": "[named in article: AltiVate; DJO]",
+"notes": "panel a crop 355x410 px of PMC10030983_fig1.jpg; post-op pair: PMC10030983_fig3.jpg, PMC10030983_fig4_a.jpg",
+"head_label": {
+"cx": 0.44,
+"cy": 0.36,
+"r": 0.12,
+"units": "fractions of crop width (cx, r) and height (cy); eyeballed, about \u00b10.05"
+}
+},
+{
+"file": "pmc/PMC10030983_fig3.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/dd4c/10030983/d5261183d8e7/cise-2021-00556f3.jpg",
+"box": [
+0,
+0,
+758,
+682
+],
+"src_size": [
+758,
+682
+],
+"pmcid": "PMC10030983",
+"doi": "10.5397/cise.2021.00556",
+"first_author": "White AE",
+"year": "2023",
+"figure": "Fig. 3",
+"licence": "CC BY-NC 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "R",
+"design": "[named in article: AltiVate; DJO]",
+"notes": "single image 758x682; immediate post-op portable AP; R marker; 'PACU#38' bay label burnt in (not a patient ID); has pre-op pair: PMC10030983_fig1_a.jpg"
+},
+{
+"file": "pmc/PMC10030983_fig4_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/dd4c/10030983/b54170043c13/cise-2021-00556f4.jpg",
+"box": [
+0,
+0,
+275,
+416
+],
+"src_size": [
+755,
+416
+],
+"pmcid": "PMC10030983",
+"doi": "10.5397/cise.2021.00556",
+"first_author": "White AE",
+"year": "2023",
+"figure": "Fig. 4",
+"licence": "CC BY-NC 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "R",
+"design": "[named in article: AltiVate; DJO]",
+"notes": "panel a crop 275x416 px of PMC10030983_fig4.jpg; periprosthetic scapular spine fracture 6 mo post-op; has pre-op pair: PMC10030983_fig1_a.jpg"
+},
+{
+"file": "pmc/PMC10030984_fig1.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/4d14/10030984/90d2a5105ee1/cise-2021-00528f1.jpg",
+"box": [
+0,
+0,
+561,
+628
+],
+"src_size": [
+561,
+628
+],
+"pmcid": "PMC10030984",
+"doi": "10.5397/cise.2021.00528",
+"first_author": "Sultanem S",
+"year": "2023",
+"figure": "Fig. 1",
+"licence": "CC BY-NC 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+"pre_or_post": "pre",
+"view": "AP",
+"side": "R",
+"design": "[named in article: Aequalis Ascend Flex; Wright Medical]",
+"notes": "single image 561x628; pre-op; biceps tenodesis hole arrowed; side inferred from orientation; post-op pair: PMC10030984_fig3.jpg",
+"head_label": {
+"cx": 0.2,
+"cy": 0.37,
+"r": 0.1,
+"units": "fractions of crop width (cx, r) and height (cy); eyeballed, about \u00b10.05"
+}
+},
+{
+"file": "pmc/PMC10030984_fig3.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/4d14/10030984/bfa55fa0a3f2/cise-2021-00528f3.jpg",
+"box": [
+0,
+0,
+556,
+744
+],
+"src_size": [
+556,
+744
+],
+"pmcid": "PMC10030984",
+"doi": "10.5397/cise.2021.00528",
+"first_author": "Sultanem S",
+"year": "2023",
+"figure": "Fig. 3",
+"licence": "CC BY-NC 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "R",
+"design": "[named in article: Aequalis Ascend Flex; Wright Medical]",
+"notes": "single image 556x744; 5-month follow-up; side inferred from orientation; has pre-op pair: PMC10030984_fig1.jpg"
+},
+{
+"file": "pmc/PMC10060767_fig1_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/1b70/10060767/1a3cce41853f/cios-15-272-g001.jpg",
+"box": [
+0,
+0,
+350,
+285
+],
+"src_size": [
+735,
+285
+],
+"pmcid": "PMC10060767",
+"doi": "10.4055/cios21275",
+"first_author": "Bilgin E",
+"year": "2023",
+"figure": "Fig. 1",
+"licence": "CC BY-NC 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+"pre_or_post": "pre",
+"view": "AP",
+"side": "R",
+"design": "[named in article: Zimmer Biomet; Comprehensive]",
+"notes": "panel a crop 350x285 px of PMC10060767_fig1.jpg; post-op pair: PMC10060767_fig4.jpg"
+},
+{
+"file": "pmc/PMC10060767_fig4.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/1b70/10060767/e5cb097e8df2/cios-15-272-g004.jpg",
+"box": [
+0,
+0,
+695,
+833
+],
+"src_size": [
+695,
+833
+],
+"pmcid": "PMC10060767",
+"doi": "10.4055/cios21275",
+"first_author": "Bilgin E",
+"year": "2023",
+"figure": "Fig. 4",
+"licence": "CC BY-NC 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "R",
+"design": "[named in article: Zimmer Biomet; Comprehensive]",
+"notes": "single image 695x833; after definitive RSA implantation (second stage after spacer); has pre-op pair: PMC10060767_fig1_a.jpg"
+},
+{
+"file": "pmc/PMC10103464_fig3_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/0cc9/10103464/8d420ee49afa/12891_2023_6383_Fig3_HTML.jpg",
+"box": [
+0,
+0,
+393,
+416
+],
+"src_size": [
+786,
+831
+],
+"pmcid": "PMC10103464",
+"doi": "10.1186/s12891-023-06383-0",
+"first_author": "Lee HH",
+"year": "2023",
+"figure": "Fig. 3",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "[named in article: BIO-RSA; DJO; Ascend Flex; Tornier; Aequalis Ascend Flex; Wright Medical]",
+"notes": "panel a crop 393x416 px of PMC10103464_fig3.jpg; glenoid-lateralized (BIO-RSA) RSA with acromion + scapular neck fracture"
+},
+{
+"file": "pmc/PMC10103464_fig4_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/0cc9/10103464/8384734b56ef/12891_2023_6383_Fig4_HTML.jpg",
+"box": [
+0,
+0,
+393,
+420
+],
+"src_size": [
+786,
+841
+],
+"pmcid": "PMC10103464",
+"doi": "10.1186/s12891-023-06383-0",
+"first_author": "Lee HH",
+"year": "2023",
+"figure": "Fig. 4",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "[named in article: BIO-RSA; DJO; Ascend Flex; Tornier; Aequalis Ascend Flex; Wright Medical]",
+"notes": "panel a crop 393x420 px of PMC10103464_fig4.jpg; humeral-lateralized RSA, glenoid loosening with broken screw"
+},
+{
+"file": "pmc/PMC10103464_fig4_b.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/0cc9/10103464/8384734b56ef/12891_2023_6383_Fig4_HTML.jpg",
+"box": [
+393,
+0,
+786,
+420
+],
+"src_size": [
+786,
+841
+],
+"pmcid": "PMC10103464",
+"doi": "10.1186/s12891-023-06383-0",
+"first_author": "Lee HH",
+"year": "2023",
+"figure": "Fig. 4",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "[named in article: BIO-RSA; DJO; Ascend Flex; Tornier; Aequalis Ascend Flex; Wright Medical]",
+"notes": "panel b crop 393x420 px of PMC10103464_fig4.jpg; humeral-lateralized RSA, scapular neck fracture"
+},
+{
+"file": "pmc/PMC10115201_fig1.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/2c56/10115201/338e5af3760c/ORR-15-69-g0001.jpg",
+"box": [
+0,
+0,
+666,
+589
+],
+"src_size": [
+666,
+589
+],
+"pmcid": "PMC10115201",
+"doi": "10.2147/orr.s402214",
+"first_author": "Dawod MS",
+"year": "2023",
+"figure": "Figure 1",
+"licence": "CC BY-NC 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-nc/3.0/",
+"pre_or_post": "pre",
+"view": "AP",
+"side": "R",
+"design": "",
+"notes": "single image 666x589; pre-op cuff tear arthropathy; post-op pair: PMC10115201_fig4.jpg",
+"head_label": {
+"cx": 0.44,
+"cy": 0.39,
+"r": 0.11,
+"units": "fractions of crop width (cx, r) and height (cy); eyeballed, about \u00b10.05"
+}
+},
+{
+"file": "pmc/PMC10115201_fig4.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/2c56/10115201/0b81a383d2d7/ORR-15-69-g0004.jpg",
+"box": [
+0,
+0,
+666,
+847
+],
+"src_size": [
+666,
+847
+],
+"pmcid": "PMC10115201",
+"doi": "10.2147/orr.s402214",
+"first_author": "Dawod MS",
+"year": "2023",
+"figure": "Figure 4",
+"licence": "CC BY-NC 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-nc/3.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "R",
+"design": "",
+"notes": "single image 666x847; post-op RSA; has pre-op pair: PMC10115201_fig1.jpg"
+},
+{
+"file": "pmc/PMC10143235_fig15_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/0b52/10143235/0d6a1e71e2db/jcm-12-02946-g015.jpg",
+"box": [
+0,
+0,
+345,
+462
+],
+"src_size": [
+734,
+462
+],
+"pmcid": "PMC10143235",
+"doi": "10.3390/jcm12082946",
+"first_author": "Weaver JS",
+"year": "2023",
+"figure": "Figure 15",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "",
+"notes": "panel a crop 345x462 px of PMC10143235_fig15.jpg; baseplate loosening (lucency along screws)"
+},
+{
+"file": "pmc/PMC10143235_fig15_b.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/0b52/10143235/0d6a1e71e2db/jcm-12-02946-g015.jpg",
+"box": [
+356,
+0,
+734,
+462
+],
+"src_size": [
+734,
+462
+],
+"pmcid": "PMC10143235",
+"doi": "10.3390/jcm12082946",
+"first_author": "Weaver JS",
+"year": "2023",
+"figure": "Figure 15",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "",
+"notes": "panel b crop 378x462 px of PMC10143235_fig15.jpg; humeral component lucency, different patient"
+},
+{
+"file": "pmc/PMC10143235_fig20.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/0b52/10143235/2e7dcd87931d/jcm-12-02946-g020.jpg",
+"box": [
+0,
+0,
+743,
+760
+],
+"src_size": [
+743,
+760
+],
+"pmcid": "PMC10143235",
+"doi": "10.3390/jcm12082946",
+"first_author": "Weaver JS",
+"year": "2023",
+"figure": "Figure 20",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "R",
+"design": "",
+"notes": "single image 743x760; heterotopic ossification medial to humeral stem (arrow)"
+},
+{
+"file": "pmc/PMC10143235_fig22_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/0b52/10143235/a1b4a0afa704/jcm-12-02946-g022.jpg",
+"box": [
+0,
+0,
+348,
+441
+],
+"src_size": [
+697,
+441
+],
+"pmcid": "PMC10143235",
+"doi": "10.3390/jcm12082946",
+"first_author": "Weaver JS",
+"year": "2023",
+"figure": "Figure 22",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "L",
+"design": "",
+"notes": "panel a crop 348x441 px of PMC10143235_fig22.jpg; dislocated RTSA, humeral component displaced superiorly"
+},
+{
+"file": "pmc/PMC10143235_fig23.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/0b52/10143235/d829f723af03/jcm-12-02946-g023.jpg",
+"box": [
+0,
+0,
+671,
+639
+],
+"src_size": [
+671,
+639
+],
+"pmcid": "PMC10143235",
+"doi": "10.3390/jcm12082946",
+"first_author": "Weaver JS",
+"year": "2023",
+"figure": "Figure 23",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "L",
+"design": "",
+"notes": "single image 671x639; three broken baseplate screws (arrows)"
+},
+{
+"file": "pmc/PMC10143235_fig24.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/0b52/10143235/67a18c7b5352/jcm-12-02946-g024.jpg",
+"box": [
+0,
+0,
+735,
+795
+],
+"src_size": [
+735,
+795
+],
+"pmcid": "PMC10143235",
+"doi": "10.3390/jcm12082946",
+"first_author": "Weaver JS",
+"year": "2023",
+"figure": "Figure 24",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "L",
+"design": "",
+"notes": "single image 735x795; broken screw, baseplate superior migration/dissociation"
+},
+{
+"file": "pmc/PMC10143235_fig25.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/0b52/10143235/1c0902b863ad/jcm-12-02946-g025.jpg",
+"box": [
+0,
+0,
+615,
+791
+],
+"src_size": [
+615,
+791
+],
+"pmcid": "PMC10143235",
+"doi": "10.3390/jcm12082946",
+"first_author": "Weaver JS",
+"year": "2023",
+"figure": "Figure 25",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "L",
+"design": "",
+"notes": "single image 615x791; metaglene/baseplate and glenosphere dissociation"
+},
+{
+"file": "pmc/PMC10143235_fig28_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/0b52/10143235/cfae2b78e46c/jcm-12-02946-g028.jpg",
+"box": [
+0,
+0,
+358,
+322
+],
+"src_size": [
+715,
+322
+],
+"pmcid": "PMC10143235",
+"doi": "10.3390/jcm12082946",
+"first_author": "Weaver JS",
+"year": "2023",
+"figure": "Figure 28",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "L",
+"design": "",
+"notes": "panel a crop 358x322 px of PMC10143235_fig28.jpg; immediate post-op, incompletely seated glenosphere Morse taper"
+},
+{
+"file": "pmc/PMC10143235_fig28_b.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/0b52/10143235/cfae2b78e46c/jcm-12-02946-g028.jpg",
+"box": [
+358,
+0,
+715,
+322
+],
+"src_size": [
+715,
+322
+],
+"pmcid": "PMC10143235",
+"doi": "10.3390/jcm12082946",
+"first_author": "Weaver JS",
+"year": "2023",
+"figure": "Figure 28",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "L",
+"design": "",
+"notes": "panel b crop 357x322 px of PMC10143235_fig28.jpg; same patient after revision (glenosphere seated)"
+},
+{
+"file": "pmc/PMC10222280_fig4_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/adbb/10222280/31cc47086eaa/jpm-13-00771-g004.jpg",
+"box": [
+0,
+0,
+368,
+487
+],
+"src_size": [
+766,
+487
+],
+"pmcid": "PMC10222280",
+"doi": "10.3390/jpm13050771",
+"first_author": "Yoon DJY",
+"year": "2023",
+"figure": "Figure 4",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "[named in article: Wright Medical; Tornier; BIO-RSA]",
+"notes": "panel a crop 368x487 px of PMC10222280_fig4.jpg; ANNOTATED: LSA lines drawn, label LSA=87 deg"
+},
+{
+"file": "pmc/PMC10222280_fig4_b.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/adbb/10222280/31cc47086eaa/jpm-13-00771-g004.jpg",
+"box": [
+398,
+0,
+766,
+487
+],
+"src_size": [
+766,
+487
+],
+"pmcid": "PMC10222280",
+"doi": "10.3390/jpm13050771",
+"first_author": "Yoon DJY",
+"year": "2023",
+"figure": "Figure 4",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "[named in article: Wright Medical; Tornier; BIO-RSA]",
+"notes": "panel b crop 368x487 px of PMC10222280_fig4.jpg; ANNOTATED: DSA lines drawn, label DSA=60 deg (same film as a)"
+},
+{
+"file": "pmc/PMC10277711_fig7.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/fa60/10277711/bbd3be9049eb/cise-2022-01074f7.jpg",
+"box": [
+0,
+0,
+660,
+600
+],
+"src_size": [
+660,
+600
+],
+"pmcid": "PMC10277711",
+"doi": "10.5397/cise.2022.01074",
+"first_author": "Lander RD",
+"year": "2023",
+"figure": "Fig. 7",
+"licence": "CC BY-NC 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "R",
+"design": "[named in article: Comprehensive; Zimmer; Biomet]",
+"notes": "single image 660x600; 10 months post-op"
+},
+{
+"file": "pmc/PMC10328154_fig1.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/000c/10328154/d498fdbec6c2/10.1177_24715492231180713-fig1.jpg",
+"box": [
+0,
+0,
+700,
+818
+],
+"src_size": [
+700,
+818
+],
+"pmcid": "PMC10328154",
+"doi": "10.1177/24715492231180713",
+"first_author": "Vargas Lara R",
+"year": "2023",
+"figure": "Figure 1",
+"licence": "CC BY-NC 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+"pre_or_post": "pre",
+"view": "AP",
+"side": "",
+"design": "[named in article: Tornier]",
+"notes": "single image 700x818; pre-op cuff tear arthropathy Hamada 2; post-op pair: PMC10328154_fig6_a.jpg",
+"head_label": {
+"cx": 0.33,
+"cy": 0.39,
+"r": 0.25,
+"units": "fractions of crop width (cx, r) and height (cy); eyeballed, about \u00b10.05"
+}
+},
+{
+"file": "pmc/PMC10328154_fig6_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/000c/10328154/17fb27ff0162/10.1177_24715492231180713-fig6.jpg",
+"box": [
+0,
+0,
+250,
+327
+],
+"src_size": [
+750,
+327
+],
+"pmcid": "PMC10328154",
+"doi": "10.1177/24715492231180713",
+"first_author": "Vargas Lara R",
+"year": "2023",
+"figure": "Figure 6",
+"licence": "CC BY-NC 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "[named in article: Tornier]",
+"notes": "panel a crop 250x327 px of PMC10328154_fig6.jpg; 18 months post-op AP; has pre-op pair: PMC10328154_fig1.jpg"
+},
+{
+"file": "pmc/PMC10348936_fig3.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/7643/10348936/82ceb4561b01/256_2023_4330_Fig3_HTML.jpg",
+"box": [
+0,
+0,
+645,
+994
+],
+"src_size": [
+645,
+994
+],
+"pmcid": "PMC10348936",
+"doi": "10.1007/s00256-023-04330-7",
+"first_author": "Streck LE",
+"year": "2023",
+"figure": "Fig. 3",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "R",
+"design": "",
+"notes": "single image 645x994; ANNOTATED: Boileau humeral zones 1-7 numbered with red lines; R marker; RLL all zones"
+},
+{
+"file": "pmc/PMC10382412_fig2.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/ec56/10382412/9004ff56d0c2/12178_2023_9843_Fig2_HTML.jpg",
+"box": [
+0,
+0,
+644,
+611
+],
+"src_size": [
+644,
+611
+],
+"pmcid": "PMC10382412",
+"doi": "10.1007/s12178-023-09843-1",
+"first_author": "Markes AR",
+"year": "2023",
+"figure": "Fig. 2",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "R",
+"design": "",
+"notes": "single image 644x611; 3 years post-op, cemented stem, radiolucency/cement fracture (infection)"
+},
+{
+"file": "pmc/PMC10399257_fig4.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/df04/10399257/b19520f7c2fe/10.1177_24715492231192055-fig4.jpg",
+"box": [
+0,
+0,
+780,
+811
+],
+"src_size": [
+780,
+811
+],
+"pmcid": "PMC10399257",
+"doi": "10.1177/24715492231192055",
+"first_author": "Helal A",
+"year": "2023",
+"figure": "Figure 4",
+"licence": "CC BY-NC 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "L",
+"design": "[named in article: Stryker]",
+"notes": "single image 780x811; 6-month follow-up, long stem with cerclage (periprosthetic fracture fixation); pacemaker in field; L marker"
+},
+{
+"file": "pmc/PMC10413892_fig1.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/93cf/10413892/42afde559afe/10.1177_24715492231192072-fig1.jpg",
+"box": [
+0,
+0,
+780,
+701
+],
+"src_size": [
+780,
+701
+],
+"pmcid": "PMC10413892",
+"doi": "10.1177/24715492231192072",
+"first_author": "Varvitsiotis D",
+"year": "2023",
+"figure": "Figure 1",
+"licence": "CC BY-NC 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "R",
+"design": "[named in article: Humelock]",
+"notes": "single image 780x701; 12 years post-op; hospital name and 'RIGHT' burnt in (no patient name)"
+},
+{
+"file": "pmc/PMC10469090_fig1_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/d5ea/10469090/1e6f2a5bd477/cureus-0015-00000042769-i01.jpg",
+"box": [
+0,
+0,
+375,
+577
+],
+"src_size": [
+750,
+577
+],
+"pmcid": "PMC10469090",
+"doi": "10.7759/cureus.42769",
+"first_author": "Galicia-Zamalloa AL",
+"year": "2023",
+"figure": "Figure 1",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"pre_or_post": "pre",
+"view": "AP",
+"side": "",
+"design": "",
+"notes": "panel a crop 375x577 px of PMC10469090_fig1.jpg; pre-op anterior dislocation; post-op pair: PMC10469090_fig4.jpg"
+},
+{
+"file": "pmc/PMC10469090_fig4.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/d5ea/10469090/0e8a6061be9c/cureus-0015-00000042769-i04.jpg",
+"box": [
+0,
+0,
+750,
+750
+],
+"src_size": [
+750,
+750
+],
+"pmcid": "PMC10469090",
+"doi": "10.7759/cureus.42769",
+"first_author": "Galicia-Zamalloa AL",
+"year": "2023",
+"figure": "Figure 4",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "",
+"notes": "single image 750x750; uncemented RSA; AP label burnt in; side unclear (captions conflict); has pre-op pair: PMC10469090_fig1_a.jpg"
+},
+{
+"file": "pmc/PMC10473861_fig1_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/5671/10473861/c721bb0c7513/cureus-0015-00000042865-i01.jpg",
+"box": [
+0,
+0,
+375,
+375
+],
+"src_size": [
+750,
+375
+],
+"pmcid": "PMC10473861",
+"doi": "10.7759/cureus.42865",
+"first_author": "Walker JK",
+"year": "2023",
+"figure": "Figure 1",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "R",
+"design": "",
+"notes": "panel a crop 375x375 px of PMC10473861_fig1.jpg; 2 months post-op, before acromion fracture"
+},
+{
+"file": "pmc/PMC10473861_fig1_b.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/5671/10473861/c721bb0c7513/cureus-0015-00000042865-i01.jpg",
+"box": [
+375,
+0,
+750,
+375
+],
+"src_size": [
+750,
+375
+],
+"pmcid": "PMC10473861",
+"doi": "10.7759/cureus.42865",
+"first_author": "Walker JK",
+"year": "2023",
+"figure": "Figure 1",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "R",
+"design": "",
+"notes": "panel b crop 375x375 px of PMC10473861_fig1.jpg; acromion fracture 20 months post-op, narrowed subacromial space"
+},
+{
+"file": "pmc/PMC10498537_fig2_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/a681/10498537/4d966bfdf40a/12877_2023_4210_Fig2_HTML.jpg",
+"box": [
+0,
+0,
+260,
+275
+],
+"src_size": [
+777,
+275
+],
+"pmcid": "PMC10498537",
+"doi": "10.1186/s12877-023-04210-8",
+"first_author": "Claro R",
+"year": "2023",
+"figure": "Fig. 2",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "Aequalis Reversed Fracture (Tornier)",
+"notes": "panel a crop 260x275 px of PMC10498537_fig2.jpg; first panel"
+},
+{
+"file": "pmc/PMC10498537_fig3_b.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/a681/10498537/50aa1b59211e/12877_2023_4210_Fig3_HTML.jpg",
+"box": [
+251,
+0,
+469,
+321
+],
+"src_size": [
+708,
+321
+],
+"pmcid": "PMC10498537",
+"doi": "10.1186/s12877-023-04210-8",
+"first_author": "Claro R",
+"year": "2023",
+"figure": "Fig. 3",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "Aequalis Reversed II (Tornier)",
+"notes": "panel b crop 218x321 px of PMC10498537_fig3.jpg; middle panel, ROT EXT"
+},
+{
+"file": "pmc/PMC10631308_fig3_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/ee0d/10631308/451bc7d003b3/10.1177_24715492231211123-fig3.jpg",
+"box": [
+0,
+0,
+264,
+300
+],
+"src_size": [
+788,
+638
+],
+"pmcid": "PMC10631308",
+"doi": "10.1177/24715492231211123",
+"first_author": "Colasanti GB",
+"year": "2023",
+"figure": "Figure 3",
+"licence": "CC BY-NC 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+"pre_or_post": "pre",
+"view": "AP",
+"side": "",
+"design": "[named in article: Exactech]",
+"notes": "panel a crop 264x300 px of PMC10631308_fig3.jpg; panel a first image, AP internal rotation, pre-op; post-op pair: PMC10631308_fig6_a.jpg",
+"head_label": {
+"cx": 0.65,
+"cy": 0.49,
+"r": 0.1,
+"units": "fractions of crop width (cx, r) and height (cy); eyeballed, about \u00b10.05"
+}
+},
+{
+"file": "pmc/PMC10631308_fig6_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/ee0d/10631308/45ad33fedfac/10.1177_24715492231211123-fig6.jpg",
+"box": [
+0,
+0,
+384,
+353
+],
+"src_size": [
+752,
+353
+],
+"pmcid": "PMC10631308",
+"doi": "10.1177/24715492231211123",
+"first_author": "Colasanti GB",
+"year": "2023",
+"figure": "Figure 6",
+"licence": "CC BY-NC 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "L",
+"design": "[named in article: Exactech]",
+"notes": "panel a crop 384x353 px of PMC10631308_fig6.jpg; 18 months, photo of monitor, 'SIN ORTOSTASI INTRAROTAZIONE' burnt in; has pre-op pair: PMC10631308_fig3_a.jpg"
+},
+{
+"file": "pmc/PMC10722917_fig5_d.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/a228/10722917/36f8e62ce578/10.1177_24715492231219566-fig5.jpg",
+"box": [
+400,
+445,
+800,
+855
+],
+"src_size": [
+800,
+855
+],
+"pmcid": "PMC10722917",
+"doi": "10.1177/24715492231219566",
+"first_author": "Harding GT",
+"year": "2023",
+"figure": "Figure 5",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "[named in article: Stryker; BIO-RSA]",
+"notes": "panel d crop 400x410 px of PMC10722917_fig5.jpg; post-op RSA after 3D-planned baseplate placement"
+},
+{
+"file": "pmc/PMC10726731_fig1_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/4d36/10726731/630acbbf1f9f/cureus-0015-00000049002-i01.jpg",
+"box": [
+0,
+0,
+375,
+600
+],
+"src_size": [
+750,
+600
+],
+"pmcid": "PMC10726731",
+"doi": "10.7759/cureus.49002",
+"first_author": "Almaghrabi RA",
+"year": "2023",
+"figure": "Figure 1",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "pre",
+"view": "AP",
+"side": "R",
+"design": "[named in article: Tornier; Aequalis Reversed]",
+"notes": "panel a crop 375x600 px of PMC10726731_fig1.jpg; pre-op 4-part proximal humerus fracture, whole humerus film (shoulder small); post-op pair: PMC10726731_fig7_a.jpg"
+},
+{
+"file": "pmc/PMC10726731_fig1_b.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/4d36/10726731/630acbbf1f9f/cureus-0015-00000049002-i01.jpg",
+"box": [
+375,
+0,
+750,
+600
+],
+"src_size": [
+750,
+600
+],
+"pmcid": "PMC10726731",
+"doi": "10.7759/cureus.49002",
+"first_author": "Almaghrabi RA",
+"year": "2023",
+"figure": "Figure 1",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "pre",
+"view": "AP",
+"side": "L",
+"design": "[named in article: Tornier; Aequalis Reversed]",
+"notes": "panel b crop 375x600 px of PMC10726731_fig1.jpg; pre-op contralateral proximal humerus fracture, whole humerus film; post-op pair: PMC10726731_fig7_b.jpg"
+},
+{
+"file": "pmc/PMC10726731_fig7_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/4d36/10726731/3367d63b6950/cureus-0015-00000049002-i07.jpg",
+"box": [
+0,
+0,
+375,
+440
+],
+"src_size": [
+750,
+440
+],
+"pmcid": "PMC10726731",
+"doi": "10.7759/cureus.49002",
+"first_author": "Almaghrabi RA",
+"year": "2023",
+"figure": "Figure 7",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "R",
+"design": "[named in article: Tornier; Aequalis Reversed]",
+"notes": "panel a crop 375x440 px of PMC10726731_fig7.jpg; 8 months post-op, bilateral RSA patient; has pre-op pair: PMC10726731_fig1_a.jpg"
+},
+{
+"file": "pmc/PMC10726731_fig7_b.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/4d36/10726731/3367d63b6950/cureus-0015-00000049002-i07.jpg",
+"box": [
+375,
+0,
+750,
+440
+],
+"src_size": [
+750,
+440
+],
+"pmcid": "PMC10726731",
+"doi": "10.7759/cureus.49002",
+"first_author": "Almaghrabi RA",
+"year": "2023",
+"figure": "Figure 7",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "L",
+"design": "[named in article: Tornier; Aequalis Reversed]",
+"notes": "panel b crop 375x440 px of PMC10726731_fig7.jpg; 8 months post-op, contralateral RSA same patient; has pre-op pair: PMC10726731_fig1_b.jpg"
+},
+{
+"file": "pmc/PMC10771046_fig7.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/d199/10771046/3d99db08a299/10.1177_24715492231218183-fig7.jpg",
+"box": [
+0,
+0,
+720,
+828
+],
+"src_size": [
+720,
+828
+],
+"pmcid": "PMC10771046",
+"doi": "10.1177/24715492231218183",
+"first_author": "Peri G",
+"year": "2024",
+"figure": "Figure 7",
+"licence": "CC BY-NC 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "L",
+"design": "[named in article: Medacta; Exactech; Equinoxe]",
+"notes": "single image 720x828; 1-year follow-up after revision; SX marker"
+},
+{
+"file": "pmc/PMC10782078_fig1_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/607c/10782078/eca4de525832/cureus-0015-00000050363-i01.jpg",
+"box": [
+0,
+0,
+375,
+268
+],
+"src_size": [
+750,
+268
+],
+"pmcid": "PMC10782078",
+"doi": "10.7759/cureus.50363",
+"first_author": "Kee HT",
+"year": "2023",
+"figure": "Figure 1",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "pre",
+"view": "AP",
+"side": "R",
+"design": "[named in article: Implantcast]",
+"notes": "panel a crop 375x268 px of PMC10782078_fig1.jpg; failed locking-plate fixation, screw penetration (pre-RSA); post-op pair: PMC10782078_fig5_a.jpg"
+},
+{
+"file": "pmc/PMC10782078_fig5_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/607c/10782078/73695d4aad6a/cureus-0015-00000050363-i05.jpg",
+"box": [
+0,
+0,
+375,
+258
+],
+"src_size": [
+750,
+258
+],
+"pmcid": "PMC10782078",
+"doi": "10.7759/cureus.50363",
+"first_author": "Kee HT",
+"year": "2023",
+"figure": "Figure 5",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "R",
+"design": "Implantcast (Germany)",
+"notes": "panel a crop 375x258 px of PMC10782078_fig5.jpg; 3 months after RSA, cemented stem; has pre-op pair: PMC10782078_fig1_a.jpg"
+},
+{
+"file": "pmc/PMC10856593_fig1_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/06c7/10856593/d89fceb43f9e/jcm-13-00825-g001.jpg",
+"box": [
+0,
+0,
+400,
+548
+],
+"src_size": [
+799,
+1097
+],
+"pmcid": "PMC10856593",
+"doi": "10.3390/jcm13030825",
+"first_author": "Chang HH",
+"year": "2024",
+"figure": "Figure 1",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "R",
+"design": "[named in article: DePuy]",
+"notes": "panel a crop 400x548 px of PMC10856593_fig1.jpg; short oblique periprosthetic humeral fracture"
+},
+{
+"file": "pmc/PMC10920133_fig1_c.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/079c/10920133/805934822887/gr1.jpg",
+"box": [
+0,
+385,
+375,
+719
+],
+"src_size": [
+750,
+719
+],
+"pmcid": "PMC10920133",
+"doi": "10.1016/j.jseint.2023.11.015",
+"first_author": "Bauer S",
+"year": "2024",
+"figure": "Figure 1",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "[named in article: Delta III; DePuy; SMR; Lima; Tornier; Aequalis Ascend Flex]",
+"notes": "panel c crop 375x334 px of PMC10920133_fig1.jpg; example 145-degree NSA RSA"
+},
+{
+"file": "pmc/PMC10920133_fig1_d.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/079c/10920133/805934822887/gr1.jpg",
+"box": [
+375,
+385,
+750,
+719
+],
+"src_size": [
+750,
+719
+],
+"pmcid": "PMC10920133",
+"doi": "10.1016/j.jseint.2023.11.015",
+"first_author": "Bauer S",
+"year": "2024",
+"figure": "Figure 1",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "[named in article: Delta III; DePuy; SMR; Lima; Tornier; Aequalis Ascend Flex]",
+"notes": "panel d crop 375x334 px of PMC10920133_fig1.jpg; example 135-degree NSA RSA"
+},
+{
+"file": "pmc/PMC10944564_fig5.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/c5c7/10944564/b860201ad797/cureus-0016-00000054276-i05.jpg",
+"box": [
+0,
+0,
+750,
+916
+],
+"src_size": [
+750,
+916
+],
+"pmcid": "PMC10944564",
+"doi": "10.7759/cureus.54276",
+"first_author": "Morea V",
+"year": "2024",
+"figure": "Figure 5",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "pre",
+"view": "AP",
+"side": "R",
+"design": "[named in article: Zimmer Biomet; Exactech; Equinoxe]",
+"notes": "single image 750x916; Case 2: failed intramedullary nail before reverse megaprosthesis; post-op pair: PMC10944564_fig7.jpg"
+},
+{
+"file": "pmc/PMC10944564_fig6.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/c5c7/10944564/ac4eed7bdb3f/cureus-0016-00000054276-i06.jpg",
+"box": [
+0,
+0,
+750,
+903
+],
+"src_size": [
+750,
+903
+],
+"pmcid": "PMC10944564",
+"doi": "10.7759/cureus.54276",
+"first_author": "Morea V",
+"year": "2024",
+"figure": "Figure 6",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "L",
+"design": "[named in article: Zimmer Biomet; Exactech; Equinoxe]",
+"notes": "single image 750x903; Case 1: 12 months after reverse megaprosthesis; Sn marker"
+},
+{
+"file": "pmc/PMC10944564_fig7.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/c5c7/10944564/375ea249b2f2/cureus-0016-00000054276-i07.jpg",
+"box": [
+0,
+0,
+750,
+1048
+],
+"src_size": [
+750,
+1048
+],
+"pmcid": "PMC10944564",
+"doi": "10.7759/cureus.54276",
+"first_author": "Morea V",
+"year": "2024",
+"figure": "Figure 7",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "R",
+"design": "[named in article: Zimmer Biomet; Exactech; Equinoxe]",
+"notes": "single image 750x1048; Case 2: 12 months after reverse megaprosthesis; Dx marker; has pre-op pair: PMC10944564_fig5.jpg"
+},
+{
+"file": "pmc/PMC10960384_fig2b.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/8fbb/10960384/b027c4ccd020/12891_2024_7338_Fig3_HTML.jpg",
+"box": [
+0,
+0,
+2008,
+2005
+],
+"src_size": [
+2008,
+2005
+],
+"pmcid": "PMC10960384",
+"doi": "10.1186/s12891-024-07338-9",
+"first_author": "Ilyas G",
+"year": "2024",
+"figure": "Fig. 2b",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "pre",
+"view": "AP",
+"side": "",
+"design": "",
+"notes": "single image 2008x2005; pre-op, high resolution (2008 px); post-op pair: PMC10960384_fig2c.jpg",
+"head_label": {
+"cx": 0.35,
+"cy": 0.29,
+"r": 0.15,
+"units": "fractions of crop width (cx, r) and height (cy); eyeballed, about \u00b10.05"
+}
+},
+{
+"file": "pmc/PMC10960384_fig2c.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/8fbb/10960384/a40693dba8a7/12891_2024_7338_Fig4_HTML.jpg",
+"box": [
+0,
+0,
+1489,
+1622
+],
+"src_size": [
+1489,
+1622
+],
+"pmcid": "PMC10960384",
+"doi": "10.1186/s12891-024-07338-9",
+"first_author": "Ilyas G",
+"year": "2024",
+"figure": "Fig. 2c",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "R",
+"design": "",
+"notes": "single image 1489x1622; 1 year post-op, high resolution (1489 px); side inferred from orientation; has pre-op pair: PMC10960384_fig2b.jpg"
+},
+{
+"file": "pmc/PMC10980628_fig5.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/2677/10980628/8caa4200479b/590_2024_3839_Fig5_HTML.jpg",
+"box": [
+0,
+0,
+644,
+878
+],
+"src_size": [
+644,
+878
+],
+"pmcid": "PMC10980628",
+"doi": "10.1007/s00590-024-03839-4",
+"first_author": "Trikoupis IG",
+"year": "2024",
+"figure": "Fig. 5",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "R",
+"design": "[named in article: MUTARS; Implantcast]",
+"notes": "single image 644x878; 28 months post-op; R marker"
+},
+{
+"file": "pmc/PMC11064686_fig1_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/efd0/11064686/652413798703/gr1.jpg",
+"box": [
+0,
+0,
+375,
+441
+],
+"src_size": [
+750,
+441
+],
+"pmcid": "PMC11064686",
+"doi": "10.1016/j.jseint.2024.01.009",
+"first_author": "Pak T",
+"year": "2024",
+"figure": "Figure 1",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "Grashey",
+"side": "L",
+"design": "[named in article: Univers Revers; Arthrex; Exactech; Stryker; FX Solutions; Biomet]",
+"notes": "panel a crop 375x441 px of PMC11064686_fig1.jpg; final follow-up, subacromial notching circled; has pre-op pair: PMC11064686_fig1_b.jpg"
+},
+{
+"file": "pmc/PMC11064686_fig1_b.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/efd0/11064686/652413798703/gr1.jpg",
+"box": [
+375,
+0,
+750,
+441
+],
+"src_size": [
+750,
+441
+],
+"pmcid": "PMC11064686",
+"doi": "10.1016/j.jseint.2024.01.009",
+"first_author": "Pak T",
+"year": "2024",
+"figure": "Figure 1",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "pre",
+"view": "Grashey",
+"side": "L",
+"design": "[named in article: Univers Revers; Arthrex; Exactech; Stryker; FX Solutions; Biomet]",
+"notes": "panel b crop 375x441 px of PMC11064686_fig1.jpg; pre-op same patient; post-op pair: PMC11064686_fig1_a.jpg",
+"head_label": {
+"cx": 0.55,
+"cy": 0.43,
+"r": 0.15,
+"units": "fractions of crop width (cx, r) and height (cy); eyeballed, about \u00b10.05"
+}
+},
+{
+"file": "pmc/PMC11065729_fig5.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/4035/11065729/2643c797f4d3/gr5.jpg",
+"box": [
+0,
+0,
+680,
+905
+],
+"src_size": [
+680,
+905
+],
+"pmcid": "PMC11065729",
+"doi": "10.1016/j.xrrt.2024.01.009",
+"first_author": "Tsujisaka R",
+"year": "2024",
+"figure": "Figure 5",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "L",
+"design": "[named in article: Medacta; Arthrex]",
+"notes": "single image 680x905; 2 years post-op; side inferred from orientation"
+},
+{
+"file": "pmc/PMC11065732_fig1.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/464d/11065732/626f6c3c3d87/gr1.jpg",
+"box": [
+0,
+0,
+680,
+1016
+],
+"src_size": [
+680,
+1016
+],
+"pmcid": "PMC11065732",
+"doi": "10.1016/j.xrrt.2024.01.007",
+"first_author": "Brahmbhatt PS",
+"year": "2024",
+"figure": "Figure 1",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "pre",
+"view": "Grashey",
+"side": "R",
+"design": "[named in article: Zimmer Biomet]",
+"notes": "single image 680x1016; pre-op failed bipolar hemiarthroplasty with glenoid bone loss (caption: right); post-op pair: PMC11065732_fig10.jpg, PMC11065732_fig13.jpg, PMC11065732_fig14.jpg, PMC11065732_fi"
+},
+{
+"file": "pmc/PMC11065732_fig10.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/464d/11065732/a08756adeb2a/gr10.jpg",
+"box": [
+0,
+0,
+680,
+873
+],
+"src_size": [
+680,
+873
+],
+"pmcid": "PMC11065732",
+"doi": "10.1016/j.xrrt.2024.01.007",
+"first_author": "Brahmbhatt PS",
+"year": "2024",
+"figure": "Figure 10",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "Grashey",
+"side": "R",
+"design": "[named in article: Zimmer Biomet]",
+"notes": "single image 680x873; healing scapular body fracture after RSA (arrows); has pre-op pair: PMC11065732_fig1.jpg"
+},
+{
+"file": "pmc/PMC11065732_fig13.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/464d/11065732/97821fedf1c0/gr13.jpg",
+"box": [
+0,
+0,
+680,
+716
+],
+"src_size": [
+680,
+716
+],
+"pmcid": "PMC11065732",
+"doi": "10.1016/j.xrrt.2024.01.007",
+"first_author": "Brahmbhatt PS",
+"year": "2024",
+"figure": "Figure 13",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "L",
+"design": "[named in article: Zimmer Biomet]",
+"notes": "single image 680x716; post-op RSA; circled L marker although case described as right shoulder; has pre-op pair: PMC11065732_fig1.jpg"
+},
+{
+"file": "pmc/PMC11065732_fig14.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/464d/11065732/fc5ea3093605/gr14.jpg",
+"box": [
+0,
+0,
+680,
+689
+],
+"src_size": [
+680,
+689
+],
+"pmcid": "PMC11065732",
+"doi": "10.1016/j.xrrt.2024.01.007",
+"first_author": "Brahmbhatt PS",
+"year": "2024",
+"figure": "Figure 14",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "Grashey",
+"side": "",
+"design": "[named in article: Zimmer Biomet]",
+"notes": "single image 680x689; acromial fracture with inferior tilt (arrow); image orientation suggests left, case described as right; has pre-op pair: PMC11065732_fig1.jpg"
+},
+{
+"file": "pmc/PMC11065732_fig18.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/464d/11065732/86761e56a0e9/gr18.jpg",
+"box": [
+0,
+0,
+680,
+626
+],
+"src_size": [
+680,
+626
+],
+"pmcid": "PMC11065732",
+"doi": "10.1016/j.xrrt.2024.01.007",
+"first_author": "Brahmbhatt PS",
+"year": "2024",
+"figure": "Figure 18",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "Grashey",
+"side": "L",
+"design": "[named in article: Zimmer Biomet]",
+"notes": "single image 680x626; stable implant, fracture healing (arrows); 'L DJ' marker burnt in; has pre-op pair: PMC11065732_fig1.jpg"
+},
+{
+"file": "pmc/PMC11065732_fig8.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/464d/11065732/6fa69fbe2f2d/gr8.jpg",
+"box": [
+0,
+0,
+752,
+956
+],
+"src_size": [
+752,
+956
+],
+"pmcid": "PMC11065732",
+"doi": "10.1016/j.xrrt.2024.01.007",
+"first_author": "Brahmbhatt PS",
+"year": "2024",
+"figure": "Figure 8",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "Grashey",
+"side": "R",
+"design": "[named in article: Zimmer Biomet]",
+"notes": "single image 752x956; scapular fracture inferior neck to medial spine (arrows); has pre-op pair: PMC11065732_fig1.jpg"
+},
+{
+"file": "pmc/PMC11084768_fig3_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/1070/11084768/7b9f33535b97/jcm-13-02512-g003.jpg",
+"box": [
+0,
+0,
+393,
+568
+],
+"src_size": [
+786,
+568
+],
+"pmcid": "PMC11084768",
+"doi": "10.3390/jcm13092512",
+"first_author": "Andriollo L",
+"year": "2024",
+"figure": "Figure 3",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "R",
+"design": "[named in article: Equinoxe; Exactech]",
+"notes": "panel a crop 393x568 px of PMC11084768_fig3.jpg; final follow-up, left half of figure (right shoulder by orientation)"
+},
+{
+"file": "pmc/PMC11084768_fig3_b.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/1070/11084768/7b9f33535b97/jcm-13-02512-g003.jpg",
+"box": [
+393,
+0,
+786,
+568
+],
+"src_size": [
+786,
+568
+],
+"pmcid": "PMC11084768",
+"doi": "10.3390/jcm13092512",
+"first_author": "Andriollo L",
+"year": "2024",
+"figure": "Figure 3",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "L",
+"design": "[named in article: Equinoxe; Exactech]",
+"notes": "panel b crop 393x568 px of PMC11084768_fig3.jpg; final follow-up, right half of figure (left shoulder by orientation; bilateral RSA)"
+},
+{
+"file": "pmc/PMC11093792_fig1_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/cc54/11093792/cbf84dd10f9c/402_2024_5321_Fig1_HTML.jpg",
+"box": [
+0,
+0,
+373,
+545
+],
+"src_size": [
+762,
+545
+],
+"pmcid": "PMC11093792",
+"doi": "10.1007/s00402-024-05321-6",
+"first_author": "Claro R",
+"year": "2024",
+"figure": "Fig. 1",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "[named in article: Stryker; BIO-RSA]",
+"notes": "panel a crop 373x545 px of PMC11093792_fig1.jpg; immediate post-op"
+},
+{
+"file": "pmc/PMC11093792_fig1_b.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/cc54/11093792/cbf84dd10f9c/402_2024_5321_Fig1_HTML.jpg",
+"box": [
+389,
+0,
+762,
+545
+],
+"src_size": [
+762,
+545
+],
+"pmcid": "PMC11093792",
+"doi": "10.1007/s00402-024-05321-6",
+"first_author": "Claro R",
+"year": "2024",
+"figure": "Fig. 1",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "[named in article: Stryker; BIO-RSA]",
+"notes": "panel b crop 373x545 px of PMC11093792_fig1.jpg; 37 months, proximal humeral cortical thinning/osteopenia (stress shielding), same patient"
+},
+{
+"file": "pmc/PMC11180523_fig4.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/afad/11180523/e03cc78a7f87/cureus-0016-00000060491-i04.jpg",
+"box": [
+0,
+0,
+750,
+845
+],
+"src_size": [
+750,
+845
+],
+"pmcid": "PMC11180523",
+"doi": "10.7759/cureus.60491",
+"first_author": "Webber K",
+"year": "2024",
+"figure": "Figure 4",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "R",
+"design": "[named in article: Arrow]",
+"notes": "single image 750x845; 6 months after RTSA with long-stem allograft-prosthetic composite; R marker with tech initials"
+},
+{
+"file": "pmc/PMC11326073_img3.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/f451/11326073/e64bfd5af6fe/cpcem-8-302-g003.jpg",
+"box": [
+0,
+0,
+694,
+740
+],
+"src_size": [
+694,
+740
+],
+"pmcid": "PMC11326073",
+"doi": "10.5811/cpcem.7200",
+"first_author": "Akinosho K",
+"year": "2024",
+"figure": "Image 3",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "R",
+"design": "",
+"notes": "single image 694x740; 13 days after dislocation of outpatient RTSA (reduced); 'PORTABLE EXTERNAL R' burnt in; rotated film"
+},
+{
+"file": "pmc/PMC11329031_fig3_c.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/0dbb/11329031/cee06c8a90e6/gr3.jpg",
+"box": [
+0,
+392,
+446,
+753
+],
+"src_size": [
+750,
+753
+],
+"pmcid": "PMC11329031",
+"doi": "10.1016/j.xrrt.2024.05.001",
+"first_author": "Alzahabi M",
+"year": "2024",
+"figure": "Figure 3",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "R",
+"design": "",
+"notes": "panel c crop 446x361 px of PMC11329031_fig3.jpg; bottom-left panel, final RTSA (sternal wires in field)"
+},
+{
+"file": "pmc/PMC11329796_fig1_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/3428/11329796/d29671868689/cureus-0016-00000064776-i01.jpg",
+"box": [
+0,
+0,
+368,
+516
+],
+"src_size": [
+750,
+516
+],
+"pmcid": "PMC11329796",
+"doi": "10.7759/cureus.64776",
+"first_author": "Park MK",
+"year": "2024",
+"figure": "Figure 1",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "pre",
+"view": "AP",
+"side": "R",
+"design": "",
+"notes": "panel a crop 368x516 px of PMC11329796_fig1.jpg; pre-op Charcot arthropathy; post-op pair: PMC11329796_fig5_a.jpg"
+},
+{
+"file": "pmc/PMC11329796_fig5_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/3428/11329796/7fe86a167e32/cureus-0016-00000064776-i05.jpg",
+"box": [
+0,
+0,
+375,
+384
+],
+"src_size": [
+750,
+384
+],
+"pmcid": "PMC11329796",
+"doi": "10.7759/cureus.64776",
+"first_author": "Park MK",
+"year": "2024",
+"figure": "Figure 5",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "R",
+"design": "",
+"notes": "panel a crop 375x384 px of PMC11329796_fig5.jpg; dislocated RTSA (Charcot shoulder); has pre-op pair: PMC11329796_fig1_a.jpg"
+},
+{
+"file": "pmc/PMC11372038_fig7_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/0f89/11372038/c6278da2b9ef/10195_2024_784_Fig7_HTML.jpg",
+"box": [
+0,
+0,
+375,
+424
+],
+"src_size": [
+797,
+424
+],
+"pmcid": "PMC11372038",
+"doi": "10.1186/s10195-024-00784-0",
+"first_author": "Baldari A",
+"year": "2024",
+"figure": "Fig. 7",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "pre",
+"view": "AP",
+"side": "",
+"design": "",
+"notes": "panel a crop 375x424 px of PMC11372038_fig7.jpg; antibiotic-loaded spacer before revision; post-op pair: PMC11372038_fig7_b.jpg"
+},
+{
+"file": "pmc/PMC11372038_fig7_b.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/0f89/11372038/c6278da2b9ef/10195_2024_784_Fig7_HTML.jpg",
+"box": [
+375,
+0,
+797,
+424
+],
+"src_size": [
+797,
+424
+],
+"pmcid": "PMC11372038",
+"doi": "10.1186/s10195-024-00784-0",
+"first_author": "Baldari A",
+"year": "2024",
+"figure": "Fig. 7",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "",
+"notes": "panel b crop 422x424 px of PMC11372038_fig7.jpg; revision reverse prosthesis with allograft reconstruction; has pre-op pair: PMC11372038_fig7_a.jpg"
+},
+{
+"file": "pmc/PMC11401559_fig6.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/64b4/11401559/5d5a6ff4d4dd/gr6.jpg",
+"box": [
+0,
+0,
+680,
+671
+],
+"src_size": [
+680,
+671
+],
+"pmcid": "PMC11401559",
+"doi": "10.1016/j.jseint.2024.05.010",
+"first_author": "Takayama K",
+"year": "2024",
+"figure": "Figure 6",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "[named in article: Zimmer Biomet; Trabecular Metal Reverse; Comprehensive; Arrow]",
+"notes": "single image 680x671; immediate post-op; arrows = lateral radiolucent zone (initial gap) of cementless stem"
+},
+{
+"file": "pmc/PMC11411351_fig11.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/f226/11411351/4a55f799b913/gr11.jpg",
+"box": [
+0,
+0,
+664,
+1052
+],
+"src_size": [
+664,
+1052
+],
+"pmcid": "PMC11411351",
+"doi": "10.1016/j.eats.2024.103050",
+"first_author": "L\u00e4dermann A",
+"year": "2024",
+"figure": "Fig 11",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "R",
+"design": "[named in article: Arthrex; Stryker; Medacta]",
+"notes": "single image 664x1052; scapular spine fracture with inferior tilt; 'D' (droite) and 'RI' (internal rotation) burnt in"
+},
+{
+"file": "pmc/PMC11500233_fig6_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/be56/11500233/cd4f34624cbd/10.1177_24715492241292857-fig6.jpg",
+"box": [
+0,
+0,
+388,
+422
+],
+"src_size": [
+777,
+444
+],
+"pmcid": "PMC11500233",
+"doi": "10.1177/24715492241292857",
+"first_author": "Lajoinie L",
+"year": "2024",
+"figure": "Figure 6",
+"licence": "CC BY-NC 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+"pre_or_post": "pre",
+"view": "AP",
+"side": "",
+"design": "[named in article: Tornier; Stryker]",
+"notes": "panel a crop 388x422 px of PMC11500233_fig6.jpg; pyrocarbon humeral hemiarthroplasty (HSA) before conversion; post-op pair: PMC11500233_fig6_b.jpg"
+},
+{
+"file": "pmc/PMC11500233_fig6_b.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/be56/11500233/cd4f34624cbd/10.1177_24715492241292857-fig6.jpg",
+"box": [
+388,
+0,
+777,
+422
+],
+"src_size": [
+777,
+444
+],
+"pmcid": "PMC11500233",
+"doi": "10.1177/24715492241292857",
+"first_author": "Lajoinie L",
+"year": "2024",
+"figure": "Figure 6",
+"licence": "CC BY-NC 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "[named in article: Tornier; Stryker]",
+"notes": "panel b crop 389x422 px of PMC11500233_fig6.jpg; after conversion HSA to RSA; has pre-op pair: PMC11500233_fig6_a.jpg"
+},
+{
+"file": "pmc/PMC11508849_fig8_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/9a55/11508849/7fa027b894ff/jcm-13-06290-g008.jpg",
+"box": [
+0,
+0,
+315,
+570
+],
+"src_size": [
+798,
+606
+],
+"pmcid": "PMC11508849",
+"doi": "10.3390/jcm13206290",
+"first_author": "Kang HW",
+"year": "2024",
+"figure": "Figure 8",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "L",
+"design": "[named in article: Zimmer Biomet]",
+"notes": "panel a crop 315x570 px of PMC11508849_fig8.jpg; RSA with proximal humeral bone loss before revision (L marker)"
+},
+{
+"file": "pmc/PMC11514076_fig1_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/05bc/11514076/8b9880104a00/gr1.jpg",
+"box": [
+0,
+0,
+406,
+511
+],
+"src_size": [
+751,
+511
+],
+"pmcid": "PMC11514076",
+"doi": "10.1016/j.xrrt.2024.06.001",
+"first_author": "Lante E",
+"year": "2024",
+"figure": "Figure 1",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "pre",
+"view": "AP",
+"side": "R",
+"design": "[named in article: Arthrex; Zimmer Biomet; Trabecular Metal Reverse]",
+"notes": "panel a crop 406x511 px of PMC11514076_fig1.jpg; posterior fracture-dislocation, right (D); post-op pair: PMC11514076_fig3_a.jpg",
+"head_label": {
+"cx": 0.38,
+"cy": 0.32,
+"r": 0.14,
+"units": "fractions of crop width (cx, r) and height (cy); eyeballed, about \u00b10.05"
+}
+},
+{
+"file": "pmc/PMC11514076_fig1_b.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/05bc/11514076/8b9880104a00/gr1.jpg",
+"box": [
+413,
+0,
+751,
+511
+],
+"src_size": [
+751,
+511
+],
+"pmcid": "PMC11514076",
+"doi": "10.1016/j.xrrt.2024.06.001",
+"first_author": "Lante E",
+"year": "2024",
+"figure": "Figure 1",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "pre",
+"view": "AP",
+"side": "L",
+"design": "[named in article: Arthrex; Zimmer Biomet; Trabecular Metal Reverse]",
+"notes": "panel b crop 338x511 px of PMC11514076_fig1.jpg; posterior fracture-dislocation, left (G); post-op pair: PMC11514076_fig3_c.jpg",
+"head_label": {
+"cx": 0.57,
+"cy": 0.38,
+"r": 0.12,
+"units": "fractions of crop width (cx, r) and height (cy); eyeballed, about \u00b10.05"
+}
+},
+{
+"file": "pmc/PMC11514076_fig3_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/05bc/11514076/9dcf728c3c40/gr3.jpg",
+"box": [
+0,
+0,
+363,
+532
+],
+"src_size": [
+751,
+1065
+],
+"pmcid": "PMC11514076",
+"doi": "10.1016/j.xrrt.2024.06.001",
+"first_author": "Lante E",
+"year": "2024",
+"figure": "Figure 3",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "R",
+"design": "[named in article: Arthrex; Zimmer Biomet; Trabecular Metal Reverse]",
+"notes": "panel a crop 363x532 px of PMC11514076_fig3.jpg; 6 weeks post-op right RSA (D); has pre-op pair: PMC11514076_fig1_a.jpg"
+},
+{
+"file": "pmc/PMC11514076_fig3_c.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/05bc/11514076/9dcf728c3c40/gr3.jpg",
+"box": [
+0,
+532,
+363,
+1065
+],
+"src_size": [
+751,
+1065
+],
+"pmcid": "PMC11514076",
+"doi": "10.1016/j.xrrt.2024.06.001",
+"first_author": "Lante E",
+"year": "2024",
+"figure": "Figure 3",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "L",
+"design": "[named in article: Arthrex; Zimmer Biomet; Trabecular Metal Reverse]",
+"notes": "panel c crop 363x533 px of PMC11514076_fig3.jpg; 6 weeks post-op left RSA (G), same patient; has pre-op pair: PMC11514076_fig1_b.jpg"
+},
+{
+"file": "pmc/PMC11514090_fig1.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/bc52/11514090/4cd0c7e58761/gr1.jpg",
+"box": [
+0,
+0,
+768,
+689
+],
+"src_size": [
+768,
+689
+],
+"pmcid": "PMC11514090",
+"doi": "10.1016/j.xrrt.2023.04.003",
+"first_author": "Anastasio AT",
+"year": "2024",
+"figure": "Figure 1",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "pre",
+"view": "AP",
+"side": "R",
+"design": "[named in article: Stryker]",
+"notes": "single image 768x689; pre-op chronic anteroinferior dislocation; dark, rotated, low quality; post-op pair: PMC11514090_fig10.jpg, PMC11514090_fig8.jpg"
+},
+{
+"file": "pmc/PMC11514090_fig10.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/bc52/11514090/38253db158ca/gr10.jpg",
+"box": [
+0,
+0,
+768,
+584
+],
+"src_size": [
+768,
+584
+],
+"pmcid": "PMC11514090",
+"doi": "10.1016/j.xrrt.2023.04.003",
+"first_author": "Anastasio AT",
+"year": "2024",
+"figure": "Figure 10",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "R",
+"design": "[named in article: Stryker]",
+"notes": "single image 768x584; 2-year follow-up upright AP; has pre-op pair: PMC11514090_fig1.jpg"
+},
+{
+"file": "pmc/PMC11514090_fig8.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/bc52/11514090/2f796eb88347/gr8.jpg",
+"box": [
+0,
+0,
+768,
+671
+],
+"src_size": [
+768,
+671
+],
+"pmcid": "PMC11514090",
+"doi": "10.1016/j.xrrt.2023.04.003",
+"first_author": "Anastasio AT",
+"year": "2024",
+"figure": "Figure 8",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "R",
+"design": "[named in article: Stryker]",
+"notes": "single image 768x671; immediate post-op; R marker with tech number; has pre-op pair: PMC11514090_fig1.jpg"
+},
+{
+"file": "pmc/PMC11546419_fig1_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/3cb4/11546419/d385ed2a4438/jcm-13-06363-g001.jpg",
+"box": [
+0,
+0,
+357,
+579
+],
+"src_size": [
+687,
+616
+],
+"pmcid": "PMC11546419",
+"doi": "10.3390/jcm13216363",
+"first_author": "Hochberger F",
+"year": "2024",
+"figure": "Figure 1",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "[named in article: Tornier; Ascend Flex; Stryker; Aequalis Ascend Flex]",
+"notes": "panel a crop 357x579 px of PMC11546419_fig1.jpg; cementless short-stem RSA"
+},
+{
+"file": "pmc/PMC11583225_fig3_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/fcec/11583225/de5964cc1ade/AOTT-D-20-00387-g03.jpg",
+"box": [
+0,
+0,
+348,
+382
+],
+"src_size": [
+697,
+382
+],
+"pmcid": "PMC11583225",
+"doi": "10.5152/j.aott.2021.20387",
+"first_author": "Karademir G",
+"year": "2021",
+"figure": "Figure 3. a, b",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "pre",
+"view": "AP",
+"side": "",
+"design": "[named in article: DePuy; Biomet; Delta Xtend]",
+"notes": "panel a crop 348x382 px of PMC11583225_fig3.jpg; failed locking plate ORIF (pre-RSA); post-op pair: PMC11583225_fig3_b.jpg"
+},
+{
+"file": "pmc/PMC11583225_fig3_b.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/fcec/11583225/de5964cc1ade/AOTT-D-20-00387-g03.jpg",
+"box": [
+348,
+0,
+697,
+382
+],
+"src_size": [
+697,
+382
+],
+"pmcid": "PMC11583225",
+"doi": "10.5152/j.aott.2021.20387",
+"first_author": "Karademir G",
+"year": "2021",
+"figure": "Figure 3. a, b",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "[named in article: DePuy; Biomet; Delta Xtend]",
+"notes": "panel b crop 349x382 px of PMC11583225_fig3.jpg; after conversion to RSA; has pre-op pair: PMC11583225_fig3_a.jpg"
+},
+{
+"file": "pmc/PMC11583225_fig4_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/fcec/11583225/7ab11e940644/AOTT-D-20-00387-g04.jpg",
+"box": [
+0,
+0,
+348,
+372
+],
+"src_size": [
+697,
+372
+],
+"pmcid": "PMC11583225",
+"doi": "10.5152/j.aott.2021.20387",
+"first_author": "Karademir G",
+"year": "2021",
+"figure": "Figure 4. a, b",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "pre",
+"view": "AP",
+"side": "",
+"design": "[named in article: DePuy; Biomet; Delta Xtend]",
+"notes": "panel a crop 348x372 px of PMC11583225_fig4.jpg; hemiarthroplasty 26 months, superior migration (pre-RSA); post-op pair: PMC11583225_fig4_b.jpg"
+},
+{
+"file": "pmc/PMC11583225_fig4_b.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/fcec/11583225/7ab11e940644/AOTT-D-20-00387-g04.jpg",
+"box": [
+348,
+0,
+697,
+372
+],
+"src_size": [
+697,
+372
+],
+"pmcid": "PMC11583225",
+"doi": "10.5152/j.aott.2021.20387",
+"first_author": "Karademir G",
+"year": "2021",
+"figure": "Figure 4. a, b",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "[named in article: DePuy; Biomet; Delta Xtend]",
+"notes": "panel b crop 349x372 px of PMC11583225_fig4.jpg; after revision to RSA; has pre-op pair: PMC11583225_fig4_a.jpg"
+},
+{
+"file": "pmc/PMC11583231_fig2.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/8727/11583231/a0dec5fdf7c3/AOTT-D-21-00189-g02.jpg",
+"box": [
+0,
+0,
+697,
+698
+],
+"src_size": [
+697,
+698
+],
+"pmcid": "PMC11583231",
+"doi": "10.5152/j.aott.2021.21189",
+"first_author": "U\u00e7an V",
+"year": "2021",
+"figure": "Figure 2",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "[named in article: Biomet; Comprehensive Reverse]",
+"notes": "single image 697x698; ANNOTATED: RSA angle lines, label 'RSA Angle: -4 deg'; medialized inlay prosthesis"
+},
+{
+"file": "pmc/PMC11583231_fig3.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/8727/11583231/ded3078a7321/AOTT-D-21-00189-g03.jpg",
+"box": [
+0,
+0,
+697,
+696
+],
+"src_size": [
+697,
+696
+],
+"pmcid": "PMC11583231",
+"doi": "10.5152/j.aott.2021.21189",
+"first_author": "U\u00e7an V",
+"year": "2021",
+"figure": "Figure 3",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "[named in article: Biomet; Comprehensive Reverse]",
+"notes": "single image 697x696; ANNOTATED: RSA angle lines, label 'RSA Angle: -2 deg'; lateralized onlay prosthesis"
+},
+{
+"file": "pmc/PMC11595365_fig1_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b9e5/11595365/f5c0c65a2858/jcm-13-06967-g001.jpg",
+"box": [
+0,
+0,
+382,
+514
+],
+"src_size": [
+764,
+1027
+],
+"pmcid": "PMC11595365",
+"doi": "10.3390/jcm13226967",
+"first_author": "Rotman D",
+"year": "2024",
+"figure": "Figure 1",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "pre",
+"view": "AP",
+"side": "",
+"design": "Tornier Aequalis Reversed Fracture",
+"notes": "panel a crop 382x514 px of PMC11595365_fig1.jpg; 3-part proximal humerus fracture; post-op pair: PMC11595365_fig1_c.jpg, PMC11595365_fig1_d.jpg",
+"head_label": {
+"cx": 0.39,
+"cy": 0.47,
+"r": 0.2,
+"units": "fractions of crop width (cx, r) and height (cy); eyeballed, about \u00b10.05"
+}
+},
+{
+"file": "pmc/PMC11595365_fig1_c.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b9e5/11595365/f5c0c65a2858/jcm-13-06967-g001.jpg",
+"box": [
+0,
+514,
+382,
+1027
+],
+"src_size": [
+764,
+1027
+],
+"pmcid": "PMC11595365",
+"doi": "10.3390/jcm13226967",
+"first_author": "Rotman D",
+"year": "2024",
+"figure": "Figure 1",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "Tornier Aequalis Reversed Fracture",
+"notes": "panel c crop 382x513 px of PMC11595365_fig1.jpg; 6 weeks, greater tuberosity migration; has pre-op pair: PMC11595365_fig1_a.jpg"
+},
+{
+"file": "pmc/PMC11595365_fig1_d.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b9e5/11595365/f5c0c65a2858/jcm-13-06967-g001.jpg",
+"box": [
+382,
+514,
+764,
+1027
+],
+"src_size": [
+764,
+1027
+],
+"pmcid": "PMC11595365",
+"doi": "10.3390/jcm13226967",
+"first_author": "Rotman D",
+"year": "2024",
+"figure": "Figure 1",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "Tornier Aequalis Reversed Fracture",
+"notes": "panel d crop 382x513 px of PMC11595365_fig1.jpg; 3.5 months, tuberosity resorbed; has pre-op pair: PMC11595365_fig1_a.jpg"
+},
+{
+"file": "pmc/PMC11595365_fig2_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b9e5/11595365/2f7b0bb3a9af/jcm-13-06967-g002.jpg",
+"box": [
+0,
+0,
+370,
+496
+],
+"src_size": [
+740,
+992
+],
+"pmcid": "PMC11595365",
+"doi": "10.3390/jcm13226967",
+"first_author": "Rotman D",
+"year": "2024",
+"figure": "Figure 2",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "pre",
+"view": "AP",
+"side": "",
+"design": "DePuy Delta Xtend",
+"notes": "panel a crop 370x496 px of PMC11595365_fig2.jpg; 4-part proximal humerus fracture; post-op pair: PMC11595365_fig2_c.jpg, PMC11595365_fig2_d.jpg",
+"head_label": {
+"cx": 0.4,
+"cy": 0.42,
+"r": 0.14,
+"units": "fractions of crop width (cx, r) and height (cy); eyeballed, about \u00b10.05"
+}
+},
+{
+"file": "pmc/PMC11595365_fig2_c.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b9e5/11595365/2f7b0bb3a9af/jcm-13-06967-g002.jpg",
+"box": [
+0,
+496,
+370,
+992
+],
+"src_size": [
+740,
+992
+],
+"pmcid": "PMC11595365",
+"doi": "10.3390/jcm13226967",
+"first_author": "Rotman D",
+"year": "2024",
+"figure": "Figure 2",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "DePuy Delta Xtend (cemented)",
+"notes": "panel c crop 370x496 px of PMC11595365_fig2.jpg; 4 weeks post-op; has pre-op pair: PMC11595365_fig2_a.jpg"
+},
+{
+"file": "pmc/PMC11595365_fig2_d.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b9e5/11595365/2f7b0bb3a9af/jcm-13-06967-g002.jpg",
+"box": [
+370,
+496,
+740,
+992
+],
+"src_size": [
+740,
+992
+],
+"pmcid": "PMC11595365",
+"doi": "10.3390/jcm13226967",
+"first_author": "Rotman D",
+"year": "2024",
+"figure": "Figure 2",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "DePuy Delta Xtend (cemented)",
+"notes": "panel d crop 370x496 px of PMC11595365_fig2.jpg; 15 months, tuberosity healed; has pre-op pair: PMC11595365_fig2_a.jpg"
+},
+{
+"file": "pmc/PMC11620479_fig6_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/5241/11620479/7baaeb771372/cureus-0016-00000073075-i06.jpg",
+"box": [
+0,
+0,
+375,
+317
+],
+"src_size": [
+750,
+317
+],
+"pmcid": "PMC11620479",
+"doi": "10.7759/cureus.73075",
+"first_author": "Younis Z",
+"year": "2024",
+"figure": "Figure 6",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "pre",
+"view": "AP",
+"side": "L",
+"design": "",
+"notes": "panel a crop 375x317 px of PMC11620479_fig6.jpg; proximal humerus fracture (initial); post-op pair: PMC11620479_fig9.jpg",
+"head_label": {
+"cx": 0.71,
+"cy": 0.52,
+"r": 0.1,
+"units": "fractions of crop width (cx, r) and height (cy); eyeballed, about \u00b10.05"
+}
+},
+{
+"file": "pmc/PMC11620479_fig9.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/5241/11620479/d3fab42d6bf3/cureus-0016-00000073075-i09.jpg",
+"box": [
+0,
+0,
+750,
+865
+],
+"src_size": [
+750,
+865
+],
+"pmcid": "PMC11620479",
+"doi": "10.7759/cureus.73075",
+"first_author": "Younis Z",
+"year": "2024",
+"figure": "Figure 9",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "L",
+"design": "",
+"notes": "single image 750x865; post-op RSA after failed ORIF; photographed film; L marker; has pre-op pair: PMC11620479_fig6_a.jpg"
+},
+{
+"file": "pmc/PMC11856366_fig1_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/ee1f/11856366/bd45c65833a7/jcm-14-01393-g001.jpg",
+"box": [
+0,
+0,
+385,
+538
+],
+"src_size": [
+770,
+538
+],
+"pmcid": "PMC11856366",
+"doi": "10.3390/jcm14041393",
+"first_author": "\u015eahin K",
+"year": "2025",
+"figure": "Figure 1",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "[named in article: BIO-RSA; Biomet; Comprehensive; Lima; SMR Reverse; LimaCorporate]",
+"notes": "panel a crop 385x538 px of PMC11856366_fig1.jpg; ANNOTATED: LSA lines on true AP"
+},
+{
+"file": "pmc/PMC11856366_fig1_b.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/ee1f/11856366/bd45c65833a7/jcm-14-01393-g001.jpg",
+"box": [
+385,
+0,
+770,
+538
+],
+"src_size": [
+770,
+538
+],
+"pmcid": "PMC11856366",
+"doi": "10.3390/jcm14041393",
+"first_author": "\u015eahin K",
+"year": "2025",
+"figure": "Figure 1",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "[named in article: BIO-RSA; Biomet; Comprehensive; Lima; SMR Reverse; LimaCorporate]",
+"notes": "panel b crop 385x538 px of PMC11856366_fig1.jpg; ANNOTATED: DSA lines on true AP (same film)"
+},
+{
+"file": "pmc/PMC11876088_fig1_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/83d3/11876088/5244f126b8b3/cureus-0017-00000079993-i01.jpg",
+"box": [
+0,
+0,
+375,
+281
+],
+"src_size": [
+750,
+281
+],
+"pmcid": "PMC11876088",
+"doi": "10.7759/cureus.79993",
+"first_author": "Cronin JT",
+"year": "2025",
+"figure": "Figure 1",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "pre",
+"view": "AP",
+"side": "L",
+"design": "[named in article: DePuy]",
+"notes": "panel a crop 375x281 px of PMC11876088_fig1.jpg; end-stage cuff tear arthropathy; post-op pair: PMC11876088_fig3_a.jpg, PMC11876088_fig4_a.jpg",
+"head_label": {
+"cx": 0.7,
+"cy": 0.44,
+"r": 0.1,
+"units": "fractions of crop width (cx, r) and height (cy); eyeballed, about \u00b10.05"
+}
+},
+{
+"file": "pmc/PMC11876088_fig3_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/83d3/11876088/dc2c3be9dfee/cureus-0017-00000079993-i03.jpg",
+"box": [
+0,
+0,
+362,
+282
+],
+"src_size": [
+750,
+563
+],
+"pmcid": "PMC11876088",
+"doi": "10.7759/cureus.79993",
+"first_author": "Cronin JT",
+"year": "2025",
+"figure": "Figure 3",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "L",
+"design": "[named in article: DePuy]",
+"notes": "panel a crop 362x282 px of PMC11876088_fig3.jpg; 3 weeks post-op; has pre-op pair: PMC11876088_fig1_a.jpg"
+},
+{
+"file": "pmc/PMC11876088_fig4_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/83d3/11876088/d545a63053be/cureus-0017-00000079993-i04.jpg",
+"box": [
+0,
+0,
+375,
+281
+],
+"src_size": [
+750,
+281
+],
+"pmcid": "PMC11876088",
+"doi": "10.7759/cureus.79993",
+"first_author": "Cronin JT",
+"year": "2025",
+"figure": "Figure 4",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "L",
+"design": "[named in article: DePuy]",
+"notes": "panel a crop 375x281 px of PMC11876088_fig4.jpg; 6 months, mildly angulated acromion fracture (arrow); has pre-op pair: PMC11876088_fig1_a.jpg"
+},
+{
+"file": "pmc/PMC11902912_fig1.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/8c18/11902912/0c2457d789e1/cureus-0017-00000078821-i01.jpg",
+"box": [
+0,
+0,
+750,
+527
+],
+"src_size": [
+750,
+527
+],
+"pmcid": "PMC11902912",
+"doi": "10.7759/cureus.78821",
+"first_author": "Gutowski CT",
+"year": "2025",
+"figure": "Figure 1",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "pre",
+"view": "Grashey",
+"side": "L",
+"design": "[named in article: Stryker]",
+"notes": "single image 750x527; pre-op left (bilateral case); L marker; post-op pair: PMC11902912_fig13.jpg, PMC11902912_fig17.jpg",
+"head_label": {
+"cx": 0.7,
+"cy": 0.42,
+"r": 0.08,
+"units": "fractions of crop width (cx, r) and height (cy); eyeballed, about \u00b10.05"
+}
+},
+{
+"file": "pmc/PMC11902912_fig3.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/8c18/11902912/df04ad798d66/cureus-0017-00000078821-i03.jpg",
+"box": [
+0,
+0,
+750,
+553
+],
+"src_size": [
+750,
+553
+],
+"pmcid": "PMC11902912",
+"doi": "10.7759/cureus.78821",
+"first_author": "Gutowski CT",
+"year": "2025",
+"figure": "Figure 3",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "pre",
+"view": "Grashey",
+"side": "R",
+"design": "[named in article: Stryker]",
+"notes": "single image 750x553; pre-op right (bilateral case); R marker; post-op pair: PMC11902912_fig8.jpg, PMC11902912_fig15.jpg",
+"head_label": {
+"cx": 0.36,
+"cy": 0.41,
+"r": 0.11,
+"units": "fractions of crop width (cx, r) and height (cy); eyeballed, about \u00b10.05"
+}
+},
+{
+"file": "pmc/PMC11902912_fig8.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/8c18/11902912/84851613ccc3/cureus-0017-00000078821-i08.jpg",
+"box": [
+0,
+0,
+750,
+704
+],
+"src_size": [
+750,
+704
+],
+"pmcid": "PMC11902912",
+"doi": "10.7759/cureus.78821",
+"first_author": "Gutowski CT",
+"year": "2025",
+"figure": "Figure 8",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "R",
+"design": "[named in article: Stryker]",
+"notes": "single image 750x704; post-op right RSA; has pre-op pair: PMC11902912_fig3.jpg"
+},
+{
+"file": "pmc/PMC11902912_fig13.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/8c18/11902912/f8488ae8bd0f/cureus-0017-00000078821-i13.jpg",
+"box": [
+0,
+0,
+750,
+632
+],
+"src_size": [
+750,
+632
+],
+"pmcid": "PMC11902912",
+"doi": "10.7759/cureus.78821",
+"first_author": "Gutowski CT",
+"year": "2025",
+"figure": "Figure 13",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "L",
+"design": "[named in article: Stryker]",
+"notes": "single image 750x632; post-op left rTSA with custom glenoid implant; 'L post op done in or' burnt in; has pre-op pair: PMC11902912_fig1.jpg"
+},
+{
+"file": "pmc/PMC11902912_fig15.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/8c18/11902912/4836979fb4bc/cureus-0017-00000078821-i15.jpg",
+"box": [
+0,
+0,
+750,
+854
+],
+"src_size": [
+750,
+854
+],
+"pmcid": "PMC11902912",
+"doi": "10.7759/cureus.78821",
+"first_author": "Gutowski CT",
+"year": "2025",
+"figure": "Figure 15",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "R",
+"design": "[named in article: Stryker]",
+"notes": "single image 750x854; 1-year follow-up right; R marker; has pre-op pair: PMC11902912_fig3.jpg"
+},
+{
+"file": "pmc/PMC11902912_fig17.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/8c18/11902912/bab3856fa297/cureus-0017-00000078821-i17.jpg",
+"box": [
+0,
+0,
+750,
+871
+],
+"src_size": [
+750,
+871
+],
+"pmcid": "PMC11902912",
+"doi": "10.7759/cureus.78821",
+"first_author": "Gutowski CT",
+"year": "2025",
+"figure": "Figure 17",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "L",
+"design": "[named in article: Stryker]",
+"notes": "single image 750x871; 1-year follow-up left (custom glenoid); L marker; has pre-op pair: PMC11902912_fig1.jpg"
+},
+{
+"file": "pmc/PMC11923004_fig2_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/673b/11923004/513ff3fcaceb/590_2025_4227_Fig2_HTML.jpg",
+"box": [
+0,
+0,
+322,
+624
+],
+"src_size": [
+643,
+624
+],
+"pmcid": "PMC11923004",
+"doi": "10.1007/s00590-025-04227-2",
+"first_author": "Allio N",
+"year": "2025",
+"figure": "Fig. 2",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "R",
+"design": "",
+"notes": "panel a crop 322x624 px of PMC11923004_fig2.jpg; tuberosities reinserted (fracture RSA); 'DROIT' burnt in"
+},
+{
+"file": "pmc/PMC11923004_fig2_b.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/673b/11923004/513ff3fcaceb/590_2025_4227_Fig2_HTML.jpg",
+"box": [
+322,
+0,
+643,
+624
+],
+"src_size": [
+643,
+624
+],
+"pmcid": "PMC11923004",
+"doi": "10.1007/s00590-025-04227-2",
+"first_author": "Allio N",
+"year": "2025",
+"figure": "Fig. 2",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "R",
+"design": "",
+"notes": "panel b crop 321x624 px of PMC11923004_fig2.jpg; tuberosities not reinserted (different patient); 'DROIT' burnt in"
+},
+{
+"file": "pmc/PMC12027880_fig4_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/2e64/12027880/0caf8b706c09/jcm-14-02763-g004.jpg",
+"box": [
+0,
+0,
+356,
+344
+],
+"src_size": [
+726,
+344
+],
+"pmcid": "PMC12027880",
+"doi": "10.3390/jcm14082763",
+"first_author": "Marescalchi M",
+"year": "2025",
+"figure": "Figure 4",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "pre",
+"view": "AP",
+"side": "",
+"design": "[named in article: Delta III; BIO-RSA; Exactech]",
+"notes": "panel a crop 356x344 px of PMC12027880_fig4.jpg; pre-op; post-op pair: PMC12027880_fig4_b.jpg"
+},
+{
+"file": "pmc/PMC12027880_fig4_b.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/2e64/12027880/0caf8b706c09/jcm-14-02763-g004.jpg",
+"box": [
+392,
+0,
+726,
+344
+],
+"src_size": [
+726,
+344
+],
+"pmcid": "PMC12027880",
+"doi": "10.3390/jcm14082763",
+"first_author": "Marescalchi M",
+"year": "2025",
+"figure": "Figure 4",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "[named in article: Delta III; BIO-RSA; Exactech]",
+"notes": "panel b crop 334x344 px of PMC12027880_fig4.jpg; post-op RSA placed with GPS navigation; has pre-op pair: PMC12027880_fig4_a.jpg"
+},
+{
+"file": "pmc/PMC12047593_fig3.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/1c97/12047593/06212d3ec48f/gr3.jpg",
+"box": [
+0,
+0,
+680,
+875
+],
+"src_size": [
+680,
+875
+],
+"pmcid": "PMC12047593",
+"doi": "",
+"first_author": "Wengle L",
+"year": "2025",
+"figure": "Figure 3",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "[named in article: Comprehensive; Zimmer; Biomet; Delta Xtend; DePuy]",
+"notes": "single image 680x875; ANNOTATED: inferior acromial tilt lines (cyan) over acromion"
+},
+{
+"file": "pmc/PMC12156067_fig2_pre.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/8814/12156067/5f4812c80a0f/jcm-14-03935-g002.jpg",
+"box": [
+0,
+0,
+386,
+492
+],
+"src_size": [
+773,
+946
+],
+"pmcid": "PMC12156067",
+"doi": "10.3390/jcm14113935",
+"first_author": "Ranieri R",
+"year": "2025",
+"figure": "Figure 2",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "pre",
+"view": "AP",
+"side": "",
+"design": "",
+"notes": "panel pre crop 386x492 px of PMC12156067_fig2.jpg; pre-op with os acromiale; 3D CT inset in lower right of panel; post-op pair: PMC12156067_fig2_1y.jpg",
+"head_label": {
+"cx": 0.42,
+"cy": 0.32,
+"r": 0.22,
+"units": "fractions of crop width (cx, r) and height (cy); eyeballed, about \u00b10.05"
+}
+},
+{
+"file": "pmc/PMC12156067_fig2_1y.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/8814/12156067/5f4812c80a0f/jcm-14-03935-g002.jpg",
+"box": [
+398,
+0,
+773,
+492
+],
+"src_size": [
+773,
+946
+],
+"pmcid": "PMC12156067",
+"doi": "10.3390/jcm14113935",
+"first_author": "Ranieri R",
+"year": "2025",
+"figure": "Figure 2",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "",
+"notes": "panel 1y crop 375x492 px of PMC12156067_fig2.jpg; 1 year after RTSA, inferior tilt of meso-acromion; has pre-op pair: PMC12156067_fig2_pre.jpg"
+},
+{
+"file": "pmc/PMC12221423_fig1_ap.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/c65f/12221423/777efa2bb05b/gr1.jpg",
+"box": [
+0,
+0,
+395,
+437
+],
+"src_size": [
+790,
+437
+],
+"pmcid": "PMC12221423",
+"doi": "10.1016/j.jcot.2025.103096",
+"first_author": "Granata F",
+"year": "2025",
+"figure": "Fig. 1",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "[named in article: SMR; LimaCorporate; Comprehensive]",
+"notes": "panel ap crop 395x437 px of PMC12221423_fig1.jpg; RSA for obstetric brachial plexus palsy sequelae (left half of figure)"
+},
+{
+"file": "pmc/PMC12263477_fig6_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/788a/12263477/c3efce8b8efe/402_2025_5977_Fig6_HTML.jpg",
+"box": [
+0,
+0,
+343,
+342
+],
+"src_size": [
+708,
+698
+],
+"pmcid": "PMC12263477",
+"doi": "10.1007/s00402-025-05977-8",
+"first_author": "Hamersly JS",
+"year": "2025",
+"figure": "Fig. 6",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "pre",
+"view": "AP",
+"side": "",
+"design": "",
+"notes": "panel a crop 343x342 px of PMC12263477_fig6.jpg; pre-op; post-op pair: PMC12263477_fig6_d.jpg",
+"head_label": {
+"cx": 0.34,
+"cy": 0.52,
+"r": 0.14,
+"units": "fractions of crop width (cx, r) and height (cy); eyeballed, about \u00b10.05"
+}
+},
+{
+"file": "pmc/PMC12263477_fig6_d.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/788a/12263477/c3efce8b8efe/402_2025_5977_Fig6_HTML.jpg",
+"box": [
+354,
+342,
+708,
+698
+],
+"src_size": [
+708,
+698
+],
+"pmcid": "PMC12263477",
+"doi": "10.1007/s00402-025-05977-8",
+"first_author": "Hamersly JS",
+"year": "2025",
+"figure": "Fig. 6",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "",
+"notes": "panel d crop 354x356 px of PMC12263477_fig6.jpg; post-op RSA; has pre-op pair: PMC12263477_fig6_a.jpg"
+},
+{
+"file": "pmc/PMC12270513_fig1_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/8435/12270513/e549cf00ff79/cureus-0017-00000086176-i01.jpg",
+"box": [
+0,
+0,
+375,
+354
+],
+"src_size": [
+750,
+708
+],
+"pmcid": "PMC12270513",
+"doi": "10.7759/cureus.86176",
+"first_author": "Ikeda K",
+"year": "2025",
+"figure": "Figure 1",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "pre",
+"view": "AP",
+"side": "",
+"design": "[named in article: BIO-RSA; Aequalis Ascend Flex; Aequalis Reversed II; Stryker]",
+"notes": "panel a crop 375x354 px of PMC12270513_fig1.jpg; pre-op plain radiograph; post-op pair: PMC12270513_fig4_b.jpg",
+"head_label": {
+"cx": 0.41,
+"cy": 0.34,
+"r": 0.14,
+"units": "fractions of crop width (cx, r) and height (cy); eyeballed, about \u00b10.05"
+}
+},
+{
+"file": "pmc/PMC12270513_fig4_b.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/8435/12270513/00ad82ec60e6/cureus-0017-00000086176-i04.jpg",
+"box": [
+0,
+382,
+375,
+942
+],
+"src_size": [
+750,
+942
+],
+"pmcid": "PMC12270513",
+"doi": "10.7759/cureus.86176",
+"first_author": "Ikeda K",
+"year": "2025",
+"figure": "Figure 4",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "[named in article: BIO-RSA; Aequalis Ascend Flex; Aequalis Reversed II; Stryker]",
+"notes": "panel b crop 375x560 px of PMC12270513_fig4.jpg; immediately after surgery; has pre-op pair: PMC12270513_fig1_a.jpg"
+},
+{
+"file": "pmc/PMC12328119_fig3.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/21b2/12328119/e3761638e16f/cios-17-639-g003.jpg",
+"box": [
+0,
+0,
+558,
+555
+],
+"src_size": [
+558,
+555
+],
+"pmcid": "PMC12328119",
+"doi": "10.4055/cios23319",
+"first_author": "Rhee SM",
+"year": "2025",
+"figure": "Fig. 3",
+"licence": "CC BY-NC 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "[named in article: Equinoxe; Aequalis Ascend Flex; Exactech; Tornier]",
+"notes": "single image 558x555; ANNOTATED: deltoid wrapping angle (DWA) and deltoid moment arm (DMA) drawn in yellow"
+},
+{
+"file": "pmc/PMC12423877_fig1.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b959/12423877/3c7e92ad83d4/cureus-0017-00000089858-i01.jpg",
+"box": [
+0,
+0,
+750,
+939
+],
+"src_size": [
+750,
+939
+],
+"pmcid": "PMC12423877",
+"doi": "10.7759/cureus.89858",
+"first_author": "Sakakiyama M",
+"year": "2025",
+"figure": "Figure 1",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "L",
+"design": "",
+"notes": "single image 750x939; dislocated RSA with fluid collection (arrow); caption: left"
+},
+{
+"file": "pmc/PMC12446748_fig1_r.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/a0cc/12446748/d17da495b618/cureus-0017-00000090429-i01.jpg",
+"box": [
+0,
+0,
+375,
+682
+],
+"src_size": [
+750,
+682
+],
+"pmcid": "PMC12446748",
+"doi": "10.7759/cureus.90429",
+"first_author": "Nagasawa J",
+"year": "2025",
+"figure": "Figure 1",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "pre",
+"view": "AP",
+"side": "R",
+"design": "[named in article: Equinoxe; Exactech]",
+"notes": "panel r crop 375x682 px of PMC12446748_fig1.jpg; pre-op right; post-op pair: PMC12446748_fig2_r.jpg, PMC12446748_fig3.jpg"
+},
+{
+"file": "pmc/PMC12446748_fig1_l.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/a0cc/12446748/d17da495b618/cureus-0017-00000090429-i01.jpg",
+"box": [
+375,
+0,
+750,
+682
+],
+"src_size": [
+750,
+682
+],
+"pmcid": "PMC12446748",
+"doi": "10.7759/cureus.90429",
+"first_author": "Nagasawa J",
+"year": "2025",
+"figure": "Figure 1",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "pre",
+"view": "AP",
+"side": "L",
+"design": "[named in article: Equinoxe; Exactech]",
+"notes": "panel l crop 375x682 px of PMC12446748_fig1.jpg; pre-op left; post-op pair: PMC12446748_fig2_l.jpg"
+},
+{
+"file": "pmc/PMC12446748_fig2_r.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/a0cc/12446748/a14470978236/cureus-0017-00000090429-i02.jpg",
+"box": [
+0,
+0,
+380,
+568
+],
+"src_size": [
+750,
+568
+],
+"pmcid": "PMC12446748",
+"doi": "10.7759/cureus.90429",
+"first_author": "Nagasawa J",
+"year": "2025",
+"figure": "Figure 2",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "R",
+"design": "[named in article: Equinoxe; Exactech]",
+"notes": "panel r crop 380x568 px of PMC12446748_fig2.jpg; post-op right RSA (bilateral); has pre-op pair: PMC12446748_fig1_r.jpg"
+},
+{
+"file": "pmc/PMC12446748_fig2_l.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/a0cc/12446748/a14470978236/cureus-0017-00000090429-i02.jpg",
+"box": [
+380,
+0,
+750,
+568
+],
+"src_size": [
+750,
+568
+],
+"pmcid": "PMC12446748",
+"doi": "10.7759/cureus.90429",
+"first_author": "Nagasawa J",
+"year": "2025",
+"figure": "Figure 2",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "L",
+"design": "[named in article: Equinoxe; Exactech]",
+"notes": "panel l crop 370x568 px of PMC12446748_fig2.jpg; post-op left RSA (bilateral); has pre-op pair: PMC12446748_fig1_l.jpg"
+},
+{
+"file": "pmc/PMC12446748_fig3.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/a0cc/12446748/ac4f154d6bd5/cureus-0017-00000090429-i03.jpg",
+"box": [
+0,
+0,
+750,
+901
+],
+"src_size": [
+750,
+901
+],
+"pmcid": "PMC12446748",
+"doi": "10.7759/cureus.90429",
+"first_author": "Nagasawa J",
+"year": "2025",
+"figure": "Figure 3",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "R",
+"design": "[named in article: Equinoxe; Exactech]",
+"notes": "single image 750x901; 8 months, periprosthetic fracture at cemented stem tip; R marker; has pre-op pair: PMC12446748_fig1_r.jpg"
+},
+{
+"file": "pmc/PMC12490587_fig1_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/9145/12490587/95a53a56771c/gr1.jpg",
+"box": [
+0,
+0,
+292,
+403
+],
+"src_size": [
+750,
+760
+],
+"pmcid": "PMC12490587",
+"doi": "10.1016/j.jseint.2025.05.032",
+"first_author": "Lau EN",
+"year": "2025",
+"figure": "Figure 1",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "pre",
+"view": "AP",
+"side": "",
+"design": "[named in article: Arthrex; Stryker; Tornier]",
+"notes": "panel a crop 292x403 px of PMC12490587_fig1.jpg; pre-op (non-augmented case); post-op pair: PMC12490587_fig1_c.jpg",
+"head_label": {
+"cx": 0.5,
+"cy": 0.33,
+"r": 0.12,
+"units": "fractions of crop width (cx, r) and height (cy); eyeballed, about \u00b10.05"
+}
+},
+{
+"file": "pmc/PMC12490587_fig1_c.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/9145/12490587/95a53a56771c/gr1.jpg",
+"box": [
+0,
+403,
+292,
+760
+],
+"src_size": [
+750,
+760
+],
+"pmcid": "PMC12490587",
+"doi": "10.1016/j.jseint.2025.05.032",
+"first_author": "Lau EN",
+"year": "2025",
+"figure": "Figure 1",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "[named in article: Arthrex; Stryker; Tornier]",
+"notes": "panel c crop 292x357 px of PMC12490587_fig1.jpg; post-op non-augmented rTSA; has pre-op pair: PMC12490587_fig1_a.jpg"
+},
+{
+"file": "pmc/PMC12490587_fig2_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/9145/12490587/7e1437bbbdff/gr2.jpg",
+"box": [
+0,
+0,
+345,
+294
+],
+"src_size": [
+750,
+588
+],
+"pmcid": "PMC12490587",
+"doi": "10.1016/j.jseint.2025.05.032",
+"first_author": "Lau EN",
+"year": "2025",
+"figure": "Figure 2",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "pre",
+"view": "AP",
+"side": "L",
+"design": "[named in article: Arthrex; Stryker; Tornier]",
+"notes": "panel a crop 345x294 px of PMC12490587_fig2.jpg; pre-op (augmented case); post-op pair: PMC12490587_fig2_c.jpg",
+"head_label": {
+"cx": 0.7,
+"cy": 0.56,
+"r": 0.1,
+"units": "fractions of crop width (cx, r) and height (cy); eyeballed, about \u00b10.05"
+}
+},
+{
+"file": "pmc/PMC12490587_fig2_c.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/9145/12490587/7e1437bbbdff/gr2.jpg",
+"box": [
+0,
+294,
+345,
+588
+],
+"src_size": [
+750,
+588
+],
+"pmcid": "PMC12490587",
+"doi": "10.1016/j.jseint.2025.05.032",
+"first_author": "Lau EN",
+"year": "2025",
+"figure": "Figure 2",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "L",
+"design": "[named in article: Arthrex; Stryker; Tornier]",
+"notes": "panel c crop 345x294 px of PMC12490587_fig2.jpg; post-op augmented-baseplate rTSA; has pre-op pair: PMC12490587_fig2_a.jpg"
+},
+{
+"file": "pmc/PMC12499805_fig6.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/6465/12499805/2c16317fa82f/medi-104-e44507-g006.jpg",
+"box": [
+0,
+0,
+800,
+920
+],
+"src_size": [
+800,
+920
+],
+"pmcid": "PMC12499805",
+"doi": "10.1097/md.0000000000044507",
+"first_author": "Liu J",
+"year": "2025",
+"figure": "Figure 6",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "R",
+"design": "[named in article: Comprehensive; Zimmer Biomet]",
+"notes": "single image 800x920; 1 year post-op; 'R ap' marker"
+},
+{
+"file": "pmc/PMC12527588_fig1.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b06b/12527588/d11474f0008b/CRIOR2025-5089319.001.jpg",
+"box": [
+0,
+0,
+355,
+344
+],
+"src_size": [
+355,
+344
+],
+"pmcid": "PMC12527588",
+"doi": "10.1155/cro/5089319",
+"first_author": "Nerys-Figueroa J",
+"year": "2025",
+"figure": "Figure 1",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "pre",
+"view": "Grashey",
+"side": "R",
+"design": "",
+"notes": "single image 355x344; pre-reduction anterior dislocation; R marker with 3-digit tech number; 355 px wide; post-op pair: PMC12527588_fig6.jpg",
+"head_label": {
+"cx": 0.46,
+"cy": 0.45,
+"r": 0.13,
+"units": "fractions of crop width (cx, r) and height (cy); eyeballed, about \u00b10.05"
+}
+},
+{
+"file": "pmc/PMC12527588_fig6.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b06b/12527588/7cdb65deaa3a/CRIOR2025-5089319.006.jpg",
+"box": [
+0,
+0,
+355,
+430
+],
+"src_size": [
+355,
+430
+],
+"pmcid": "PMC12527588",
+"doi": "10.1155/cro/5089319",
+"first_author": "Nerys-Figueroa J",
+"year": "2025",
+"figure": "Figure 6",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "R",
+"design": "",
+"notes": "single image 355x430; 1 week post-op; R marker with tech number; 355 px wide; has pre-op pair: PMC12527588_fig1.jpg"
+},
+{
+"file": "pmc/PMC12598229_fig1.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/ae2d/12598229/e6a9b0a1958b/gr1.jpg",
+"box": [
+0,
+0,
+664,
+728
+],
+"src_size": [
+664,
+728
+],
+"pmcid": "PMC12598229",
+"doi": "10.1016/j.eats.2025.103846",
+"first_author": "Akrivos V",
+"year": "2025",
+"figure": "Fig 1",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "R",
+"design": "[named in article: Comprehensive; Stryker; Medacta; Arthrex]",
+"notes": "single image 664x728; failed RSA: baseplate loosening/dissociation, possible glenoid fracture (before revision)"
+},
+{
+"file": "pmc/PMC12598229_fig9_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/ae2d/12598229/51ffb2b13837/gr9.jpg",
+"box": [
+0,
+0,
+371,
+470
+],
+"src_size": [
+700,
+470
+],
+"pmcid": "PMC12598229",
+"doi": "10.1016/j.eats.2025.103846",
+"first_author": "Akrivos V",
+"year": "2025",
+"figure": "Fig 9",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "R",
+"design": "[named in article: Comprehensive; Stryker; Medacta; Arthrex]",
+"notes": "panel a crop 371x470 px of PMC12598229_fig9.jpg; after glenoid revision with tricortical autograft; faint date text in panel"
+},
+{
+"file": "pmc/PMC12778923_fig1.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/9ec6/12778923/566f9f766ae4/JOCR-15-12-89-g001.jpg",
+"box": [
+0,
+0,
+564,
+831
+],
+"src_size": [
+564,
+831
+],
+"pmcid": "PMC12778923",
+"doi": "10.13107/jocr.2025.v15.i12.6464",
+"first_author": "Padley JH",
+"year": "2025",
+"figure": "Figure 1",
+"licence": "CC BY-NC 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+"pre_or_post": "pre",
+"view": "AP",
+"side": "L",
+"design": "[named in article: Comprehensive Reverse; Zimmer Biomet; Comprehensive Segmental]",
+"notes": "single image 564x831; osteogenesis imperfecta, atrophic proximal humerus nonunion; L marker; post-op pair: PMC12778923_fig2.jpg, PMC12778923_fig3.jpg"
+},
+{
+"file": "pmc/PMC12778923_fig2.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/9ec6/12778923/441bec0384a0/JOCR-15-12-89-g002.jpg",
+"box": [
+0,
+0,
+567,
+831
+],
+"src_size": [
+567,
+831
+],
+"pmcid": "PMC12778923",
+"doi": "10.13107/jocr.2025.v15.i12.6464",
+"first_author": "Padley JH",
+"year": "2025",
+"figure": "Figure 2",
+"licence": "CC BY-NC 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "L",
+"design": "[named in article: Comprehensive Reverse; Zimmer Biomet; Comprehensive Segmental]",
+"notes": "single image 567x831; after primary RTSA; L marker; has pre-op pair: PMC12778923_fig1.jpg"
+},
+{
+"file": "pmc/PMC12778923_fig3.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/9ec6/12778923/59a9f3bd2d16/JOCR-15-12-89-g003.jpg",
+"box": [
+0,
+0,
+567,
+831
+],
+"src_size": [
+567,
+831
+],
+"pmcid": "PMC12778923",
+"doi": "10.13107/jocr.2025.v15.i12.6464",
+"first_author": "Padley JH",
+"year": "2025",
+"figure": "Figure 3",
+"licence": "CC BY-NC 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "L",
+"design": "[named in article: Comprehensive Reverse; Zimmer Biomet; Comprehensive Segmental]",
+"notes": "single image 567x831; infected primary RTSA, periprosthetic radiolucency; has pre-op pair: PMC12778923_fig1.jpg"
+},
+{
+"file": "pmc/PMC12800390_fig4.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/708f/12800390/80a7a8a7de9b/CRO-2026-2476043-g003.jpg",
+"box": [
+0,
+0,
+529,
+709
+],
+"src_size": [
+529,
+709
+],
+"pmcid": "PMC12800390",
+"doi": "10.1155/cro/2476043",
+"first_author": "Juma SL",
+"year": "2026",
+"figure": "Figure 4",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "R",
+"design": "[named in article: Sidus; Zimmer Biomet; Biomet]",
+"notes": "single image 529x709; stemless reverse TSA, 1 year post-op; side inferred from orientation (patient also has contralateral stemless anatomic TSA)"
+},
+{
+"file": "pmc/PMC12801262_fig2_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/040e/12801262/9f30da983990/JOCR-16-1-243-g002.jpg",
+"box": [
+0,
+0,
+362,
+316
+],
+"src_size": [
+724,
+631
+],
+"pmcid": "PMC12801262",
+"doi": "10.13107/jocr.2026.v16.i01.6668",
+"first_author": "Baek CH",
+"year": "2026",
+"figure": "Figure 2",
+"licence": "CC BY-NC 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+"pre_or_post": "pre",
+"view": "AP",
+"side": "L",
+"design": "[named in article: Equinoxe; Exactech]",
+"notes": "panel a crop 362x316 px of PMC12801262_fig2.jpg; 10 years after anterior latissimus dorsi transfer, before conversion to RTSA; post-op pair: PMC12801262_fig4_a.jpg",
+"head_label": {
+"cx": 0.75,
+"cy": 0.35,
+"r": 0.15,
+"units": "fractions of crop width (cx, r) and height (cy); eyeballed, about \u00b10.05"
+}
+},
+{
+"file": "pmc/PMC12801262_fig4_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/040e/12801262/ccd324c92bfd/JOCR-16-1-243-g004.jpg",
+"box": [
+0,
+0,
+376,
+412
+],
+"src_size": [
+752,
+412
+],
+"pmcid": "PMC12801262",
+"doi": "10.13107/jocr.2026.v16.i01.6668",
+"first_author": "Baek CH",
+"year": "2026",
+"figure": "Figure 4",
+"licence": "CC BY-NC 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "L",
+"design": "[named in article: Equinoxe; Exactech]",
+"notes": "panel a crop 376x412 px of PMC12801262_fig4.jpg; 2 years after conversion to RTSA; has pre-op pair: PMC12801262_fig2_a.jpg"
+},
+{
+"file": "pmc/PMC12838033_fig2_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/511c/12838033/b649d97e3a2f/12891_2025_9386_Fig2_HTML.jpg",
+"box": [
+0,
+0,
+347,
+494
+],
+"src_size": [
+708,
+494
+],
+"pmcid": "PMC12838033",
+"doi": "10.1186/s12891-025-09386-1",
+"first_author": "Plath JE",
+"year": "2026",
+"figure": "Fig. 2",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "R",
+"design": "[named in article: Biomet; Comprehensive; Zimmer Biomet; Lima; SMR; DePuy]",
+"notes": "panel a crop 347x494 px of PMC12838033_fig2.jpg; immediate post-op; R marker"
+},
+{
+"file": "pmc/PMC12838033_fig2_b.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/511c/12838033/b649d97e3a2f/12891_2025_9386_Fig2_HTML.jpg",
+"box": [
+354,
+0,
+708,
+494
+],
+"src_size": [
+708,
+494
+],
+"pmcid": "PMC12838033",
+"doi": "10.1186/s12891-025-09386-1",
+"first_author": "Plath JE",
+"year": "2026",
+"figure": "Fig. 2",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "R",
+"design": "[named in article: Biomet; Comprehensive; Zimmer Biomet; Lima; SMR; DePuy]",
+"notes": "panel b crop 354x494 px of PMC12838033_fig2.jpg; 128-month follow-up, calcar resorption (same patient)"
+},
+{
+"file": "pmc/PMC12838033_fig5_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/511c/12838033/6c8474f1ccae/12891_2025_9386_Fig5_HTML.jpg",
+"box": [
+0,
+0,
+354,
+399
+],
+"src_size": [
+708,
+399
+],
+"pmcid": "PMC12838033",
+"doi": "10.1186/s12891-025-09386-1",
+"first_author": "Plath JE",
+"year": "2026",
+"figure": "Fig. 5",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "[named in article: Biomet; Comprehensive; Zimmer Biomet; Lima; SMR; DePuy]",
+"notes": "panel a crop 354x399 px of PMC12838033_fig5.jpg; stemless RSA immediately post-op"
+},
+{
+"file": "pmc/PMC12838033_fig5_b.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/511c/12838033/6c8474f1ccae/12891_2025_9386_Fig5_HTML.jpg",
+"box": [
+354,
+0,
+708,
+399
+],
+"src_size": [
+708,
+399
+],
+"pmcid": "PMC12838033",
+"doi": "10.1186/s12891-025-09386-1",
+"first_author": "Plath JE",
+"year": "2026",
+"figure": "Fig. 5",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "[named in article: Biomet; Comprehensive; Zimmer Biomet; Lima; SMR; DePuy]",
+"notes": "panel b crop 354x399 px of PMC12838033_fig5.jpg; same patient: broken central peg of humeral tray with disengagement"
+},
+{
+"file": "pmc/PMC12846762_fig5_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/1ec7/12846762/9c528337299b/cureus-0017-00000100273-i05.jpg",
+"box": [
+0,
+0,
+375,
+599
+],
+"src_size": [
+750,
+599
+],
+"pmcid": "PMC12846762",
+"doi": "10.7759/cureus.100273",
+"first_author": "Nagasawa J",
+"year": "2025",
+"figure": "Figure 5",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "[named in article: Exactech; Equinoxe]",
+"notes": "panel a crop 375x599 px of PMC12846762_fig5.jpg; 1 month after one-stage revision RSA (CLAP therapy for infection)"
+},
+{
+"file": "pmc/PMC12876710_fig2.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/7675/12876710/778175336492/gr2.jpg",
+"box": [
+0,
+0,
+750,
+937
+],
+"src_size": [
+750,
+937
+],
+"pmcid": "PMC12876710",
+"doi": "10.1016/j.xrrt.2025.100647",
+"first_author": "Klimov A",
+"year": "2026",
+"figure": "Figure 2",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "pre",
+"view": "AP",
+"side": "R",
+"design": "[named in article: Stryker]",
+"notes": "single image 750x937; before revision: locking plate, glenohumeral OA and humeral head osteonecrosis; R marker; post-op pair: PMC12876710_fig4_a.jpg, PMC12876710_fig4_d.jpg"
+},
+{
+"file": "pmc/PMC12876710_fig4_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/7675/12876710/c64175792801/gr4.jpg",
+"box": [
+0,
+0,
+335,
+335
+],
+"src_size": [
+670,
+670
+],
+"pmcid": "PMC12876710",
+"doi": "10.1016/j.xrrt.2025.100647",
+"first_author": "Klimov A",
+"year": "2026",
+"figure": "Figure 4",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "R",
+"design": "[named in article: Stryker]",
+"notes": "panel a crop 335x335 px of PMC12876710_fig4.jpg; 6 weeks post RSA; has pre-op pair: PMC12876710_fig2.jpg"
+},
+{
+"file": "pmc/PMC12876710_fig4_d.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/7675/12876710/c64175792801/gr4.jpg",
+"box": [
+335,
+335,
+670,
+670
+],
+"src_size": [
+670,
+670
+],
+"pmcid": "PMC12876710",
+"doi": "10.1016/j.xrrt.2025.100647",
+"first_author": "Klimov A",
+"year": "2026",
+"figure": "Figure 4",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "R",
+"design": "[named in article: Stryker]",
+"notes": "panel d crop 335x335 px of PMC12876710_fig4.jpg; later follow-up, progressive heterotopic ossification; has pre-op pair: PMC12876710_fig2.jpg"
+},
+{
+"file": "pmc/PMC12900426_fig1.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/5258/12900426/370c95029dd2/cureus-0018-00000101459-i01.jpg",
+"box": [
+0,
+0,
+750,
+853
+],
+"src_size": [
+750,
+853
+],
+"pmcid": "PMC12900426",
+"doi": "10.7759/cureus.101459",
+"first_author": "Sachinis NP",
+"year": "2026",
+"figure": "Figure 1",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "R",
+"design": "",
+"notes": "single image 750x853; well-positioned long-stem RSA; photographed film; R marker"
+},
+{
+"file": "pmc/PMC12920266_fig2_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/4868/12920266/421cb9b82b6f/cureus-0018-00000101881-i02.jpg",
+"box": [
+0,
+0,
+375,
+422
+],
+"src_size": [
+750,
+422
+],
+"pmcid": "PMC12920266",
+"doi": "10.7759/cureus.101881",
+"first_author": "Koide M",
+"year": "2026",
+"figure": "Figure 2",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "pre",
+"view": "AP",
+"side": "",
+"design": "[named in article: Aequalis Ascend Flex; Stryker]",
+"notes": "panel a crop 375x422 px of PMC12920266_fig2.jpg; after reduction of dislocation, large Hill-Sachs lesion; post-op pair: PMC12920266_fig5_a.jpg",
+"head_label": {
+"cx": 0.45,
+"cy": 0.35,
+"r": 0.13,
+"units": "fractions of crop width (cx, r) and height (cy); eyeballed, about \u00b10.05"
+}
+},
+{
+"file": "pmc/PMC12920266_fig5_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/4868/12920266/e0b126de2c25/cureus-0018-00000101881-i05.jpg",
+"box": [
+0,
+0,
+375,
+422
+],
+"src_size": [
+750,
+422
+],
+"pmcid": "PMC12920266",
+"doi": "10.7759/cureus.101881",
+"first_author": "Koide M",
+"year": "2026",
+"figure": "Figure 5",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "[named in article: Aequalis Ascend Flex; Stryker]",
+"notes": "panel a crop 375x422 px of PMC12920266_fig5.jpg; post-op day 1 RSA; has pre-op pair: PMC12920266_fig2_a.jpg"
+},
+{
+"file": "pmc/PMC12932745_fig3_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/2012/12932745/d6d9d834721d/10195_2026_902_Fig3_HTML.jpg",
+"box": [
+0,
+0,
+332,
+486
+],
+"src_size": [
+598,
+486
+],
+"pmcid": "PMC12932745",
+"doi": "10.1186/s10195-026-00902-0",
+"first_author": "Colombini AG",
+"year": "2026",
+"figure": "Fig. 3",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "R",
+"design": "[named in article: Delta Xtend; DePuy; Tornier; Aequalis Reversed; Arthrex; BIO-RSA]",
+"notes": "panel a crop 332x486 px of PMC12932745_fig3.jpg; RSA with latissimus dorsi transfer, osteolysis at tendon fixation site"
+},
+{
+"file": "pmc/PMC12969630_fig4_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/0a4d/12969630/c5a9a58a7adf/gr4.jpg",
+"box": [
+0,
+0,
+376,
+448
+],
+"src_size": [
+751,
+448
+],
+"pmcid": "PMC12969630",
+"doi": "10.1016/j.xrrt.2026.100668",
+"first_author": "Rabak OJ",
+"year": "2026",
+"figure": "Figure 4",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "R",
+"design": "[named in article: Equinoxe; Exactech; Zimmer]",
+"notes": "panel a crop 376x448 px of PMC12969630_fig4.jpg; immediate post-op, step-off between glenosphere and baseplate; 'AP ERECT MOBILE' burnt in"
+},
+{
+"file": "pmc/PMC12969630_fig4_b.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/0a4d/12969630/c5a9a58a7adf/gr4.jpg",
+"box": [
+376,
+0,
+751,
+448
+],
+"src_size": [
+751,
+448
+],
+"pmcid": "PMC12969630",
+"doi": "10.1016/j.xrrt.2026.100668",
+"first_author": "Rabak OJ",
+"year": "2026",
+"figure": "Figure 4",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "R",
+"design": "[named in article: Equinoxe; Exactech; Zimmer]",
+"notes": "panel b crop 375x448 px of PMC12969630_fig4.jpg; 6 weeks: broken screw head, glenosphere dissociation"
+},
+{
+"file": "pmc/PMC12988596_fig1_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/724f/12988596/4eefddc3fcff/cureus-0018-00000103456-i01.jpg",
+"box": [
+0,
+0,
+375,
+566
+],
+"src_size": [
+750,
+566
+],
+"pmcid": "PMC12988596",
+"doi": "10.7759/cureus.103456",
+"first_author": "Tsinaslanidis G",
+"year": "2026",
+"figure": "Figure 1",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "pre",
+"view": "AP",
+"side": "R",
+"design": "[named in article: Wright Medical; Stryker; Ascend Flex]",
+"notes": "panel a crop 375x566 px of PMC12988596_fig1.jpg; chronic anterior dislocation; post-op pair: PMC12988596_fig8_a.jpg, PMC12988596_fig9_a.jpg"
+},
+{
+"file": "pmc/PMC12988596_fig8_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/724f/12988596/e2bbb4a0d154/cureus-0018-00000103456-i08.jpg",
+"box": [
+0,
+0,
+375,
+563
+],
+"src_size": [
+750,
+563
+],
+"pmcid": "PMC12988596",
+"doi": "10.7759/cureus.103456",
+"first_author": "Tsinaslanidis G",
+"year": "2026",
+"figure": "Figure 8",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "R",
+"design": "[named in article: Wright Medical; Stryker; Ascend Flex]",
+"notes": "panel a crop 375x563 px of PMC12988596_fig8.jpg; day 1 post-op; has pre-op pair: PMC12988596_fig1_a.jpg"
+},
+{
+"file": "pmc/PMC12988596_fig9_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/724f/12988596/02a83b0dfdd1/cureus-0018-00000103456-i09.jpg",
+"box": [
+0,
+0,
+375,
+563
+],
+"src_size": [
+750,
+563
+],
+"pmcid": "PMC12988596",
+"doi": "10.7759/cureus.103456",
+"first_author": "Tsinaslanidis G",
+"year": "2026",
+"figure": "Figure 9",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "R",
+"design": "[named in article: Wright Medical; Stryker; Ascend Flex]",
+"notes": "panel a crop 375x563 px of PMC12988596_fig9.jpg; 4 years post-op; has pre-op pair: PMC12988596_fig1_a.jpg"
+},
+{
+"file": "pmc/PMC12991614_fig2.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/80a8/12991614/8fe584943021/rc9-138-0394-g002.jpg",
+"box": [
+0,
+0,
+666,
+989
+],
+"src_size": [
+666,
+989
+],
+"pmcid": "PMC12991614",
+"doi": "10.1097/rc9.0000000000000164",
+"first_author": "Amaro P",
+"year": "2026",
+"figure": "Figure 2",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "R",
+"design": "",
+"notes": "single image 666x989; primary RSA (later periprosthetic fracture/instability case); R marker"
+},
+{
+"file": "pmc/PMC13028952_fig3_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/f9e7/13028952/1e96a5913e4f/cureus-0018-00000105919-i03.jpg",
+"box": [
+0,
+0,
+375,
+458
+],
+"src_size": [
+750,
+458
+],
+"pmcid": "PMC13028952",
+"doi": "10.7759/cureus.105919",
+"first_author": "Iglesias MC",
+"year": "2026",
+"figure": "Figure 3",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "DePuy Delta Xtend (medialized Grammont-type)",
+"notes": "panel a crop 375x458 px of PMC13028952_fig3.jpg; medialized design"
+},
+{
+"file": "pmc/PMC13028952_fig3_b.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/f9e7/13028952/1e96a5913e4f/cureus-0018-00000105919-i03.jpg",
+"box": [
+375,
+0,
+750,
+458
+],
+"src_size": [
+750,
+458
+],
+"pmcid": "PMC13028952",
+"doi": "10.7759/cureus.105919",
+"first_author": "Iglesias MC",
+"year": "2026",
+"figure": "Figure 3",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "Zimmer Biomet Comprehensive Reverse (lateralized)",
+"notes": "panel b crop 375x458 px of PMC13028952_fig3.jpg; lateralized design"
+},
+{
+"file": "pmc/PMC13028952_fig4.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/f9e7/13028952/6ce112dacd7f/cureus-0018-00000105919-i04.jpg",
+"box": [
+0,
+0,
+750,
+957
+],
+"src_size": [
+750,
+957
+],
+"pmcid": "PMC13028952",
+"doi": "10.7759/cureus.105919",
+"first_author": "Iglesias MC",
+"year": "2026",
+"figure": "Figure 4",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "[named in article: Delta Xtend; Global Unite; DePuy; Comprehensive; Zimmer Biomet; DJO]",
+"notes": "single image 750x957; grade I scapular notching (Sirveaux), red arrow"
+},
+{
+"file": "pmc/PMC13053542_fig3_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/0980/13053542/b056615a2bc1/402_2026_6286_Fig3_HTML.jpg",
+"box": [
+0,
+0,
+318,
+601
+],
+"src_size": [
+677,
+601
+],
+"pmcid": "PMC13053542",
+"doi": "10.1007/s00402-026-06286-4",
+"first_author": "Vadal\u00e0 A",
+"year": "2026",
+"figure": "Fig. 3",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "pre",
+"view": "AP",
+"side": "",
+"design": "",
+"notes": "panel a crop 318x601 px of PMC13053542_fig3.jpg; complex displaced proximal humerus fracture; post-op pair: PMC13053542_fig3_b.jpg"
+},
+{
+"file": "pmc/PMC13053542_fig3_b.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/0980/13053542/b056615a2bc1/402_2026_6286_Fig3_HTML.jpg",
+"box": [
+318,
+0,
+677,
+601
+],
+"src_size": [
+677,
+601
+],
+"pmcid": "PMC13053542",
+"doi": "10.1007/s00402-026-06286-4",
+"first_author": "Vadal\u00e0 A",
+"year": "2026",
+"figure": "Fig. 3",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "",
+"notes": "panel b crop 359x601 px of PMC13053542_fig3.jpg; post-op RSA; has pre-op pair: PMC13053542_fig3_a.jpg"
+},
+{
+"file": "pmc/PMC13056398_fig9_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/0696/13056398/b9aa5ac6c5b9/cureus-0018-00000104865-i09.jpg",
+"box": [
+0,
+0,
+409,
+720
+],
+"src_size": [
+750,
+720
+],
+"pmcid": "PMC13056398",
+"doi": "10.7759/cureus.104865",
+"first_author": "Van Ravestyn A",
+"year": "2026",
+"figure": "Figure 9",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "[named in article: Tornier; Zimmer; Biomet]",
+"notes": "panel a crop 409x720 px of PMC13056398_fig9.jpg; RSA for varus proximal humerus nonunion ('shish kebab' technique); arrow"
+},
+{
+"file": "pmc/PMC13061585_fig3_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/c282/13061585/81293a41ecce/cureus-0018-00000104942-i03.jpg",
+"box": [
+0,
+0,
+499,
+711
+],
+"src_size": [
+750,
+711
+],
+"pmcid": "PMC13061585",
+"doi": "10.7759/cureus.104942",
+"first_author": "Tsuge H",
+"year": "2026",
+"figure": "Figure 3",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "[named in article: BIO-RSA; Aequalis Ascend Flex; Stryker]",
+"notes": "panel a crop 499x711 px of PMC13061585_fig3.jpg; transverse periprosthetic fracture at stem tip after RSA (arrows)"
+},
+{
+"file": "pmc/PMC13062377_fig1.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/8413/13062377/f4ebc7293067/JOCR-16-4-56-g001.jpg",
+"box": [
+0,
+0,
+581,
+585
+],
+"src_size": [
+581,
+585
+],
+"pmcid": "PMC13062377",
+"doi": "10.13107/jocr.2026.v16.i04.7034",
+"first_author": "Hansen HE",
+"year": "2026",
+"figure": "Figure 1",
+"licence": "CC BY-NC 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+"pre_or_post": "pre",
+"view": "Grashey",
+"side": "L",
+"design": "",
+"notes": "single image 581x585; pre-op Grashey; L marker partly cropped; post-op pair: PMC13062377_fig2.jpg",
+"head_label": {
+"cx": 0.73,
+"cy": 0.42,
+"r": 0.12,
+"units": "fractions of crop width (cx, r) and height (cy); eyeballed, about \u00b10.05"
+}
+},
+{
+"file": "pmc/PMC13062377_fig2.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/8413/13062377/274fccc4b55b/JOCR-16-4-56-g002.jpg",
+"box": [
+0,
+0,
+563,
+588
+],
+"src_size": [
+563,
+588
+],
+"pmcid": "PMC13062377",
+"doi": "10.13107/jocr.2026.v16.i04.7034",
+"first_author": "Hansen HE",
+"year": "2026",
+"figure": "Figure 2",
+"licence": "CC BY-NC 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "L",
+"design": "",
+"notes": "single image 563x588; post-op day 1 RTSA; 'LT PORT' burnt in; has pre-op pair: PMC13062377_fig1.jpg"
+},
+{
+"file": "pmc/PMC13215158_fig3_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/9354/13215158/acf1f7b25b9c/cureus-0018-00000107810-i03.jpg",
+"box": [
+0,
+0,
+352,
+556
+],
+"src_size": [
+750,
+556
+],
+"pmcid": "PMC13215158",
+"doi": "10.7759/cureus.107810",
+"first_author": "Bhandari P",
+"year": "2026",
+"figure": "Figure 3",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "pre",
+"view": "AP",
+"side": "",
+"design": "",
+"notes": "panel a crop 352x556 px of PMC13215158_fig3.jpg; severely comminuted humeral head fracture; post-op pair: PMC13215158_fig3_b.jpg",
+"head_label": {
+"cx": 0.31,
+"cy": 0.4,
+"r": 0.18,
+"units": "fractions of crop width (cx, r) and height (cy); eyeballed, about \u00b10.05"
+}
+},
+{
+"file": "pmc/PMC13215158_fig3_b.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/9354/13215158/acf1f7b25b9c/cureus-0018-00000107810-i03.jpg",
+"box": [
+360,
+0,
+750,
+556
+],
+"src_size": [
+750,
+556
+],
+"pmcid": "PMC13215158",
+"doi": "10.7759/cureus.107810",
+"first_author": "Bhandari P",
+"year": "2026",
+"figure": "Figure 3",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "",
+"notes": "panel b crop 390x556 px of PMC13215158_fig3.jpg; post-op reverse TSA (photographed film); has pre-op pair: PMC13215158_fig3_a.jpg"
+},
+{
+"file": "pmc/PMC13242486_fig3_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/ce37/13242486/ecd84ef012d5/402_2026_6358_Fig3_HTML.jpg",
+"box": [
+0,
+0,
+388,
+370
+],
+"src_size": [
+646,
+370
+],
+"pmcid": "PMC13242486",
+"doi": "10.1007/s00402-026-06358-5",
+"first_author": "Sebastia-Forcada E",
+"year": "2026",
+"figure": "Fig. 3",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "[named in article: SMR; Lima]",
+"notes": "panel a crop 388x370 px of PMC13242486_fig3.jpg; 4 years after RSA for chronic dislocation"
+},
+{
+"file": "pmc/PMC3093753_fig6.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/89fb/3093753/4e4dfeb88676/TOORTHJ-5-106_F6.jpg",
+"box": [
+0,
+0,
+432,
+454
+],
+"src_size": [
+432,
+454
+],
+"pmcid": "PMC3093753",
+"doi": "10.2174/1874325001105010106",
+"first_author": "Sanchez-Sotelo J",
+"year": "2011",
+"figure": "Fig. (6)",
+"licence": "CC BY-NC 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-nc/3.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "R",
+"design": "[named in article: Delta III]",
+"notes": "single image 432x454; after implantation of reverse prosthesis; 'R External' marker"
+},
+{
+"file": "pmc/PMC3858093_fig2_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/a17b/3858093/90c949b78a05/cios-5-243-g002.jpg",
+"box": [
+0,
+0,
+364,
+506
+],
+"src_size": [
+727,
+506
+],
+"pmcid": "PMC3858093",
+"doi": "10.4055/cios.2013.5.4.243",
+"first_author": "Hyun YS",
+"year": "2013",
+"figure": "Fig. 2",
+"licence": "CC BY-NC 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-nc/3.0/",
+"pre_or_post": "pre",
+"view": "AP",
+"side": "",
+"design": "",
+"notes": "panel a crop 364x506 px of PMC3858093_fig2.jpg; proximal humeral fracture; post-op pair: PMC3858093_fig2_b.jpg",
+"head_label": {
+"cx": 0.65,
+"cy": 0.47,
+"r": 0.24,
+"units": "fractions of crop width (cx, r) and height (cy); eyeballed, about \u00b10.05"
+}
+},
+{
+"file": "pmc/PMC3858093_fig2_b.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/a17b/3858093/90c949b78a05/cios-5-243-g002.jpg",
+"box": [
+364,
+0,
+727,
+506
+],
+"src_size": [
+727,
+506
+],
+"pmcid": "PMC3858093",
+"doi": "10.4055/cios.2013.5.4.243",
+"first_author": "Hyun YS",
+"year": "2013",
+"figure": "Fig. 2",
+"licence": "CC BY-NC 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-nc/3.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "",
+"notes": "panel b crop 363x506 px of PMC3858093_fig2.jpg; post-op RSA; has pre-op pair: PMC3858093_fig2_a.jpg"
+},
+{
+"file": "pmc/PMC3858093_fig7_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/a17b/3858093/0d8b2b5e2eb7/cios-5-243-g007.jpg",
+"box": [
+0,
+0,
+364,
+506
+],
+"src_size": [
+727,
+506
+],
+"pmcid": "PMC3858093",
+"doi": "10.4055/cios.2013.5.4.243",
+"first_author": "Hyun YS",
+"year": "2013",
+"figure": "Fig. 7",
+"licence": "CC BY-NC 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-nc/3.0/",
+"pre_or_post": "pre",
+"view": "AP",
+"side": "",
+"design": "",
+"notes": "panel a crop 364x506 px of PMC3858093_fig7.jpg; rheumatoid arthritis; post-op pair: PMC3858093_fig7_b.jpg",
+"head_label": {
+"cx": 0.54,
+"cy": 0.45,
+"r": 0.2,
+"units": "fractions of crop width (cx, r) and height (cy); eyeballed, about \u00b10.05"
+}
+},
+{
+"file": "pmc/PMC3858093_fig7_b.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/a17b/3858093/0d8b2b5e2eb7/cios-5-243-g007.jpg",
+"box": [
+364,
+0,
+727,
+506
+],
+"src_size": [
+727,
+506
+],
+"pmcid": "PMC3858093",
+"doi": "10.4055/cios.2013.5.4.243",
+"first_author": "Hyun YS",
+"year": "2013",
+"figure": "Fig. 7",
+"licence": "CC BY-NC 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-nc/3.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "",
+"notes": "panel b crop 363x506 px of PMC3858093_fig7.jpg; post-op RSA; has pre-op pair: PMC3858093_fig7_a.jpg"
+},
+{
+"file": "pmc/PMC4546265_fig3.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/4154/4546265/2aafeb5b3f7f/13018_2015_261_Fig3_HTML.jpg",
+"box": [
+0,
+0,
+358,
+529
+],
+"src_size": [
+358,
+529
+],
+"pmcid": "PMC4546265",
+"doi": "10.1186/s13018-015-0261-1",
+"first_author": "Garofalo R",
+"year": "2015",
+"figure": "Fig. 3",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "[named in article: Tornier]",
+"notes": "single image 358x529; 28 months, healed greater tuberosity (arrow), fracture RSA"
+},
+{
+"file": "pmc/PMC4546265_fig5.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/4154/4546265/ead5cb647b0b/13018_2015_261_Fig5_HTML.jpg",
+"box": [
+0,
+0,
+358,
+538
+],
+"src_size": [
+358,
+538
+],
+"pmcid": "PMC4546265",
+"doi": "10.1186/s13018-015-0261-1",
+"first_author": "Garofalo R",
+"year": "2015",
+"figure": "Fig. 5",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "L",
+"design": "[named in article: Tornier]",
+"notes": "single image 358x538; 24 months, grade 1 scapular notching (arrow); 'Sn' = left"
+},
+{
+"file": "pmc/PMC5367530_fig4.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/9ba3/5367530/5e2e3590f259/eor-1-72-g004.jpg",
+"box": [
+0,
+0,
+600,
+573
+],
+"src_size": [
+600,
+573
+],
+"pmcid": "PMC5367530",
+"doi": "10.1302/2058-5241.1.160003",
+"first_author": "Barco R",
+"year": "2016",
+"figure": "Fig. 4",
+"licence": "CC BY-NC 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "R",
+"design": "",
+"notes": "single image 600x573; 2 years, grade III scapular notching"
+},
+{
+"file": "pmc/PMC5890133_fig1_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/d1dc/5890133/0f80a74e3d6c/eor-3-58-g001.jpg",
+"box": [
+0,
+0,
+336,
+428
+],
+"src_size": [
+672,
+428
+],
+"pmcid": "PMC5890133",
+"doi": "10.1302/2058-5241.3.170044",
+"first_author": "Familiari F",
+"year": "2018",
+"figure": "Fig. 1",
+"licence": "CC BY-NC 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+"pre_or_post": "pre",
+"view": "AP",
+"side": "R",
+"design": "",
+"notes": "panel a crop 336x428 px of PMC5890133_fig1.jpg; cuff tear arthropathy; 'RIGHT' marker; post-op pair: PMC5890133_fig1_b.jpg",
+"head_label": {
+"cx": 0.38,
+"cy": 0.39,
+"r": 0.14,
+"units": "fractions of crop width (cx, r) and height (cy); eyeballed, about \u00b10.05"
+}
+},
+{
+"file": "pmc/PMC5890133_fig1_b.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/d1dc/5890133/0f80a74e3d6c/eor-3-58-g001.jpg",
+"box": [
+349,
+0,
+672,
+428
+],
+"src_size": [
+672,
+428
+],
+"pmcid": "PMC5890133",
+"doi": "10.1302/2058-5241.3.170044",
+"first_author": "Familiari F",
+"year": "2018",
+"figure": "Fig. 1",
+"licence": "CC BY-NC 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "",
+"notes": "panel b crop 323x428 px of PMC5890133_fig1.jpg; post-op RTSA; has pre-op pair: PMC5890133_fig1_a.jpg"
+},
+{
+"file": "pmc/PMC5890133_fig3_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/d1dc/5890133/d063352fac8c/eor-3-58-g003.jpg",
+"box": [
+0,
+0,
+334,
+402
+],
+"src_size": [
+667,
+402
+],
+"pmcid": "PMC5890133",
+"doi": "10.1302/2058-5241.3.170044",
+"first_author": "Familiari F",
+"year": "2018",
+"figure": "Fig. 3",
+"licence": "CC BY-NC 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+"pre_or_post": "pre",
+"view": "AP",
+"side": "L",
+"design": "",
+"notes": "panel a crop 334x402 px of PMC5890133_fig3.jpg; proximal humerus fracture; L marker; post-op pair: PMC5890133_fig3_b.jpg",
+"head_label": {
+"cx": 0.53,
+"cy": 0.37,
+"r": 0.14,
+"units": "fractions of crop width (cx, r) and height (cy); eyeballed, about \u00b10.05"
+}
+},
+{
+"file": "pmc/PMC5890133_fig3_b.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/d1dc/5890133/d063352fac8c/eor-3-58-g003.jpg",
+"box": [
+334,
+0,
+667,
+402
+],
+"src_size": [
+667,
+402
+],
+"pmcid": "PMC5890133",
+"doi": "10.1302/2058-5241.3.170044",
+"first_author": "Familiari F",
+"year": "2018",
+"figure": "Fig. 3",
+"licence": "CC BY-NC 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "L",
+"design": "",
+"notes": "panel b crop 333x402 px of PMC5890133_fig3.jpg; RTSA for fracture; L marker; has pre-op pair: PMC5890133_fig3_a.jpg"
+},
+{
+"file": "pmc/PMC6380013_fig1_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/d8ee/6380013/46ab4eaf3665/13018_2019_1077_Fig1_HTML.jpg",
+"box": [
+0,
+0,
+394,
+454
+],
+"src_size": [
+787,
+454
+],
+"pmcid": "PMC6380013",
+"doi": "10.1186/s13018-019-1077-1",
+"first_author": "Choi S",
+"year": "2019",
+"figure": "Fig. 1",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "[named in article: Comprehensive; Biomet]",
+"notes": "panel a crop 394x454 px of PMC6380013_fig1.jpg; 18 months post-op, acromial fracture"
+},
+{
+"file": "pmc/PMC6380013_fig1_b.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/d8ee/6380013/46ab4eaf3665/13018_2019_1077_Fig1_HTML.jpg",
+"box": [
+394,
+0,
+787,
+454
+],
+"src_size": [
+787,
+454
+],
+"pmcid": "PMC6380013",
+"doi": "10.1186/s13018-019-1077-1",
+"first_author": "Choi S",
+"year": "2019",
+"figure": "Fig. 1",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "R",
+"design": "[named in article: Comprehensive; Biomet]",
+"notes": "panel b crop 393x454 px of PMC6380013_fig1.jpg; 22 months, acromion united after conservative treatment"
+},
+{
+"file": "pmc/PMC6779685_fig9_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/4a14/6779685/d4c4a7a1dd5e/13244_2019_788_Fig9_HTML.jpg",
+"box": [
+0,
+0,
+394,
+450
+],
+"src_size": [
+787,
+450
+],
+"pmcid": "PMC6779685",
+"doi": "10.1186/s13244-019-0788-5",
+"first_author": "Combes D",
+"year": "2019",
+"figure": "Fig. 9",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "",
+"notes": "panel a crop 394x450 px of PMC6779685_fig9.jpg; normal post-op radiograph"
+},
+{
+"file": "pmc/PMC6779685_fig9_b.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/4a14/6779685/d4c4a7a1dd5e/13244_2019_788_Fig9_HTML.jpg",
+"box": [
+394,
+0,
+787,
+450
+],
+"src_size": [
+787,
+450
+],
+"pmcid": "PMC6779685",
+"doi": "10.1186/s13244-019-0788-5",
+"first_author": "Combes D",
+"year": "2019",
+"figure": "Fig. 9",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "",
+"notes": "panel b crop 393x450 px of PMC6779685_fig9.jpg; 1 year later, heterotopic ossification (arrow), same patient"
+},
+{
+"file": "pmc/PMC7667614_fig1.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/4c72/7667614/ed1a4aa15035/cureus-0012-00000010978-i01.jpg",
+"box": [
+0,
+0,
+800,
+679
+],
+"src_size": [
+800,
+679
+],
+"pmcid": "PMC7667614",
+"doi": "10.7759/cureus.10978",
+"first_author": "Wright E",
+"year": "2020",
+"figure": "Figure 1",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "L",
+"design": "",
+"notes": "single image 800x679; initial post-op AP; L marker"
+},
+{
+"file": "pmc/PMC7943379_fig1_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/c967/7943379/defa0e818299/cise-2021-00066f1.jpg",
+"box": [
+0,
+0,
+374,
+376
+],
+"src_size": [
+749,
+751
+],
+"pmcid": "PMC7943379",
+"doi": "10.5397/cise.2021.00066",
+"first_author": "Kim SC",
+"year": "2021",
+"figure": "Fig. 1",
+"licence": "CC BY-NC 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "",
+"notes": "panel a crop 374x376 px of PMC7943379_fig1.jpg; after primary RSA"
+},
+{
+"file": "pmc/PMC7943379_fig1_b.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/c967/7943379/defa0e818299/cise-2021-00066f1.jpg",
+"box": [
+374,
+0,
+749,
+376
+],
+"src_size": [
+749,
+751
+],
+"pmcid": "PMC7943379",
+"doi": "10.5397/cise.2021.00066",
+"first_author": "Kim SC",
+"year": "2021",
+"figure": "Fig. 1",
+"licence": "CC BY-NC 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "",
+"notes": "panel b crop 375x376 px of PMC7943379_fig1.jpg; anterior dislocation of humeral component at 4 months (arrow)"
+},
+{
+"file": "pmc/PMC7943379_fig1_d.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/c967/7943379/defa0e818299/cise-2021-00066f1.jpg",
+"box": [
+374,
+376,
+749,
+751
+],
+"src_size": [
+749,
+751
+],
+"pmcid": "PMC7943379",
+"doi": "10.5397/cise.2021.00066",
+"first_author": "Kim SC",
+"year": "2021",
+"figure": "Fig. 1",
+"licence": "CC BY-NC 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "",
+"notes": "panel d crop 375x375 px of PMC7943379_fig1.jpg; after revision with liner change"
+},
+{
+"file": "pmc/PMC8487633_fig7.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/aa5f/8487633/3323e7ead8b6/cureus-0013-00000017688-i07.jpg",
+"box": [
+0,
+0,
+750,
+866
+],
+"src_size": [
+750,
+866
+],
+"pmcid": "PMC8487633",
+"doi": "10.7759/cureus.17688",
+"first_author": "Murphy JD",
+"year": "2021",
+"figure": "Figure 7",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "L",
+"design": "",
+"notes": "single image 750x866; 12 weeks post-op; L marker"
+},
+{
+"file": "pmc/PMC8487633_fig9.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/aa5f/8487633/bc4c7a6065ec/cureus-0013-00000017688-i09.jpg",
+"box": [
+0,
+0,
+750,
+828
+],
+"src_size": [
+750,
+828
+],
+"pmcid": "PMC8487633",
+"doi": "10.7759/cureus.17688",
+"first_author": "Murphy JD",
+"year": "2021",
+"figure": "Figure 9",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "R",
+"design": "",
+"notes": "single image 750x828; 12 weeks post-op right rTSA (same paper as fig7, other shoulder); tilted film"
+},
+{
+"file": "pmc/PMC8622484_fig2_b.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/5420/8622484/6104ac5d2f2f/jcm-10-05274-g002.jpg",
+"box": [
+386,
+0,
+773,
+418
+],
+"src_size": [
+773,
+418
+],
+"pmcid": "PMC8622484",
+"doi": "10.3390/jcm10225274",
+"first_author": "Nabergoj M",
+"year": "2021",
+"figure": "Figure 2",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "L",
+"design": "[named in article: Wright Medical; Aequalis Reversed II; Ascend Flex]",
+"notes": "panel b crop 387x418 px of PMC8622484_fig2.jpg; glenoid reconstruction with bone graft and 25-mm long central peg baseplate"
+},
+{
+"file": "pmc/PMC9045964_fig6_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/1ef3/9045964/c3079249aeed/CRIOR2022-2162331.006.jpg",
+"box": [
+0,
+0,
+343,
+475
+],
+"src_size": [
+730,
+950
+],
+"pmcid": "PMC9045964",
+"doi": "10.1155/2022/2162331",
+"first_author": "Tokuhiro T",
+"year": "2022",
+"figure": "Figure 6",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "Grashey",
+"side": "R",
+"design": "[named in article: Medacta; Arthrex]",
+"notes": "panel a crop 343x475 px of PMC9045964_fig6.jpg; right shoulder, bilateral RSA patient"
+},
+{
+"file": "pmc/PMC9045964_fig6_c.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/1ef3/9045964/c3079249aeed/CRIOR2022-2162331.006.jpg",
+"box": [
+0,
+475,
+343,
+950
+],
+"src_size": [
+730,
+950
+],
+"pmcid": "PMC9045964",
+"doi": "10.1155/2022/2162331",
+"first_author": "Tokuhiro T",
+"year": "2022",
+"figure": "Figure 6",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "Grashey",
+"side": "L",
+"design": "[named in article: Medacta; Arthrex]",
+"notes": "panel c crop 343x475 px of PMC9045964_fig6.jpg; left shoulder, same patient"
+},
+{
+"file": "pmc/PMC9048664_fig4.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/1090/9048664/dec48db45588/rjac190f4.jpg",
+"box": [
+0,
+0,
+500,
+604
+],
+"src_size": [
+500,
+604
+],
+"pmcid": "PMC9048664",
+"doi": "10.1093/jscr/rjac190",
+"first_author": "Butterfield BP",
+"year": "2022",
+"figure": "Figure 4",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "Grashey",
+"side": "R",
+"design": "[named in article: DePuy; Delta Xtend]",
+"notes": "single image 500x604; portable post-op Grashey; 'Portable POSTOP' and R marker burnt in"
+},
+{
+"file": "pmc/PMC9103013_fig3_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/a2ca/9103013/3dc8cba55129/jcm-11-02274-g003.jpg",
+"box": [
+0,
+0,
+364,
+619
+],
+"src_size": [
+728,
+619
+],
+"pmcid": "PMC9103013",
+"doi": "10.3390/jcm11092274",
+"first_author": "B\u00fclhoff M",
+"year": "2022",
+"figure": "Figure 3",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "R",
+"design": "[named in article: DePuy]",
+"notes": "panel a crop 364x619 px of PMC9103013_fig3.jpg; 1 year post-op"
+},
+{
+"file": "pmc/PMC9103013_fig3_b.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/a2ca/9103013/3dc8cba55129/jcm-11-02274-g003.jpg",
+"box": [
+364,
+0,
+728,
+619
+],
+"src_size": [
+728,
+619
+],
+"pmcid": "PMC9103013",
+"doi": "10.3390/jcm11092274",
+"first_author": "B\u00fclhoff M",
+"year": "2022",
+"figure": "Figure 3",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "R",
+"design": "[named in article: DePuy]",
+"notes": "panel b crop 364x619 px of PMC9103013_fig3.jpg; 8 years post-op, Sirveaux grade 3 scapular notching (arrow); different/same patient not stated"
+},
+{
+"file": "pmc/PMC13400661_fig3.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/34b3/13400661/7fe849190b2f/gr3.jpg",
+"box": [
+0,
+0,
+663,
+738
+],
+"src_size": [
+663,
+738
+],
+"pmcid": "PMC13400661",
+"doi": "10.1016/j.jsea.2026.100054",
+"first_author": "Christy KB",
+"year": "2026",
+"figure": "Figure 3",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "L",
+"design": "[named in article: Aequalis Reversed; Tornier; Perform Reversed; Zimmer Biomet; DePuy; Stryker]",
+"notes": "single image 663x738; true AP after rTSA with allograft reconstruction of central glenoid defect; L marker with tech initials"
+},
+{
+"file": "pmc/PMC13552079_fig2_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/7c7d/13552079/60e127ec608a/394FF2.webp",
+"box": [
+0,
+0,
+301,
+542
+],
+"src_size": [
+1188,
+542
+],
+"pmcid": "PMC13552079",
+"doi": "10.13107/jocr.2026.v16.i09.8106",
+"first_author": "Inagaki K",
+"year": "2026",
+"figure": "Figure 2",
+"licence": "CC BY-NC 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "[named in article: Trabecular Metal Reverse; Zimmer Biomet; Equinoxe; Exactech]",
+"notes": "panel a crop 301x542 px of PMC13552079_fig2.jpg; post-op AP (case 1, later axillary nerve injury)"
+},
+{
+"file": "pmc/PMC13798152_fig1_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/266d/13798152/262049c71d01/fmed-13-1899807-g001.webp",
+"box": [
+0,
+0,
+800,
+1027
+],
+"src_size": [
+1600,
+1027
+],
+"pmcid": "PMC13798152",
+"doi": "10.3389/fmed.2026.1899807",
+"first_author": "Seo GW",
+"year": "2026",
+"figure": "Figure 1",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "pre",
+"view": "AP",
+"side": "R",
+"design": "",
+"notes": "panel a crop 800x1027 px of PMC13798152_fig1.jpg; cuff tear arthropathy, high resolution; post-op pair: PMC13798152_fig1_b.jpg",
+"head_label": {
+"cx": 0.37,
+"cy": 0.37,
+"r": 0.16,
+"units": "fractions of crop width (cx, r) and height (cy); eyeballed, about \u00b10.05"
+}
+},
+{
+"file": "pmc/PMC13798152_fig1_b.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/266d/13798152/262049c71d01/fmed-13-1899807-g001.webp",
+"box": [
+800,
+0,
+1600,
+1027
+],
+"src_size": [
+1600,
+1027
+],
+"pmcid": "PMC13798152",
+"doi": "10.3389/fmed.2026.1899807",
+"first_author": "Seo GW",
+"year": "2026",
+"figure": "Figure 1",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "R",
+"design": "",
+"notes": "panel b crop 800x1027 px of PMC13798152_fig1.jpg; immediate post-op primary RSA, high resolution; has pre-op pair: PMC13798152_fig1_a.jpg"
+},
+{
+"file": "pmc/PMC3750557_fig12.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/7d25/3750557/39c8285f6bdb/1471-2474-14-231-12.jpg",
+"box": [
+0,
+0,
+600,
+750
+],
+"src_size": [
+600,
+750
+],
+"pmcid": "PMC3750557",
+"doi": "10.1186/1471-2474-14-231",
+"first_author": "Mattiassich G",
+"year": "2013",
+"figure": "Figure 12",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "L",
+"design": "[named in article: Delta Xtend; DePuy]",
+"notes": "single image 600x750; 1 year after fracture RSA, healed greater tuberosity; L marker, 'studie' burnt in"
+},
+{
+"file": "pmc/PMC3750557_fig4.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/7d25/3750557/6d2d773fbc78/1471-2474-14-231-4.jpg",
+"box": [
+0,
+0,
+600,
+723
+],
+"src_size": [
+600,
+723
+],
+"pmcid": "PMC3750557",
+"doi": "10.1186/1471-2474-14-231",
+"first_author": "Mattiassich G",
+"year": "2013",
+"figure": "Figure 4",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "L",
+"design": "[named in article: Delta Xtend; DePuy]",
+"notes": "single image 600x723; after fracture RSA with greater tuberosity refixation; L marker"
+},
+{
+"file": "pmc/PMC5602485_fig3.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/328b/5602485/3f7dda09b8be/CRIOR2017-5051987.003.jpg",
+"box": [
+0,
+0,
+390,
+752
+],
+"src_size": [
+390,
+752
+],
+"pmcid": "PMC5602485",
+"doi": "10.1155/2017/5051987",
+"first_author": "Skedros JG",
+"year": "2017",
+"figure": "Figure 3",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "",
+"notes": "single image 390x752; 3 months after reverse TSA"
+},
+{
+"file": "pmc/PMC5890133_fig9.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/d1dc/5890133/10eb64678fa5/eor-3-58-g009.jpg",
+"box": [
+0,
+0,
+756,
+906
+],
+"src_size": [
+756,
+906
+],
+"pmcid": "PMC5890133",
+"doi": "10.1302/2058-5241.3.170044",
+"first_author": "Familiari F",
+"year": "2018",
+"figure": "Fig. 9",
+"licence": "CC BY-NC 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "L",
+"design": "",
+"notes": "single image 756x906; dislocated RTSA; L marker"
+},
+{
+"file": "pmc/PMC5890133_fig11.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/d1dc/5890133/131c3a4c059e/eor-3-58-g011.jpg",
+"box": [
+0,
+0,
+751,
+860
+],
+"src_size": [
+751,
+860
+],
+"pmcid": "PMC5890133",
+"doi": "10.1302/2058-5241.3.170044",
+"first_author": "Familiari F",
+"year": "2018",
+"figure": "Fig. 11",
+"licence": "CC BY-NC 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "R",
+"design": "",
+"notes": "single image 751x860; inferior glenoid scapular notching (arrow); R marker"
+},
+{
+"file": "pmc/PMC5890133_fig12.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/d1dc/5890133/396ba561746a/eor-3-58-g012.jpg",
+"box": [
+0,
+0,
+751,
+911
+],
+"src_size": [
+751,
+911
+],
+"pmcid": "PMC5890133",
+"doi": "10.1302/2058-5241.3.170044",
+"first_author": "Familiari F",
+"year": "2018",
+"figure": "Fig. 12",
+"licence": "CC BY-NC 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "R",
+"design": "",
+"notes": "single image 751x911; baseplate failure after RTSA; R marker with tech initials"
+},
+{
+"file": "pmc/PMC6192311_fig2.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/3cf7/6192311/2f4a68b8792d/13018_2018_955_Fig2_HTML.jpg",
+"box": [
+0,
+0,
+596,
+519
+],
+"src_size": [
+596,
+519
+],
+"pmcid": "PMC6192311",
+"doi": "10.1186/s13018-018-0955-2",
+"first_author": "Kirzner N",
+"year": "2018",
+"figure": "Fig. 2",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "BIO-RSA (bony increased-offset RSA)",
+"notes": "single image 596x519; Sirveaux grade 2 scapular notching"
+},
+{
+"file": "pmc/PMC6779685_fig10.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/4a14/6779685/4315ec47ca3c/13244_2019_788_Fig10_HTML.jpg",
+"box": [
+0,
+0,
+596,
+1127
+],
+"src_size": [
+596,
+1127
+],
+"pmcid": "PMC6779685",
+"doi": "10.1186/s13244-019-0788-5",
+"first_author": "Combes D",
+"year": "2019",
+"figure": "Fig. 10",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "",
+"notes": "single image 596x1127; humeral implant disjunction (modular stem dissociation), arrows"
+},
+{
+"file": "pmc2/PMC7726364_fig1_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/cb24/7726364/78f70224edf4/cise-2020-00276f1.jpg",
+"box": [
+1,
+2,
+311,
+398
+],
+"src_size": [
+628,
+398
+],
+"pmcid": "PMC7726364",
+"doi": "10.5397/cise.2020.00276",
+"first_author": "Chung YW",
+"year": "2020",
+"figure": "Fig. 1",
+"licence": "CC BY-NC 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "R",
+"design": "[named in article: Grammont; Zimmer; DJO]",
+"notes": "panel A of 628x398 figure, saved 310x396 px; primary RTSA with superiorly tilted glenosphere (before dislocation)"
+},
+{
+"file": "pmc2/PMC7726364_fig4.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/cb24/7726364/6bbd8db6f441/cise-2020-00276f4.jpg",
+"box": [
+4,
+0,
+592,
+749
+],
+"src_size": [
+592,
+749
+],
+"pmcid": "PMC7726364",
+"doi": "10.5397/cise.2020.00276",
+"first_author": "Chung YW",
+"year": "2020",
+"figure": "Fig. 4",
+"licence": "CC BY-NC 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "R",
+"design": "[named in article: Grammont; Zimmer; DJO]",
+"notes": "single image 592x749, saved 588x749 px; revision: exchanged glenoid component, metallic spacer, thicker liner after dislocation"
+},
+{
+"file": "pmc2/PMC8837185_fig1_d.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/9317/8837185/8a25494015a6/jcm-11-00551-g001.jpg",
+"box": [
+349,
+351,
+690,
+692
+],
+"src_size": [
+696,
+701
+],
+"pmcid": "PMC8837185",
+"doi": "10.3390/jcm11030551",
+"first_author": "Ortmaier R",
+"year": "2022",
+"figure": "Figure 1",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "R",
+"design": "[named in article: Lima; LimaCorporate]",
+"notes": "panel D of 696x701 figure, saved 341x341 px; revision RTSA after failed anatomical TSA with severe glenoid damage; has pre-op pair: PMC8837185_fig1_a.jpg"
+},
+{
+"file": "pmc2/PMC8837185_fig1_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/9317/8837185/8a25494015a6/jcm-11-00551-g001.jpg",
+"box": [
+8,
+10,
+348,
+350
+],
+"src_size": [
+696,
+701
+],
+"pmcid": "PMC8837185",
+"doi": "10.3390/jcm11030551",
+"first_author": "Ortmaier R",
+"year": "2022",
+"figure": "Figure 1",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "pre",
+"view": "AP",
+"side": "R",
+"design": "[named in article: Lima; LimaCorporate]",
+"notes": "panel A of 696x701 figure, saved 340x340 px; pre-revision AP: loosened anatomical TSA (not a native shoulder); post-op pair: PMC8837185_fig1_d.jpg"
+},
+{
+"file": "pmc2/PMC9144112_fig5.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/e484/9144112/fc607de0f1eb/jcm-11-02799-g005.jpg",
+"box": [
+13,
+12,
+785,
+967
+],
+"src_size": [
+797,
+982
+],
+"pmcid": "PMC9144112",
+"doi": "10.3390/jcm11102799",
+"first_author": "Leafblad N",
+"year": "2022",
+"figure": "Figure 5",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "R",
+"design": "[named in article: Aequalis Ascend Flex; Grammont; Stryker]",
+"notes": "single image 797x982, saved 772x955 px; lateralized glenoid baseplate"
+},
+{
+"file": "pmc2/PMC9682767_fig6.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/6c7d/9682767/6aef7a69209f/12891_2022_5976_Fig6_HTML.jpg",
+"box": [
+1,
+1,
+593,
+942
+],
+"src_size": [
+595,
+944
+],
+"pmcid": "PMC9682767",
+"doi": "10.1186/s12891-022-05976-5",
+"first_author": "Emam M",
+"year": "2022",
+"figure": "Fig. 6",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "L",
+"design": "",
+"notes": "single image 595x944, saved 592x941 px"
+},
+{
+"file": "pmc2/PMC9998731_fig4.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/9b03/9998731/88197f4288e3/gr4.jpg",
+"box": [
+0,
+0,
+660,
+1010
+],
+"src_size": [
+664,
+1014
+],
+"pmcid": "PMC9998731",
+"doi": "10.1016/j.jseint.2022.10.010",
+"first_author": "Doran M",
+"year": "2023",
+"figure": "Figure 4",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "R",
+"design": "[named in article: DJO; SMR; Lima; Exactech]",
+"notes": "single image 664x1014, saved 660x1010 px; polyethylene dissociation from humeral tray"
+},
+{
+"file": "pmc2/PMC6854056_fig2_c.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/072d/6854056/ab0fdf11a123/WJO-10-356-g002.jpg",
+"box": [
+511,
+0,
+759,
+439
+],
+"src_size": [
+759,
+439
+],
+"pmcid": "PMC6854056",
+"doi": "10.5312/wjo.v10.i10.356",
+"first_author": "Goetti P",
+"year": "2019",
+"figure": "Figure 2",
+"licence": "CC BY-NC 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "L",
+"design": "",
+"notes": "panel C of 759x439 figure, saved 248x439 px; RSA after spacer (two-stage); has pre-op pair: PMC6854056_fig2_a.jpg"
+},
+{
+"file": "pmc2/PMC6854056_fig2_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/072d/6854056/ab0fdf11a123/WJO-10-356-g002.jpg",
+"box": [
+0,
+0,
+246,
+439
+],
+"src_size": [
+759,
+439
+],
+"pmcid": "PMC6854056",
+"doi": "10.5312/wjo.v10.i10.356",
+"first_author": "Goetti P",
+"year": "2019",
+"figure": "Figure 2",
+"licence": "CC BY-NC 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+"pre_or_post": "pre",
+"view": "AP",
+"side": "L",
+"design": "",
+"notes": "panel A of 759x439 figure, saved 246x439 px; pre-op before spacer (case 2); post-op pair: PMC6854056_fig2_c.jpg"
+},
+{
+"file": "pmc2/PMC9163725_fig2_d.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/abd2/9163725/3e7a92225587/10.1177_24715492221090742-fig2.jpg",
+"box": [
+378,
+467,
+676,
+824
+],
+"src_size": [
+735,
+826
+],
+"pmcid": "PMC9163725",
+"doi": "10.1177/24715492221090742",
+"first_author": "Kokkalis ZT",
+"year": "2022",
+"figure": "Figure 2",
+"licence": "CC BY-NC 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "L",
+"design": "[named in article: DePuy; Delta III; Anatomical Shoulder; Zimmer; Arrow; Duocentric]",
+"notes": "panel D of 735x826 figure, saved 298x357 px; revision RTSA with cerclage after failed fracture hemiarthroplasty; L/ap markers; has pre-op pair: PMC9163725_fig2_a.jpg"
+},
+{
+"file": "pmc2/PMC9163725_fig2_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/abd2/9163725/3e7a92225587/10.1177_24715492221090742-fig2.jpg",
+"box": [
+31,
+1,
+304,
+413
+],
+"src_size": [
+735,
+826
+],
+"pmcid": "PMC9163725",
+"doi": "10.1177/24715492221090742",
+"first_author": "Kokkalis ZT",
+"year": "2022",
+"figure": "Figure 2",
+"licence": "CC BY-NC 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+"pre_or_post": "pre",
+"view": "AP",
+"side": "L",
+"design": "[named in article: DePuy; Delta III; Anatomical Shoulder; Zimmer; Arrow; Duocentric]",
+"notes": "panel A of 735x826 figure, saved 273x412 px; pre-revision AP: failed fracture hemiarthroplasty (not native); post-op pair: PMC9163725_fig2_d.jpg"
+},
+{
+"file": "pmc2/PMC12047567_fig12.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/dd18/12047567/524706285891/gr12.jpg",
+"box": [
+1,
+1,
+679,
+502
+],
+"src_size": [
+680,
+503
+],
+"pmcid": "PMC12047567",
+"doi": "10.1016/j.xrrt.2024.10.006",
+"first_author": "Bialaszewski RP",
+"year": "2025",
+"figure": "Figure 12",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "R",
+"design": "",
+"notes": "single image 680x503, saved 678x501 px; 2 weeks post-op; distal clavicle resection used as graft for central glenoid defect"
+},
+{
+"file": "pmc2/PMC13653807_fig4.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/bb61/13653807/5f3bc045b889/cureus-0018-00000116073-i04.webp",
+"box": [
+63,
+0,
+1600,
+1440
+],
+"src_size": [
+1600,
+1440
+],
+"pmcid": "PMC13653807",
+"doi": "10.7759/cureus.116073",
+"first_author": "Tripplet N",
+"year": "2026",
+"figure": "Figure 4",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "R",
+"design": "[named in article: Grammont]",
+"notes": "single image 1600x1440, saved 1537x1440 px; ARROW (white arrow at humeral component); R/KR marker"
+},
+{
+"file": "pmc2/PMC7648774_fig2_b.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/e7ad/7648774/c02292b231c1/40122_2020_186_Fig2_HTML.jpg",
+"box": [
+346,
+0,
+598,
+331
+],
+"src_size": [
+598,
+331
+],
+"pmcid": "PMC7648774",
+"doi": "10.1007/s40122-020-00186-0",
+"first_author": "Fossati C",
+"year": "2020",
+"figure": "Fig. 2",
+"licence": "CC BY-NC 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "",
+"notes": "panel b of 598x331 figure, saved 252x331 px; 1 year after revision of glenoid and humeral components (same patient as panel a)"
+},
+{
+"file": "pmc2/PMC7648774_fig6_b.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/e7ad/7648774/c2ffe196e8f1/40122_2020_186_Fig6_HTML.jpg",
+"box": [
+313,
+0,
+598,
+339
+],
+"src_size": [
+598,
+339
+],
+"pmcid": "PMC7648774",
+"doi": "10.1007/s40122-020-00186-0",
+"first_author": "Fossati C",
+"year": "2020",
+"figure": "Fig. 6",
+"licence": "CC BY-NC 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "",
+"notes": "panel b of 598x339 figure, saved 285x339 px; revision TSA->RSA using convertible platform stem; DX marker; has pre-op pair: PMC7648774_fig6_a.jpg"
+},
+{
+"file": "pmc2/PMC7648774_fig6_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/e7ad/7648774/c2ffe196e8f1/40122_2020_186_Fig6_HTML.jpg",
+"box": [
+70,
+0,
+294,
+339
+],
+"src_size": [
+598,
+339
+],
+"pmcid": "PMC7648774",
+"doi": "10.1007/s40122-020-00186-0",
+"first_author": "Fossati C",
+"year": "2020",
+"figure": "Fig. 6",
+"licence": "CC BY-NC 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+"pre_or_post": "pre",
+"view": "AP",
+"side": "",
+"design": "",
+"notes": "panel a of 598x339 figure, saved 224x339 px; pre-revision: anatomic TSA with superior subluxation (not native); post-op pair: PMC7648774_fig6_b.jpg"
+},
+{
+"file": "pmc2/PMC7726382_fig1_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/9bc6/7726382/78578b14daaa/cise-2018-21-2-105f1.jpg",
+"box": [
+0,
+0,
+363,
+553
+],
+"src_size": [
+763,
+553
+],
+"pmcid": "PMC7726382",
+"doi": "10.5397/cise.2018.21.2.105",
+"first_author": "Oh HK",
+"year": "2018",
+"figure": "Fig. 1",
+"licence": "CC BY-NC 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "[named in article: Biomet; Verso; Arthrex; Tornier; Aequalis Ascend Flex]",
+"notes": "panel A of 763x553 figure, saved 363x553 px; standard long-stem humeral component; tight crop of humerus"
+},
+{
+"file": "pmc2/PMC7726382_fig1_b.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/9bc6/7726382/78578b14daaa/cise-2018-21-2-105f1.jpg",
+"box": [
+373,
+0,
+763,
+553
+],
+"src_size": [
+763,
+553
+],
+"pmcid": "PMC7726382",
+"doi": "10.5397/cise.2018.21.2.105",
+"first_author": "Oh HK",
+"year": "2018",
+"figure": "Fig. 1",
+"licence": "CC BY-NC 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "[named in article: Biomet; Verso; Arthrex; Tornier; Aequalis Ascend Flex]",
+"notes": "panel B of 763x553 figure, saved 390x553 px; short-stem humeral component; tight crop of humerus"
+},
+{
+"file": "pmc2/PMC7826686_fig2.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/d80d/7826686/6c654a20718b/jcm-10-00218-g002.jpg",
+"box": [
+4,
+5,
+777,
+993
+],
+"src_size": [
+783,
+999
+],
+"pmcid": "PMC7826686",
+"doi": "10.3390/jcm10020218",
+"first_author": "Klingebiel S",
+"year": "2021",
+"figure": "Figure 2",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "R",
+"design": "",
+"notes": "single image 783x999, saved 773x988 px; reimplantation RSA (uncemented standard stem) with glenoid allograft augmentation; calibration ball"
+},
+{
+"file": "pmc2/PMC7826686_fig4.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/d80d/7826686/5baad955e7a5/jcm-10-00218-g004.jpg",
+"box": [
+8,
+7,
+650,
+1221
+],
+"src_size": [
+655,
+1230
+],
+"pmcid": "PMC7826686",
+"doi": "10.3390/jcm10020218",
+"first_author": "Klingebiel S",
+"year": "2021",
+"figure": "Figure 4",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "R",
+"design": "",
+"notes": "single image 655x1230, saved 642x1214 px; reverse proximal humeral replacement for severe humeral defect; calibration ball"
+},
+{
+"file": "pmc2/PMC8509515_fig1_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/60a8/8509515/f5c01fabed73/jcm-10-04600-g001.jpg",
+"box": [
+8,
+7,
+389,
+514
+],
+"src_size": [
+785,
+522
+],
+"pmcid": "PMC8509515",
+"doi": "10.3390/jcm10194600",
+"first_author": "Michel PA",
+"year": "2021",
+"figure": "Figure 1",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "L",
+"design": "[named in article: Arthrex; DePuy; Univers Revers; Grammont]",
+"notes": "panel A of 785x522 figure, saved 381x507 px; modular uncemented fracture RSA with cerclage wire"
+},
+{
+"file": "pmc2/PMC8635662_fig1_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/9ab6/8635662/7179b264925e/IORT_A_1943932_F0001_B.jpg",
+"box": [
+2,
+1,
+292,
+362
+],
+"src_size": [
+604,
+363
+],
+"pmcid": "PMC8635662",
+"doi": "10.1080/17453674.2021.1943932",
+"first_author": "Fraser AN",
+"year": "2021",
+"figure": "Figure 1",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "[named in article: Grammont; Delta Xtend]",
+"notes": "panel A of 604x363 figure, saved 290x361 px; immediate post-op; RSA (radiostereometric) tantalum markers implanted"
+},
+{
+"file": "pmc2/PMC8851139_fig7.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/68cf/8851139/9e6ea464ce4a/10.1177_1559325820970832-fig7.jpg",
+"box": [
+0,
+64,
+585,
+731
+],
+"src_size": [
+600,
+731
+],
+"pmcid": "PMC8851139",
+"doi": "10.1177/1559325820970832",
+"first_author": "Moreschini F",
+"year": "2020",
+"figure": "Figure 7",
+"licence": "CC BY-NC 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "L",
+"design": "[named in article: Equinoxe; Exactech]",
+"notes": "single image 600x731, saved 585x667 px; S marker"
+},
+{
+"file": "pmc2/PMC9019855_fig6.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/d291/9019855/90f7a9f63fbf/cureus-0014-00000023353-i06.jpg",
+"box": [
+104,
+0,
+750,
+750
+],
+"src_size": [
+750,
+750
+],
+"pmcid": "PMC9019855",
+"doi": "10.7759/cureus.23353",
+"first_author": "Higashi T",
+"year": "2022",
+"figure": "Figure 6",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "R",
+"design": "[named in article: DePuy; Delta Xtend]",
+"notes": "single image 750x750, saved 646x750 px"
+},
+{
+"file": "pmc2/PMC9319328_fig15_b.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/1390/9319328/c4364e570531/life-12-00982-g015.jpg",
+"box": [
+439,
+12,
+702,
+506
+],
+"src_size": [
+717,
+551
+],
+"pmcid": "PMC9319328",
+"doi": "10.3390/life12070982",
+"first_author": "Brumat P",
+"year": "2022",
+"figure": "Figure 15",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "",
+"notes": "panel b of 717x551 figure, saved 263x494 px; post-op RTSA with cerclage/sutures; has pre-op pair: PMC9319328_fig15_a.jpg"
+},
+{
+"file": "pmc2/PMC9319328_fig15_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/1390/9319328/c4364e570531/life-12-00982-g015.jpg",
+"box": [
+12,
+12,
+438,
+506
+],
+"src_size": [
+717,
+551
+],
+"pmcid": "PMC9319328",
+"doi": "10.3390/life12070982",
+"first_author": "Brumat P",
+"year": "2022",
+"figure": "Figure 15",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "pre",
+"view": "AP",
+"side": "",
+"design": "",
+"notes": "panel a of 717x551 figure, saved 426x494 px; pre-op; post-op pair: PMC9319328_fig15_b.jpg"
+},
+{
+"file": "pmc2/PMC9570675_fig1_b.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/afe4/9570675/fd712daf3f90/jcm-11-05832-g001.jpg",
+"box": [
+397,
+6,
+789,
+400
+],
+"src_size": [
+794,
+403
+],
+"pmcid": "PMC9570675",
+"doi": "10.3390/jcm11195832",
+"first_author": "Larose G",
+"year": "2022",
+"figure": "Figure 1",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "R",
+"design": "[named in article: Grammont]",
+"notes": "panel B of 794x403 figure, saved 392x394 px; RTSA with tuberosity reconstruction for 4-part PHF; has pre-op pair: PMC9570675_fig1_a.jpg"
+},
+{
+"file": "pmc2/PMC9570675_fig1_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/afe4/9570675/fd712daf3f90/jcm-11-05832-g001.jpg",
+"box": [
+5,
+6,
+396,
+400
+],
+"src_size": [
+794,
+403
+],
+"pmcid": "PMC9570675",
+"doi": "10.3390/jcm11195832",
+"first_author": "Larose G",
+"year": "2022",
+"figure": "Figure 1",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "pre",
+"view": "AP",
+"side": "R",
+"design": "[named in article: Grammont]",
+"notes": "panel A of 794x403 figure, saved 391x394 px; pre-op 4-part impacted proximal humerus fracture; post-op pair: PMC9570675_fig1_b.jpg"
+},
+{
+"file": "pmc2/PMC13442768_fig1_b.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/9979/13442768/ddac3bb67b97/12178_2026_10053_Fig1_HTML.jpg",
+"box": [
+342,
+0,
+685,
+487
+],
+"src_size": [
+685,
+487
+],
+"pmcid": "PMC13442768",
+"doi": "10.1007/s12178-026-10053-8",
+"first_author": "Haislup BD",
+"year": "2026",
+"figure": "Fig. 1",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "[named in article: Grammont]",
+"notes": "panel B of 685x487 figure, saved 343x487 px; after polyethylene upsizing for dislocation"
+},
+{
+"file": "pmc2/PMC13442768_fig3_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/9979/13442768/1d599aac719a/12178_2026_10053_Fig3_HTML.jpg",
+"box": [
+0,
+0,
+314,
+373
+],
+"src_size": [
+685,
+373
+],
+"pmcid": "PMC13442768",
+"doi": "10.1007/s12178-026-10053-8",
+"first_author": "Haislup BD",
+"year": "2026",
+"figure": "Fig. 3",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "[named in article: Grammont]",
+"notes": "panel A of 685x373 figure, saved 314x373 px; aseptic baseplate loosening"
+},
+{
+"file": "pmc2/PMC13495357_fig11_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/43cd/13495357/e158782b00ea/gr11.webp",
+"box": [
+2,
+4,
+473,
+679
+],
+"src_size": [
+1599,
+684
+],
+"pmcid": "PMC13495357",
+"doi": "10.1016/j.xrrt.2026.100814",
+"first_author": "Alhajraf S",
+"year": "2026",
+"figure": "Figure 11",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "[named in article: Grammont; Delta Xtend; DePuy; Delta III; Equinoxe; Exactech]",
+"notes": "panel 1 of 1599x684 figure, saved 471x675 px; case 2 (glenosphere disengagement series), first panel"
+},
+{
+"file": "pmc2/PMC13566310_fig3_b.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b0b5/13566310/4ffb7ad6e15b/jcm-15-06533-g003.webp",
+"box": [
+801,
+11,
+1585,
+1026
+],
+"src_size": [
+1599,
+1039
+],
+"pmcid": "PMC13566310",
+"doi": "10.3390/jcm15176533",
+"first_author": "Blakeney WG",
+"year": "2026",
+"figure": "Figure 3",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "R",
+"design": "[named in article: SMR; Lima]",
+"notes": "panel right of 1599x1039 figure, saved 784x1015 px; metal glenosphere 16 years post-op; grade 3 notching, stress shielding"
+},
+{
+"file": "pmc2/PMC13566310_fig4_b.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b0b5/13566310/9f2b91727f1a/jcm-15-06533-g004.webp",
+"box": [
+826,
+18,
+1586,
+986
+],
+"src_size": [
+1600,
+1002
+],
+"pmcid": "PMC13566310",
+"doi": "10.3390/jcm15176533",
+"first_author": "Blakeney WG",
+"year": "2026",
+"figure": "Figure 4",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "R",
+"design": "[named in article: SMR; Lima]",
+"notes": "panel right of 1600x1002 figure, saved 760x968 px; polyethylene glenosphere 14 years post-op; grade 2 notching, stress shielding"
+},
+{
+"file": "pmc2/PMC5435659_fig1_b.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/16ed/5435659/64c76f0fbb74/cios-9-200-g001.jpg",
+"box": [
+328,
+2,
+649,
+460
+],
+"src_size": [
+650,
+461
+],
+"pmcid": "PMC5435659",
+"doi": "10.4055/cios.2017.9.2.200",
+"first_author": "Jo SH",
+"year": "2017",
+"figure": "Fig. 1",
+"licence": "CC BY-NC 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "[named in article: Tornier; Biomet; Grammont]",
+"notes": "panel B of 650x461 figure, saved 321x458 px; conversion of failed TSA to RTSA; has pre-op pair: PMC5435659_fig1_a.jpg"
+},
+{
+"file": "pmc2/PMC5435659_fig1_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/16ed/5435659/64c76f0fbb74/cios-9-200-g001.jpg",
+"box": [
+1,
+2,
+322,
+460
+],
+"src_size": [
+650,
+461
+],
+"pmcid": "PMC5435659",
+"doi": "10.4055/cios.2017.9.2.200",
+"first_author": "Jo SH",
+"year": "2017",
+"figure": "Fig. 1",
+"licence": "CC BY-NC 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+"pre_or_post": "pre",
+"view": "AP",
+"side": "",
+"design": "[named in article: Tornier; Biomet; Grammont]",
+"notes": "panel A of 650x461 figure, saved 321x458 px; pre-revision: anatomic TSA with superior migration (not native); post-op pair: PMC5435659_fig1_b.jpg"
+},
+{
+"file": "pmc2/PMC5435659_fig2_b.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/16ed/5435659/64820aa12136/cios-9-200-g002.jpg",
+"box": [
+329,
+2,
+650,
+554
+],
+"src_size": [
+650,
+555
+],
+"pmcid": "PMC5435659",
+"doi": "10.4055/cios.2017.9.2.200",
+"first_author": "Jo SH",
+"year": "2017",
+"figure": "Fig. 2",
+"licence": "CC BY-NC 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "[named in article: Tornier; Biomet; Grammont]",
+"notes": "panel B of 650x555 figure, saved 321x552 px; RTSA via adapter on retained well-fixed humeral stem; has pre-op pair: PMC5435659_fig2_a.jpg"
+},
+{
+"file": "pmc2/PMC5435659_fig2_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/16ed/5435659/64820aa12136/cios-9-200-g002.jpg",
+"box": [
+2,
+2,
+323,
+554
+],
+"src_size": [
+650,
+555
+],
+"pmcid": "PMC5435659",
+"doi": "10.4055/cios.2017.9.2.200",
+"first_author": "Jo SH",
+"year": "2017",
+"figure": "Fig. 2",
+"licence": "CC BY-NC 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+"pre_or_post": "pre",
+"view": "AP",
+"side": "",
+"design": "[named in article: Tornier; Biomet; Grammont]",
+"notes": "panel A of 650x555 figure, saved 321x552 px; pre-revision: hemiarthroplasty with glenoid arthrosis (not native); post-op pair: PMC5435659_fig2_b.jpg"
+},
+{
+"file": "pmc2/PMC7256290_fig2.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/9d49/7256290/03cea7f6ebe5/gr2.jpg",
+"box": [
+2,
+110,
+752,
+1197
+],
+"src_size": [
+754,
+1199
+],
+"pmcid": "PMC7256290",
+"doi": "10.1016/j.idcr.2020.e00796",
+"first_author": "Hantes ME",
+"year": "2020",
+"figure": "Fig. 2",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "",
+"notes": "single image 754x1199, saved 750x1087 px; low contrast"
+},
+{
+"file": "pmc2/PMC7670150_fig1_b.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/f1f7/7670150/8f47d68d3fbb/OS-12-1380-g001.jpg",
+"box": [
+349,
+0,
+709,
+416
+],
+"src_size": [
+709,
+416
+],
+"pmcid": "PMC7670150",
+"doi": "10.1111/os.12769",
+"first_author": "He Y",
+"year": "2020",
+"figure": "Fig. 1",
+"licence": "CC BY-NC 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "L",
+"design": "[named in article: Grammont; Comprehensive Reverse; Zimmer; Exactech]",
+"notes": "panel B of 709x416 figure, saved 360x416 px; RSA in patient with ipsilateral total elbow arthroplasty; L marker"
+},
+{
+"file": "pmc2/PMC8016572_fig3_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/10e2/8016572/fe8dc580bc69/CRIOR2021-5525316.003.jpg",
+"box": [
+16,
+34,
+385,
+423
+],
+"src_size": [
+789,
+451
+],
+"pmcid": "PMC8016572",
+"doi": "10.1155/2021/5525316",
+"first_author": "El Rassi G",
+"year": "2021",
+"figure": "Figure 3",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "R",
+"design": "",
+"notes": "panel a of 789x451 figure, saved 369x389 px; bilateral RSA patient, right side; 'Supine' and R burnt in"
+},
+{
+"file": "pmc2/PMC8016572_fig3_b.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/10e2/8016572/fe8dc580bc69/CRIOR2021-5525316.003.jpg",
+"box": [
+404,
+0,
+786,
+423
+],
+"src_size": [
+789,
+451
+],
+"pmcid": "PMC8016572",
+"doi": "10.1155/2021/5525316",
+"first_author": "El Rassi G",
+"year": "2021",
+"figure": "Figure 3",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "L",
+"design": "",
+"notes": "panel b of 789x451 figure, saved 382x423 px; bilateral RSA patient, left side; L marker"
+},
+{
+"file": "pmc2/PMC9267675_fig1_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/970a/9267675/2861aec5921b/jcm-11-03763-g001.jpg",
+"box": [
+6,
+3,
+318,
+479
+],
+"src_size": [
+714,
+485
+],
+"pmcid": "PMC9267675",
+"doi": "10.3390/jcm11133763",
+"first_author": "Bercik MJ",
+"year": "2022",
+"figure": "Figure 1",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "[named in article: Univers Revers; Arthrex; Grammont]",
+"notes": "panel left of 714x485 figure, saved 312x476 px; central-screw modular glenoid baseplate"
+},
+{
+"file": "pmc2/PMC9267675_fig1_b.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/970a/9267675/2861aec5921b/jcm-11-03763-g001.jpg",
+"box": [
+386,
+3,
+710,
+479
+],
+"src_size": [
+714,
+485
+],
+"pmcid": "PMC9267675",
+"doi": "10.3390/jcm11133763",
+"first_author": "Bercik MJ",
+"year": "2022",
+"figure": "Figure 1",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "[named in article: Univers Revers; Arthrex; Grammont]",
+"notes": "panel right of 714x485 figure, saved 324x476 px; central-post modular glenoid baseplate"
+},
+{
+"file": "pmc2/PMC8423532_fig1_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/480d/8423532/9ddbd5185837/cise-2021-00087f1.jpg",
+"box": [
+2,
+23,
+312,
+320
+],
+"src_size": [
+633,
+325
+],
+"pmcid": "PMC8423532",
+"doi": "10.5397/cise.2021.00087",
+"first_author": "Tankshali K",
+"year": "2021",
+"figure": "Fig. 1",
+"licence": "CC BY-NC 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "BIO-RSA (bony increased offset; glenoid bone graft)",
+"notes": "panel A of 633x325 figure, saved 310x297 px; immediate post-op, graft under baseplate"
+},
+{
+"file": "pmc2/PMC8423532_fig4_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/480d/8423532/4bf9173a26ac/cise-2021-00087f4.jpg",
+"box": [
+2,
+3,
+326,
+488
+],
+"src_size": [
+632,
+491
+],
+"pmcid": "PMC8423532",
+"doi": "10.5397/cise.2021.00087",
+"first_author": "Tankshali K",
+"year": "2021",
+"figure": "Fig. 4",
+"licence": "CC BY-NC 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "BIO-RSA (bony increased offset)",
+"notes": "panel A of 632x491 figure, saved 324x485 px; immediate post-op; cemented humeral stem"
+},
+{
+"file": "pmc2/PMC9944260_fig2_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/c715/9944260/47eff90a8400/12178_2023_9820_Fig2_HTML.jpg",
+"box": [
+0,
+0,
+343,
+470
+],
+"src_size": [
+749,
+470
+],
+"pmcid": "PMC9944260",
+"doi": "10.1007/s12178-023-09820-8",
+"first_author": "Cogan CJ",
+"year": "2023",
+"figure": "Fig. 2",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "Grammont-style (medialized inlay)",
+"notes": "panel A of 749x470 figure, saved 343x470 px; immediately post-op (panel B with notching arrow not used)"
+},
+{
+"file": "pmc2/PMC13495357_fig2_b.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/43cd/13495357/03d3f2b03ffd/gr2.webp",
+"box": [
+633,
+6,
+1593,
+1299
+],
+"src_size": [
+1600,
+1306
+],
+"pmcid": "PMC13495357",
+"doi": "10.1016/j.xrrt.2026.100814",
+"first_author": "Alhajraf S",
+"year": "2026",
+"figure": "Figure 2",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "R",
+"design": "Delta Xtend (DePuy Synthes)",
+"notes": "panel right of 1600x1306 figure, saved 960x1293 px; case 1 immediate post-op mobile AP; 'POST-OP MOBILE' and time burnt in; has pre-op pair: PMC13495357_fig1_a.jpg"
+},
+{
+"file": "pmc2/PMC13495357_fig1_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/43cd/13495357/52d4b2daac16/gr1.webp",
+"box": [
+3,
+3,
+431,
+544
+],
+"src_size": [
+1600,
+547
+],
+"pmcid": "PMC13495357",
+"doi": "10.1016/j.xrrt.2026.100814",
+"first_author": "Alhajraf S",
+"year": "2026",
+"figure": "Figure 1",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "pre",
+"view": "AP",
+"side": "R",
+"design": "[named in article: Grammont; Delta Xtend; DePuy; Delta III; Equinoxe; Exactech]",
+"notes": "panel left of 1600x547 figure, saved 428x541 px; case 1 pre-op AP, cuff tear arthropathy; R/ap marker; post-op pair: PMC13495357_fig2_b.jpg"
+},
+{
+"file": "pmc2/PMC7809656_fig1_c.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/8d28/7809656/cc9f89a9b9b6/WJCC-9-284-g001.jpg",
+"box": [
+0,
+334,
+328,
+662
+],
+"src_size": [
+662,
+662
+],
+"pmcid": "PMC7809656",
+"doi": "10.12998/wjcc.v9.i1.284",
+"first_author": "Kim DH",
+"year": "2021",
+"figure": "Figure 1",
+"licence": "CC BY-NC 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "R",
+"design": "Equinoxe (Exactech) - right shoulder per article",
+"notes": "panel C of 662x662 figure, saved 328x328 px; bilateral staged RTSA patient; right shoulder; has pre-op pair: PMC7809656_fig1_a.jpg"
+},
+{
+"file": "pmc2/PMC7809656_fig1_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/8d28/7809656/cc9f89a9b9b6/WJCC-9-284-g001.jpg",
+"box": [
+3,
+0,
+328,
+328
+],
+"src_size": [
+662,
+662
+],
+"pmcid": "PMC7809656",
+"doi": "10.12998/wjcc.v9.i1.284",
+"first_author": "Kim DH",
+"year": "2021",
+"figure": "Figure 1",
+"licence": "CC BY-NC 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+"pre_or_post": "pre",
+"view": "AP",
+"side": "R",
+"design": "[named in article: Equinoxe; Exactech; Delta Xtend; DePuy]",
+"notes": "panel A of 662x662 figure, saved 325x328 px; pre-op right shoulder (cuff tear arthropathy); post-op pair: PMC7809656_fig1_c.jpg"
+},
+{
+"file": "pmc2/PMC7809656_fig1_d.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/8d28/7809656/cc9f89a9b9b6/WJCC-9-284-g001.jpg",
+"box": [
+334,
+334,
+662,
+662
+],
+"src_size": [
+662,
+662
+],
+"pmcid": "PMC7809656",
+"doi": "10.12998/wjcc.v9.i1.284",
+"first_author": "Kim DH",
+"year": "2021",
+"figure": "Figure 1",
+"licence": "CC BY-NC 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "L",
+"design": "Delta Xtend (DePuy) - left shoulder per article",
+"notes": "panel D of 662x662 figure, saved 328x328 px; bilateral staged RTSA patient; left shoulder; has pre-op pair: PMC7809656_fig1_b.jpg"
+},
+{
+"file": "pmc2/PMC7809656_fig1_b.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/8d28/7809656/cc9f89a9b9b6/WJCC-9-284-g001.jpg",
+"box": [
+334,
+0,
+662,
+328
+],
+"src_size": [
+662,
+662
+],
+"pmcid": "PMC7809656",
+"doi": "10.12998/wjcc.v9.i1.284",
+"first_author": "Kim DH",
+"year": "2021",
+"figure": "Figure 1",
+"licence": "CC BY-NC 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+"pre_or_post": "pre",
+"view": "AP",
+"side": "L",
+"design": "[named in article: Equinoxe; Exactech; Delta Xtend; DePuy]",
+"notes": "panel B of 662x662 figure, saved 328x328 px; pre-op left shoulder; post-op pair: PMC7809656_fig1_d.jpg"
+},
+{
+"file": "pmc2/PMC9508804_fig2.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/3ca1/9508804/c8e1eca5f068/CCR3-10-e06374-g004.jpg",
+"box": [
+2,
+1,
+659,
+1088
+],
+"src_size": [
+661,
+1090
+],
+"pmcid": "PMC9508804",
+"doi": "10.1002/ccr3.6374",
+"first_author": "Skedros JG",
+"year": "2022",
+"figure": "FIGURE 2",
+"licence": "CC BY-NC 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "R",
+"design": "[named in article: Stryker; Zimmer Biomet]",
+"notes": "single image 661x1090, saved 657x1087 px; revision RTS 6 months after implantation"
+},
+{
+"file": "pmc2/PMC8463641_fig4_b.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/05cb/8463641/2feeb1ab6c49/10195_2021_597_Fig4_HTML.jpg",
+"box": [
+407,
+13,
+797,
+521
+],
+"src_size": [
+797,
+521
+],
+"pmcid": "PMC8463641",
+"doi": "10.1186/s10195-021-00597-5",
+"first_author": "Izquierdo-Fern\u00e1ndez A",
+"year": "2021",
+"figure": "Fig. 4",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "Delta Xtend, cemented stem (DePuy Synthes)",
+"notes": "panel B of 797x521 figure, saved 390x508 px; 7-year follow-up after RSA for fracture-dislocation; has pre-op pair: PMC8463641_fig4_a.jpg"
+},
+{
+"file": "pmc2/PMC8463641_fig4_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/05cb/8463641/2feeb1ab6c49/10195_2021_597_Fig4_HTML.jpg",
+"box": [
+0,
+0,
+403,
+521
+],
+"src_size": [
+797,
+521
+],
+"pmcid": "PMC8463641",
+"doi": "10.1186/s10195-021-00597-5",
+"first_author": "Izquierdo-Fern\u00e1ndez A",
+"year": "2021",
+"figure": "Fig. 4",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "pre",
+"view": "AP",
+"side": "",
+"design": "[named in article: DePuy; Grammont]",
+"notes": "panel A of 797x521 figure, saved 403x521 px; pre-op complex dislocated proximal humerus fracture; post-op pair: PMC8463641_fig4_b.jpg"
+},
+{
+"file": "pmc2/PMC13763593_fig11_b.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/4231/13763593/0fe58c889a6b/jcm-15-08348-g011.webp",
+"box": [
+778,
+9,
+1589,
+1010
+],
+"src_size": [
+1600,
+1021
+],
+"pmcid": "PMC13763593",
+"doi": "10.3390/jcm15218348",
+"first_author": "Franceschi F",
+"year": "2026",
+"figure": "Figure 11",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "[named in article: Arthrex; Equinoxe; Exactech]",
+"notes": "panel right of 1600x1021 figure, saved 811x1001 px; post-op; has pre-op pair: PMC13763593_fig11_a.jpg"
+},
+{
+"file": "pmc2/PMC13763593_fig11_a.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/4231/13763593/0fe58c889a6b/jcm-15-08348-g011.webp",
+"box": [
+10,
+9,
+774,
+1010
+],
+"src_size": [
+1600,
+1021
+],
+"pmcid": "PMC13763593",
+"doi": "10.3390/jcm15218348",
+"first_author": "Franceschi F",
+"year": "2026",
+"figure": "Figure 11",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0/",
+"pre_or_post": "pre",
+"view": "AP",
+"side": "",
+"design": "[named in article: Arthrex; Equinoxe; Exactech]",
+"notes": "panel left of 1600x1021 figure, saved 764x1001 px; pre-op; post-op pair: PMC13763593_fig11_b.jpg"
+},
+{
+"file": "pmc2/PMC8043626_fig2.jpg",
+"url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/ac0a/8043626/dbdb8cb0f20e/moj-15-119-f2.jpg",
+"box": [
+0,
+0,
+640,
+606
+],
+"src_size": [
+640,
+606
+],
+"pmcid": "PMC8043626",
+"doi": "10.5704/moj.2103.018",
+"first_author": "Sam CX",
+"year": "2021",
+"figure": "Fig. 2:",
+"licence": "CC BY 3.0",
+"licence_url": "https://creativecommons.org/licenses/by/3.0/",
+"pre_or_post": "post",
+"view": "AP",
+"side": "",
+"design": "Comprehensive Reverse (Zimmer Biomet)",
+"notes": "single image 640x606, saved 640x606 px; ARROW (small black arrow at screws); 10 months post-op"
+}
+]
