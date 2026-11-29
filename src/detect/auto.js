@@ -865,9 +865,18 @@ function findCircle(P, M, stem, opts, log = () => {}) {
     alts.push(c);
     if (alts.length >= 6) break;
   }
+  // for learned corrections only (not the choice above): also circles that share a centre with a better one but
+  // differ in size, e.g. the whole glenosphere behind the circle of its exposed upper dome
+  const sizes = [];
+  for (const c of all) {
+    if (c.run < (relax ? 40 : 60) || alts.includes(c)) continue;
+    if ([...alts, ...sizes].some((a) => Math.hypot(a.cx - c.cx, a.cy - c.cy) < 0.5 * Math.min(a.r, c.r) && Math.abs(a.r - c.r) < 0.2 * Math.min(a.r, c.r))) continue;
+    sizes.push({ cx: c.cx, cy: c.cy, r: c.r, score: Math.max(0.3, Math.min(0.95, c.run / 190)) * Math.min(1, c.fill / 0.9) * (relax ? 0.7 : 1) });
+    if (sizes.length >= 4) break;
+  }
   log(`best circle ${best ? `(${best.cx.toFixed(0)},${best.cy.toFixed(0)}) r ${best.r.toFixed(1)} run ${best.run} cov ${best.deg} fill ${best.fill.toFixed(2)}` : 'none'}`);
   if (!alts.length) return null;
-  return { ...alts[0], alts };
+  return { ...alts[0], alts, sizes };
 }
 
 /**
@@ -1182,7 +1191,7 @@ export function autoLandmarks(img, opts = {}) {
         pick = { ...pick, score: pick.score * 0.6, dropStem: drop };
       }
     }
-    circle = pick ? { ...pick, alts: circle.alts } : null;
+    circle = pick ? { ...pick, alts: circle.alts, sizes: circle.sizes } : null;
   }
   if (circle && circle.dropStem) stem = null;
   if (!circle && stem && opts.headFinder) {
@@ -1305,7 +1314,9 @@ export function autoLandmarks(img, opts = {}) {
       kind: 'reverse', confidence: circle.score, metalFraction: M.fraction,
       side: L > 0 ? 'right-of-glenoid' : 'left-of-glenoid',
       reverse: {
-        glenosphere: { cx: cf[0], cy: cf[1], r: R * f, score: circle.score, axis: [ax, ay], face: { a: toFull(g.face.a), b: toFull(g.face.b) }, arcDeg: circle.run, fill: circle.fill },
+        glenosphere: { cx: cf[0], cy: cf[1], r: R * f, score: circle.score, axis: [ax, ay], face: { a: toFull(g.face.a), b: toFull(g.face.b) }, arcDeg: circle.run, fill: circle.fill,
+          // the other circles found on the metal outline: learned glenosphere corrections choose among them
+          alts: [...(circle.alts || []), ...(circle.sizes || [])].filter((c) => c !== circle && Math.hypot(c.cx - C[0], c.cy - C[1]) + Math.abs(c.r - R) > 1).slice(0, 10).map((c) => { const q = toFull([c.cx, c.cy]); return { cx: q[0], cy: q[1], r: c.r * f, score: c.score }; }) },
         stem: stemOut, side: L > 0 ? 'right-of-glenoid' : 'left-of-glenoid',
       },
       head: null, stem: stemOut, estimates: { 'rsa-ap': withLearned(scaleOut(est), img, 'reverse', { centre: cf, r: R * f, face: { a: toFull(g.face.a), b: toFull(g.face.b) }, stem: stemOut }, L) },

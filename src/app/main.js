@@ -214,6 +214,7 @@ function seed(item) {
     // landmarks this reader has corrected before are placed with the model adapted to those corrections
     const ids = kind ? training.adaptedIds(kind) : null;
     if (ids && ids.size) { try { relandmark(item, true, ids); } catch { /* keep the detector's estimates */ } }
+    if (kind === 'reverse') { try { applyCircle(item); } catch { /* keep the detected circle */ } }
   } else {
     if (p.id === 'rsa-ct' && d.reverse) {
       const g = d.reverse.glenosphere;
@@ -509,7 +510,7 @@ function placeXray(pt) {
   if (lm.kind === 'line' && state.pending.length === 2) { setLm(lm.id, { a: state.pending[0], b: state.pending[1] }); donePlacing(); return; }
   if (lm.kind === 'circle' && state.pending.length === 3) {
     const c = circleFrom3(...state.pending);
-    if (c) { setLm(lm.id, c); donePlacing(); } else { state.pending.pop(); toast('Those three points are in a line — click a third point elsewhere on the rim.'); }
+    if (c) { setLm(lm.id, c); if (lm.id === 'gs') learnCircle(); donePlacing(); } else { state.pending.pop(); toast('Those three points are in a line — click a third point elsewhere on the rim.'); }
     return;
   }
   refresh({ light: true });
@@ -540,6 +541,7 @@ function dragXray(key, pt, phase) {
   if (phase !== 'move' && (id === 'sgt' || id === 'igr')) ssfPrior(proto(), set, cur().lateralSign);
   refresh({ light: phase === 'move' });
   if (phase !== 'move' && IMPLANT_LM.has(id)) relandmark();
+  if (phase !== 'move' && id === 'gs' && (part === 'c' || part === 'r')) learnCircle();
 }
 
 const IMPLANT_LM = new Set(['gs', 'face', 'stem', 'head']);
@@ -574,6 +576,41 @@ function relandmark(item = cur(), quiet = false, only = null) {
   if (quiet) return moved;
   if (moved) { refresh(); toast(`${moved} estimated landmark${moved === 1 ? '' : 's'} re-placed around the corrected implant.`); }
   return moved;
+}
+
+/**
+ * Glenosphere circle learned from corrections (training mode, and those built into the shipped model): on a reverse
+ * film whose circle the reader has not set, move the detected circle the way readers have been correcting it (or
+ * take another circle the detector found there), carry the back face along, and place the estimated bony landmarks
+ * again around it. Returns 1 when the circle changed.
+ */
+function applyCircle(item) {
+  if (!item || item.kind !== 'xray' || training.kindOf(proto(item).id) !== 'reverse') return 0;
+  const set = lmSet(item), g = item.det && item.det.reverse && item.det.reverse.glenosphere;
+  if (!g || set.state.gs === 'manual') return 0;
+  const c = training.correctedCircle(g, item.lateralSign);
+  const to = c ? { cx: c.cx, cy: c.cy, r: c.r } : set.learnedGs ? { cx: g.cx, cy: g.cy, r: g.r } : null;
+  if (!to) return 0;
+  const cur0 = set.values.gs;
+  if (cur0 && Math.hypot(cur0.cx - to.cx, cur0.cy - to.cy) < 0.5 && Math.abs(cur0.r - to.r) < 0.5) return 0;
+  set.values.gs = to; set.state.gs = c ? 'estimated' : (g.score >= 0.6 ? 'auto' : 'estimated');
+  set.learnedGs = !!c;
+  if (g.face && set.state.face !== 'manual') {
+    const k = to.r / g.r, mv = (q) => ({ x: to.cx + k * (q[0] - g.cx), y: to.cy + k * (q[1] - g.cy) });
+    set.values.face = { a: mv(g.face.a), b: mv(g.face.b) };
+  }
+  relandmark(item, true);
+  return 1;
+}
+
+/** Training mode: the reader set the glenosphere circle on the current film. Learn it and apply it to the others. */
+function learnCircle() {
+  const item = cur(), set = lmSet(item), g = item.det && item.det.reverse && item.det.reverse.glenosphere;
+  if (!training.isOn() || training.kindOf(proto(item).id) !== 'reverse' || !g) return;
+  if (!training.recordCircle(item.film, g, set.values.gs, item.lateralSign)) return;
+  let others = 0;
+  for (const it of state.items) if (it !== item && it.kind === 'xray') others += applyCircle(it);
+  toast(`Glenosphere correction saved for training (${training.count('reverse')} for reverse films)${others ? `; circle re-fitted on ${others} other open film${others === 1 ? '' : 's'}` : ''}.`);
 }
 
 // ───────────────────────── overlays: CT ─────────────────────────
@@ -1189,11 +1226,13 @@ function bind() {
           if (e0 && e0.x !== undefined && Math.hypot(v.x - e0.x, v.y - e0.y) < 2) continue;   // confirmed, not moved
           if (training.record(it.film, kind, id, v, set.values, it.lateralSign, it.image)) n++;
         }
+        const g = kind === 'reverse' && it.det && it.det.reverse && it.det.reverse.glenosphere, v = set.values.gs;
+        if (g && v && set.state.gs === 'manual' && (Math.hypot(v.cx - g.cx, v.cy - g.cy) >= 2 || Math.abs(v.r - g.r) >= 2) && training.recordCircle(it.film, g, v, it.lateralSign)) n++;
       }
     }
     refresh();
     toast(!e.target.checked ? 'Training mode off: corrections are no longer recorded (the ones saved are still used).'
-      : `Training mode on${n ? `: ${n} adjustment${n === 1 ? '' : 's'} you had already made ${n === 1 ? 'was' : 'were'} saved` : ''}. Drag any misplaced landmark to its true position and the correction is learned.`);
+      : `Training mode on${n ? `: ${n} adjustment${n === 1 ? '' : 's'} you had already made ${n === 1 ? 'was' : 'were'} saved` : ''}. Drag any misplaced landmark (or the glenosphere circle) to its true position and the correction is learned.`);
   });
   $('train-export').addEventListener('click', () => {
     save(`rsa-check-training-${new Date().toISOString().slice(0, 10)}.json`, 'application/json', training.exportText());

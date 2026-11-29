@@ -338,6 +338,40 @@ test('training: build-time merge validates records and lists what it merged', as
   assert.equal(mergeModel(model, []), model);
 });
 
+test('training: glenosphere corrections are learned relative to the detected circle and pick a found circle', async () => {
+  const { adapt, correctCircle, detFrame, toFrame } = await import('../../src/detect/learned.js');
+  const { validRecords, mergeModel } = await import('../../src/detect/training-merge.js');
+  // detected: a small circle on the upper dome; face vertical at x = 100, humerus to the left (lateral = -x)
+  const g = { cx: 90, cy: 100, r: 40, face: { a: [100, 60], b: [100, 140] },
+    alts: [{ cx: 92, cy: 130, r: 60 }, { cx: 30, cy: 200, r: 30 }] };
+  const F = detFrame(g, -1);
+  assert.deepEqual(F.lat, [-1, 0]);
+  // the reader drew the larger, lower circle on three films
+  const q = toFrame(F, [93, 128]).map((v) => +v.toFixed(3));
+  const recs = [1, 2, 3].map((t) => ({ type: 'reverse', id: 'gs', frame: 'det', q, s: 1.45, t }));
+  const m = adapt({ landmarks: {} }, [...recs, recs[0]], 'reverse');
+  assert.equal(m.circle.n, 3);
+  assert.ok(Math.abs(m.circle.sc - 1.45) < 1e-9 && m.circle.s > 1.1 && m.circle.s < 1.2, 'shrunk towards no change, corpus counting as 8 films');
+  // a found circle near where readers put it is taken as is
+  const c = correctCircle(g, m.circle, -1);
+  assert.equal(c.from, 'alt');
+  assert.deepEqual([c.cx, c.cy, c.r], [92, 130, 60]);
+  // no such circle: moved part of the way
+  const c2 = correctCircle({ ...g, alts: [] }, m.circle, -1);
+  assert.equal(c2.from, 'shift');
+  assert.ok(c2.r > 44 && c2.r < 48 && c2.cy > 100);
+  assert.equal(correctCircle(g, undefined, -1), null);
+  // build-time merge: circle records validated and compacted; the shipped model keeps learning on top
+  const ok = validRecords({ kind: 'landmark-corrections', records: [...recs, { ...recs[0], s: 9 }, { ...recs[0], s: undefined }, { ...recs[0], type: 'native' }] });
+  assert.equal(ok.length, 3);
+  const shipped = mergeModel({ version: 1, types: { reverse: { landmarks: {}, lines: {} } } }, ok);
+  assert.deepEqual(Object.keys(shipped.types.reverse.circle).sort(), ['n', 'q', 'qc', 's', 'sc']);
+  assert.deepEqual(shipped.merged, ['reverse:gs:1', 'reverse:gs:2', 'reverse:gs:3']);
+  const more = adapt(shipped.types.reverse, [{ ...recs[0], t: 9 }], 'reverse');
+  assert.equal(more.circle.n, 4);
+  assert.ok(more.circle.s > shipped.types.reverse.circle.s);
+});
+
 test('reverse: mDSA at the superior glenoid tubercle, and the LSA reference follows the chosen humeral design', async () => {
   const { evaluate } = await import('../../src/measure/core.js');
   const P = (await import('../../src/measure/protocols/rsa-ap.js')).default;

@@ -4,7 +4,7 @@
 //
 // A record holds no image and nothing identifying: the landmark, the implant type, its corrected position in the
 // implant's own frame (units of the glenosphere / head radius) and a small normalised appearance patch at that spot.
-import { frames as learnedFrames, toFrame, patch, adapt, DEFAULT_PATCH } from '../detect/learned.js';
+import { frames as learnedFrames, toFrame, patch, adapt, detFrame, correctCircle, DEFAULT_PATCH } from '../detect/learned.js';
 import MODEL from '../detect/model.json' with { type: 'json' };
 
 const KEY = 'rsa-check-training-v1';
@@ -83,6 +83,30 @@ export function record(film, kind, id, pt, values, lateralSign, image) {
   return true;
 }
 
+/**
+ * Record (or replace) the reader's glenosphere circle on one film, relative to the circle the detector found there:
+ * centre shift in that circle's frame (units of its radius) and radius ratio. Returns true when recorded.
+ */
+export function recordCircle(film, det, c, lateralSign) {
+  if (!T.on || !det || !c || !(c.r > 0)) return false;
+  const F = detFrame(det, lateralSign);
+  if (!F) return false;
+  const q = toFrame(F, [c.cx, c.cy]).map((v) => Math.round(v * 1000) / 1000), s = Math.round((c.r / det.r) * 1000) / 1000;
+  // a circle placed somewhere else entirely (another dome, a different film region) teaches nothing about this one
+  if (Math.hypot(q[0], q[1]) > 2.5 || s < 0.4 || s > 2.5) return false;
+  T.rec = T.rec.filter((r) => !(r.film === film && r.id === 'gs'));
+  T.rec.push({ film, type: 'reverse', id: 'gs', frame: 'det', q, s, patch: null, t: Date.now() });
+  if (T.rec.length > MAX) T.rec = T.rec.slice(-MAX);
+  save();
+  return true;
+}
+
+/** The glenosphere circle for a detected one, corrected as this reader's (and the shipped) corrections teach. */
+export function correctedCircle(det, lateralSign) {
+  const m = modelFor('reverse');
+  return m ? correctCircle(det, m.circle, lateralSign) : null;
+}
+
 export function clear() { T.rec = []; save(); }
 
 /** Export file: records without the per-film keys (which only serve to replace a repeated correction). */
@@ -99,7 +123,8 @@ export function importText(text) {
     if (!r || typeof r.id !== 'string' || !Array.isArray(r.q) || r.q.length !== 2 || !r.q.every(Number.isFinite)) continue;
     if (r.t && have.has(keyOf(r))) continue;   // already saved here (export files are cumulative)
     have.add(keyOf(r));
-    T.rec.push({ film: `import-${Date.now()}-${n}`, type: r.type, id: r.id, frame: r.frame, q: r.q, patch: Array.isArray(r.patch) ? r.patch : null, t: r.t || Date.now() });
+    if (r.frame === 'det' && !(Number.isFinite(r.s) && r.s > 0)) continue;
+    T.rec.push({ film: `import-${Date.now()}-${n}`, type: r.type, id: r.id, frame: r.frame, q: r.q, ...(r.frame === 'det' ? { s: r.s } : {}), patch: Array.isArray(r.patch) ? r.patch : null, t: r.t || Date.now() });
     n++;
   }
   if (T.rec.length > MAX) T.rec = T.rec.slice(-MAX);

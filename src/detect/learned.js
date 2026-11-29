@@ -247,5 +247,59 @@ export function adapt(model, records, type, { prior = CORPUS_PRIOR } = {}) {
     } else if (m.method === 'heuristic') nm.method = m.template ? 'template' : 'prior';
     out.landmarks[id] = nm;
   }
+  // the glenosphere circle: records { id: 'gs', frame: 'det', q: centre shift, s: radius ratio }, both relative to
+  // the circle the detector found (its own scap frame). The corpus counts as `prior` films of no correction.
+  const cs = [];
+  for (const r of records) {
+    if (r.type !== type || r.id !== 'gs' || r.frame !== 'det' || !Array.isArray(r.q) || !(r.s > 0)) continue;
+    const key = `gs:${r.t}:${r.q}:${r.s}`;
+    if (seen.has(key)) continue;
+    seen.add(key);
+    cs.push(r);
+  }
+  if (cs.length) {
+    const c0 = model.circle || { q: [0, 0], s: 1, n: 0 }, K = prior + (c0.n || 0), k = cs.length;
+    const ls0 = Math.log(c0.s || 1), lsc = (rs) => rs.reduce((a, r) => a + Math.log(r.s), 0);
+    // qc/sc: the corrections' own mean (all of them, shipped and this reader's), used to choose among the circles
+    // the detector found; q/s: the same shrunk towards no correction, used to move a circle blind
+    const n0 = c0.n || 0, qc0 = c0.qc || [0, 0], lsc0 = Math.log(c0.sc || 1);
+    out.circle = {
+      q: [0, 1].map((j) => (K * c0.q[j] + cs.reduce((a, r) => a + r.q[j], 0)) / (K + k)),
+      s: Math.exp((K * ls0 + lsc(cs)) / (K + k)),
+      qc: [0, 1].map((j) => (n0 * qc0[j] + cs.reduce((a, r) => a + r.q[j], 0)) / (n0 + k)),
+      sc: Math.exp((n0 * lsc0 + lsc(cs)) / (n0 + k)),
+      n: n0 + k, adapted: k,
+    };
+  }
   return out;
+}
+
+/** The detector's own glenosphere frame (scap frame of the detected circle and face): where circle corrections live. */
+export function detFrame(g, lateralSign) {
+  if (!g || !(g.r > 0)) return null;
+  const face = g.face && g.face.a && g.face.b ? { a: g.face.a, b: g.face.b } : null;
+  const F = frames({ centre: [g.cx, g.cy], r: g.r, face }, lateralSign);
+  return F && F.scap;
+}
+
+/**
+ * Apply a learned glenosphere correction (model.circle, see adapt()) to a detected circle `g` (with `alts`, the other
+ * circles the detector found). Where one of those lies near the readers' typical corrected circle and nearer than
+ * the detected one, it is taken: a real outline, where the readers keep putting it. Otherwise the circle is moved
+ * by the shrunk mean correction. Returns { cx, cy, r, from: 'alt' | 'shift' } or null when nothing changes.
+ */
+export function correctCircle(g, c, lateralSign) {
+  if (!g || !c || !(c.n > 0)) return null;
+  const F = detFrame(g, lateralSign);
+  if (!F) return null;
+  const near = (a, t) => Math.hypot(a.cx - t.cx, a.cy - t.cy) / t.r + Math.abs(a.r - t.r) / t.r;
+  if (c.qc && c.sc) {
+    const p = fromFrame(F, c.qc), T = { cx: p[0], cy: p[1], r: c.sc * g.r };
+    let best = null;
+    for (const a of g.alts || []) if (a && a.r > 0 && (!best || near(a, T) < near(best, T))) best = a;
+    if (best && near(best, T) < 0.35 && near(best, T) < near(g, T) - 0.1) return { cx: best.cx, cy: best.cy, r: best.r, from: 'alt' };
+  }
+  if (Math.hypot(c.q[0], c.q[1]) < 0.02 && Math.abs(Math.log(c.s)) < 0.02) return null;
+  const p = fromFrame(F, c.q);
+  return { cx: p[0], cy: p[1], r: c.s * g.r, from: 'shift' };
 }

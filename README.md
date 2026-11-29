@@ -95,6 +95,9 @@ analysed as that type. On a radiograph **every landmark is placed automatically*
   corrections: the annotated corpus counts as only eight films against them, and every corrected patch is kept as
   an example of its own, so a film like one you corrected (or the same film opened again) gets the landmark where you
   put it, and landmarks the model placed by position alone (the tuberosity on reverse films) become image-searched.
+  A corrected glenosphere circle is learned too, as a shift and size change relative to the circle the detector
+  found: on later reverse films the circle moves the same way, or, when the detector found another circle where your
+  corrections point (the whole dome rather than its upper part, say), that circle is taken.
   *Export corrections* writes them to a file and *Add to the
   repo* opens GitHub's upload page for `training/`: commit the file there and every build folds all of
   `training/` into the shipped model, so the next deploy places landmarks that way for everyone. (The page itself
