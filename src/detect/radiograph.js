@@ -44,6 +44,15 @@ export function detectXray(image, opts = {}) {
     // Bright bone on a high-contrast film can pass the quick metal test for a stem, which then vetoes a bony head.
     // When the implant pipeline found no metal at all (or the reader says the shoulder is native), look again
     // without the metal gates.
+    // The reader chose reverse, and the implant pipeline saw plenty of metal it could not fit as a prosthesis: an
+    // implant film we failed to read, not a native shoulder. Calling it native would make it the pre-op film of the
+    // pair (and the glenosphere would pass for a humeral head), so leave it unread. Native films carry at most a
+    // couple of per cent of metal-like pixels (markers, dense cortex); unread reverse films 5-20%.
+    if (implant === 'reverse' && status.metalFraction >= 0.03) {
+      out.metalFraction = status.metalFraction;
+      out.error = 'An implant is visible but could not be read automatically: place the glenosphere and the other landmarks by hand.';
+      return strip(out);
+    }
     let head = xdet.detectHead(img, { mmPerPx, frLo: 0.06, frHi: 0.34 });
     if (!head && (status.noMetal || implant === 'native')) head = xdet.detectHead(img, { mmPerPx, frLo: 0.06, frHi: 0.34, noImplant: true });
     if (head) {
