@@ -52,9 +52,10 @@ try {
     await page.click(`.type[data-implant="${implant}"]`);
     await page.click(`[data-sample="${modality}"]`);
     await loaded(page);
-    const b = await page.evaluate(() => { const x = window.__rsa.assess(); return { id: x.protocol.id, auto: Object.entries(x.ctx.state).filter(([, v]) => v === 'auto').map(([k]) => k) }; });
+    const b = await page.evaluate(() => { const x = window.__rsa.assess(); return { id: x.protocol.id, auto: Object.entries(x.ctx.state).filter(([, v]) => v === 'auto').map(([k]) => k), gsMoved: !!(x.ctx.L.gs && x.ctx.state.gs === 'estimated' && window.__rsa.state.items[0].det?.reverse?.glenosphere) }; });
     assert.equal(b.id, proto);
-    assert.ok(b.auto.includes(implant === 'reverse' ? 'gs' : 'head'), `${proto}: implant / head detected automatically`);
+    // a detected glenosphere that the readers' learned circle correction moved is shown as estimated (training mode)
+    assert.ok(b.auto.includes(implant === 'reverse' ? 'gs' : 'head') || (implant === 'reverse' && modality === 'xray' && b.gsMoved), `${proto}: implant / head detected automatically`);
     await shot(page, `${proto}-1-detected`);
     await page.click('#btn-demo');
     const r = await results(page);
@@ -158,10 +159,12 @@ try {
     const page = await newPage();
     await page.setInputFiles('#in-files', file);
     await loaded(page);
-    const info = await page.evaluate(() => { const it = window.__rsa.state.items[0]; const b = window.__rsa.assess(); return { det: it.det.kind, mm: b.scale.mm, src: b.scale.source, gs: b.ctx.L.gs, side: it.lateralSign, report: window.__rsa.state.report }; });
+    const info = await page.evaluate(() => { const it = window.__rsa.state.items[0]; const b = window.__rsa.assess(); return { det: it.det.kind, mm: b.scale.mm, src: b.scale.source, gs: b.ctx.L.gs, gsDet: it.det.reverse && it.det.reverse.glenosphere, side: it.lateralSign, report: window.__rsa.state.report }; });
     assert.equal(info.det, 'reverse');
     assert.ok(Math.abs(info.mm - 0.2) < 1e-6, 'imager pixel spacing divided by the magnification factor');
-    assert.ok(Math.abs(info.gs.r - ph.truth.glenosphere.r) < 2.5);
+    // the detector's circle; the one shown may be moved by the readers' learned circle correction (training mode)
+    assert.ok(Math.abs(info.gsDet.r - ph.truth.glenosphere.r) < 2.5);
+    assert.ok(Math.abs(info.gs.r / ph.truth.glenosphere.r - 1) < 0.08, 'learned circle correction stays small');
     assert.equal(info.side, 1, 'left shoulder: humerus on the right of the image');
     assert.ok(info.report.totalElementsDiscarded > 10);
     // nothing identifying anywhere the page can show or export
@@ -183,12 +186,16 @@ try {
     const moved = await page.evaluate(() => window.__rsa.assess().ctx.L.acr);
     assert.ok(Math.hypot(moved.x - placed.x, moved.y - placed.y) > 5, 'a dragged landmark moves');
     // correcting the implant re-places the bony landmarks that are still estimates
-    const before = await page.evaluate(() => { const b = window.__rsa.assess(); return { gs: b.ctx.L.gs, sgt: b.ctx.L.sgt, st: b.ctx.state.sgt }; });
-    if (before.gs && before.sgt && before.st === 'estimated') {
+    // (landmarks found by image search may stay on the feature they matched; at least one must move with the circle)
+    const SC = ['sgt', 'igr', 'acr', 'acu', 'ssf'];
+    const pos = (v) => (v && v.a ? { x: (v.a.x + v.b.x) / 2, y: (v.a.y + v.b.y) / 2 } : v);
+    const before = await page.evaluate((ids) => { const b = window.__rsa.assess(); return { gs: b.ctx.L.gs, L: Object.fromEntries(ids.filter((i) => b.ctx.state[i] === 'estimated' && b.ctx.L[i]).map((i) => [i, b.ctx.L[i]])) }; }, SC);
+    if (before.gs && Object.keys(before.L).length) {
       const c = await page.evaluate((g) => window.__rsa.screen({ x: g.cx, y: g.cy }), before.gs);
       await page.mouse.move(c.x, c.y); await page.mouse.down(); await page.mouse.move(c.x + 15, c.y + 10, { steps: 5 }); await page.mouse.up();
-      const after = await page.evaluate(() => window.__rsa.assess().ctx.L.sgt);
-      assert.ok(Math.hypot(after.x - before.sgt.x, after.y - before.sgt.y) > 2, 'estimated landmarks follow a corrected glenosphere');
+      const after = await page.evaluate(() => window.__rsa.assess().ctx.L);
+      const moved = Object.keys(before.L).filter((i) => { const p = pos(before.L[i]), q = pos(after[i]); return q && Math.hypot(q.x - p.x, q.y - p.y) > 2; });
+      assert.ok(moved.length, 'estimated landmarks follow a corrected glenosphere');
     }
     await page.selectOption('#cal-size', '38');
     const sc = await page.evaluate(() => window.__rsa.assess().scale);

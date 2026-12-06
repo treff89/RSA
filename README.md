@@ -111,20 +111,23 @@ analysed as that type. On a radiograph **every landmark is placed automatically*
 ### How well does it work? Candidly:
 
 Measured on a development corpus of about 870 openly available radiographs (journal figures, a shoulder surgeon's
-teaching blog, an open dataset — kept out of this repository), 220 of them with landmarks annotated by hand. The
+teaching blog, an open dataset — kept out of this repository), about 280 of them with landmarks annotated by hand
+(241 used for learning, after leaving out dislocated implants, tumour prostheses and panels too small to read). The
 figures below are **held out**: each film was placed by a model that had not been trained on it (two-fold split of the
-150 most recently annotated films), running the whole pipeline. Errors are fractions of the implant radius (about
-19 mm for a glenosphere; the head radius on hemi and native films), median and 75th percentile.
+150 annotated films that are not the original 70), running the whole pipeline. Errors are fractions of the implant
+radius (about 19 mm for a glenosphere; the head radius on hemi and native films), median and 75th percentile.
 
 * **Glenosphere**: centre within 0.04 R (median) when found.
-* **Reverse bony landmarks** (74 films): acromion undersurface 0.18 (75th 0.95), inferior glenoid rim 0.21 (0.45),
-  superior tubercle 0.32 (0.58), top of the tuberosity 0.44 (0.95), lateral tuberosity 0.52 (1.0), acromion tip
-  0.59 (1.4). The long tail is mostly films where the glenosphere's back face is misread by 10–40°, which swings
+* **Reverse bony landmarks** (77 films): acromion undersurface 0.19 (75th 1.2), inferior glenoid rim 0.19 (0.43),
+  superior tubercle 0.34 (0.64), top of the tuberosity 0.46 (0.99), lateral tuberosity 0.52 (1.1), acromion tip
+  0.58 (1.45). The long tail is mostly films where the glenosphere's back face is misread by 10–40°, which swings
   everything on the scapula; correcting the face re-places them. Treat them as a head start to check.
-* **Native shoulders** (10 films): head 0.08, glenoid rim 0.11–0.13, tuberosity 0.10–0.11, acromion undersurface
-  0.15, acromion tip 0.32.
-* **Hemiarthroplasty** (14–16 films): head 0.06, glenoid rim 0.18–0.23, acromion 0.23–0.30, tuberosity 0.25,
-  best-fit-circle points 0.2–0.64.
+* **Native shoulders** (17 films): head 0.06, glenoid rim 0.10–0.17, tuberosity 0.09, acromion undersurface 0.17,
+  acromion tip 0.19.
+* **Hemiarthroplasty** (16–18 films): head 0.05, glenoid rim 0.20–0.29, acromion 0.26–0.40, tuberosity 0.38,
+  best-fit-circle points 0.30–0.61.
+* These are the corpus model alone. The reader corrections in `training/` are folded in at build and count far more
+  (the whole corpus weighs as eight films against them), so films like the ones corrected do better than this.
 * **Canal lines** come from tracing both cortices along the whole stem (median-filtered, robust fit), and the stem
   widths are measured on the metal; they have not been checked against hand-placed canal lines.
 * Computing LSA and DSA from annotated landmarks reproduces the values printed in the source articles to within
