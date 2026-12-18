@@ -93,3 +93,50 @@ export function details(implant, regId, entry, reg, rank) {
   rows.push(['Source', `${reg.report}; ${entry.ref}`]);
   return rows;
 }
+
+/** Cumulative revision % (estimate, lower, upper) for an entry at `t` years; null beyond its last reported time.
+ *  Between reported times it is interpolated, so a registry only drops out of a pooled line when its follow-up ends.
+ *  NZJR rates are read off their constant-rate curve, only within its drawn range (about twice the mean follow-up). */
+function cprAt(entry, t) {
+  if (entry.rate) {
+    const { pts } = survivalPoints(entry);
+    if (t > pts.at(-1).t) return null;
+    const f = (r) => 100 * (1 - Math.exp(-r * t / 100));
+    return [f(entry.rate[0]), f(entry.rate[1]), f(entry.rate[2])];
+  }
+  const ys = Object.keys(entry.cpr || {}).map(Number).sort((a, b) => a - b);
+  if (!ys.length || t > ys.at(-1)) return null;
+  if (entry.cpr[t]) return entry.cpr[t];
+  // between two reported times (or before the first, from 0 at time 0): linear interpolation, CI included
+  const i = ys.findIndex((y) => y > t);
+  const t0 = i > 0 ? ys[i - 1] : 0, a = i > 0 ? entry.cpr[t0] : [0, 0, 0], b = entry.cpr[ys[i]];
+  const f = (t - t0) / (ys[i] - t0);
+  return a.map((v, k) => v + f * (b[k] - v));
+}
+
+/** One survivorship line for an implant from all its registries: at every year any registry reports, a fixed-effect
+ *  inverse-variance mean of the cumulative revision (SE from the 95% CI). Registries differ in case mix and method, so
+ *  this is a summary of the published figures, not a meta-analysis; each point lists the registries behind it.
+ *  Kept monotonic (a cumulative revision cannot fall) by carrying the running maximum. */
+export function pooledPoints(implant) {
+  const entries = Object.entries(implant.entries);
+  const years = [...new Set(entries.flatMap(([, e]) => Object.keys(e.cpr || {}).map(Number)))].sort((a, b) => a - b);
+  if (!years.length) years.push(1, 3, 5);               // rate-only implants: sample their curves at the usual times
+  const pts = [{ t: 0, s: 100, lo: 100, hi: 100, regs: [] }];
+  let run = { v: 0, lo: 0, hi: 0 };
+  for (const t of years) {
+    let sw = 0, swv = 0; const regs = [];
+    for (const [reg, e] of entries) {
+      const c = cprAt(e, t);
+      if (!c) continue;
+      const se = Math.max((c[2] - c[1]) / 3.92, 0.1);
+      const w = 1 / (se * se);
+      sw += w; swv += w * c[0]; regs.push(reg);
+    }
+    if (!sw) continue;
+    const v = swv / sw, half = 1.96 / Math.sqrt(sw);
+    run = { v: Math.max(run.v, v), lo: Math.max(run.lo, Math.max(0, v - half)), hi: Math.max(run.hi, v + half) };
+    pts.push({ t, s: 100 - run.v, lo: 100 - run.hi, hi: 100 - run.lo, regs });
+  }
+  return { modelled: false, pooled: true, pts };
+}

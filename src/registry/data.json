@@ -1101,6 +1101,64 @@
    }
   },
   {
+   "id": "perform-perform",
+   "name": "Perform stem + Perform Reversed glenoid",
+   "maker": "Stryker",
+   "group": "reverse",
+   "entries": {
+    "NJR": {
+     "label": "Aequalis Perform Reversed[G.BP]: Aequalis Perform Reversed[G.Sph]: Tornier Perform[H. RevBear]: Tornier Perform[H.Standard]",
+     "n": 1659,
+     "dx": "Elective (all indications)",
+     "cpr": {
+      "1": [
+       1.64,
+       1.07,
+       2.51
+      ],
+      "3": [
+       2.17,
+       1.33,
+       3.53
+      ]
+     },
+     "ref": "Table 3.S10, p. 58",
+     "table": "KM estimates of cumulative revision by brand construct (None)"
+    },
+    "NZJR": {
+     "label": "Perform Humeral Stem",
+     "n": 430,
+     "nrev": 9,
+     "dx": "All diagnoses",
+     "rate": [
+      2.09,
+      0.95,
+      3.96
+     ],
+     "cy": 431.5,
+     "ref": "Revision rate of individual shoulder prostheses, p. 113",
+     "table": "Revision rate of individual shoulder prostheses",
+     "note": "humeral stem only: NZJR does not report the glenoid",
+     "alts": [
+      {
+       "label": "Tornier Perform",
+       "n": 29,
+       "nrev": 0,
+       "dx": "All diagnoses",
+       "rate": [
+        0.0,
+        0.0,
+        37.31
+       ],
+       "cy": 9.9,
+       "ref": "Revision rate of individual shoulder prostheses, p. 113",
+       "table": "Revision rate of individual shoulder prostheses"
+      }
+     ]
+    }
+   }
+  },
+  {
    "id": "aequalis-reversed-2",
    "name": "Aequalis Reversed II",
    "maker": "Stryker (Tornier)",

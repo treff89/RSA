@@ -193,7 +193,10 @@ stemmed reverse, hemiarthroplasty (stemmed, stemless and resurfacing, pyrocarbon
 stemmed anatomic. In each table, separately for each registry, the lowest revision at the chosen time is green, the
 next two blue and the highest three red; implants with fewer than 100 procedures are shown but not ranked. Hover a cell
 for the registry's own figures (procedures, revisions, cumulative revision with 95% CI at every reported year,
-alternative constructs, source table); click it to add that curve to a survivorship plot shared by all registries.
+alternative constructs, source table); click it to add that curve to a survivorship plot shared by all registries. *Combine registries* draws one line per
+implant instead: at each reported year, the registries' cumulative revisions (interpolated between their own reported
+times, so a registry drops out only where its follow-up ends) averaged with inverse-variance weights from their 95% CIs.
+It summarises the published figures; it is not a meta-analysis, and each point lists the registries behind it.
 
 | Registry | Source used | Measure |
 |---|---|---|

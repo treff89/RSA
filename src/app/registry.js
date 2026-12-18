@@ -1,7 +1,7 @@
 // Implant comparison tab: registry survivorship by implant, ranked within each registry, with a survivorship plot
 // that collects whichever implant/registry cells are clicked. Data are bundled (no fetches: connect-src 'none').
 import DATA from '../registry/data.json' with { type: 'json' };
-import { rankGroup, groupRegistries, cellValue, survivalPoints, details } from '../registry/compare.js';
+import { rankGroup, groupRegistries, cellValue, survivalPoints, pooledPoints, details } from '../registry/compare.js';
 import { esc } from './panel.js';
 
 const COLORS = ['#f0a23b', '#6aa9f2', '#4ecb8f', '#ff7b72', '#c792ea', '#f2c14e', '#5fd4d4', '#e58fb7', '#a3be8c', '#d08770'];
@@ -9,7 +9,7 @@ const YEARS = [1, 3, 5, 10];
 
 /** Mounts one independent comparison widget in `root`. `opts.open` lists the groups to show expanded. */
 export function mountRegistry(root, opts = {}) {
-  const st = { year: 5, ci: false, series: [], open: new Set(opts.open || DATA.groups.map((g) => g.id)) };
+  const st = { year: 5, ci: false, pool: false, series: [], open: new Set(opts.open || DATA.groups.map((g) => g.id)) };
   const byId = Object.fromEntries(DATA.implants.map((im) => [im.id, im]));
   let tip = null;
 
@@ -38,9 +38,12 @@ export function mountRegistry(root, opts = {}) {
   }
 
   function plotHtml() {
-    if (!st.series.length) return '<p class="rp-empty">Click any cell to draw that implant\'s survivorship in that registry; click an implant\'s name to add all its registries. Curves from different registries share the axes, so their shapes can be compared directly.</p>';
+    if (!st.series.length) return '<p class="rp-empty">Click any cell to draw that implant\'s survivorship in that registry; click an implant\'s name to add all its registries. Curves from different registries share the axes, so their shapes can be compared directly; tick <i>Combine registries</i> for one line per implant.</p>';
     const W = opts.compact ? 420 : 640, H = opts.compact ? 260 : 300, L = 44, R = 12, T = 12, B = 34;
-    const curves = st.series.map((s) => ({ ...s, ...survivalPoints(byId[s.im].entries[s.reg]) }));
+    // Combined: one line per implant from every registry that reports it (in the first selected series' colour)
+    const curves = st.pool
+      ? [...new Map(st.series.map((s) => [s.im, s])).values()].map((s) => ({ ...s, key: `pool|${s.im}`, ...pooledPoints(byId[s.im]) }))
+      : st.series.map((s) => ({ ...s, ...survivalPoints(byId[s.im].entries[s.reg]) }));
     const xmax = Math.max(5, Math.min(15, Math.ceil(Math.max(...curves.flatMap((c) => c.pts.map((p) => p.t))))));
     const lows = curves.flatMap((c) => c.pts.map((p) => (st.ci ? p.lo : p.s)));
     const ymin = Math.max(0, Math.min(90, Math.floor((Math.min(...lows) - 1) / 5) * 5));
@@ -59,9 +62,15 @@ export function mountRegistry(root, opts = {}) {
         bands += `<polygon points="${[...up, ...dn].join(' ')}" fill="${c.color}" opacity="0.13"/>`;
       }
       lines += `<polyline points="${pts.map((p) => `${x(p.t).toFixed(1)},${y(p.s).toFixed(1)}`).join(' ')}" fill="none" stroke="${c.color}" stroke-width="2"${c.modelled ? ' stroke-dasharray="6 4"' : ''}/>`;
-      if (!c.modelled) lines += pts.slice(1).map((p) => `<circle cx="${x(p.t).toFixed(1)}" cy="${y(p.s).toFixed(1)}" r="3" fill="${c.color}"><title>${esc(byId[c.im].name)}, ${esc(DATA.registries[c.reg].name)}: ${p.s.toFixed(1)}% unrevised at ${p.t} years</title></circle>`).join('');
+      const who = (p) => (c.pooled ? `combined ${p.regs.map((r) => DATA.registries[r].name).join(' + ')}` : DATA.registries[c.reg].name);
+      if (!c.modelled) lines += pts.slice(1).map((p) => `<circle cx="${x(p.t).toFixed(1)}" cy="${y(p.s).toFixed(1)}" r="3" fill="${c.color}"><title>${esc(byId[c.im].name)}, ${esc(who(p))}: ${p.s.toFixed(1)}% unrevised at ${p.t} years (95% CI ${p.lo.toFixed(1)}–${p.hi.toFixed(1)})</title></circle>`).join('');
     }
     const legend = curves.map((c) => {
+      if (c.pooled) {
+        const im = byId[c.im], regs = Object.keys(im.entries);
+        const n = regs.reduce((a, r) => a + im.entries[r].n, 0);
+        return `<li><span class="sw" data-color="${c.color}"></span>${esc(im.name)} · combined <span class="rn">${esc(regs.map((r) => DATA.registries[r].name).join(' + '))}, n ${n.toLocaleString('en-GB')}</span> <button class="link" data-drop-im="${c.im}" aria-label="Remove">×</button></li>`;
+      }
       const e = byId[c.im].entries[c.reg];
       return `<li><span class="sw${c.modelled ? ' dash' : ''}" data-color="${c.color}"></span>${esc(byId[c.im].name)} · ${esc(DATA.registries[c.reg].name)} <span class="rn">${esc(e.dx)}, n ${e.n.toLocaleString('en-GB')}${c.modelled ? ', constant-rate curve' : ''}</span> <button class="link" data-drop="${c.key}" aria-label="Remove">×</button></li>`;
     }).join('');
@@ -74,6 +83,7 @@ export function mountRegistry(root, opts = {}) {
       <p class="reg-lede">Revision of the most-used shoulder implants in every national registry that publishes implant-level results, each from its latest report. Cells show cumulative revision at the chosen time (NZJR: revisions per 100 component-years). Within each table and registry the lowest revision is <span class="tone-k best">green</span>, the next two <span class="tone-k good">blue</span> and the highest three <span class="tone-k worst">red</span>. Hover for details; click to plot.</p>
       <div class="reg-ctl"><span>Rank by revision at</span><div class="seg" role="group" aria-label="Ranking time">${yrs}</div>
         <label class="chk"><input type="checkbox" data-ci${st.ci ? ' checked' : ''}> 95% CI bands</label>
+        <label class="chk" title="One line per implant from every registry that reports it: at each year, the registries' cumulative revisions averaged with inverse-variance weights. Registries differ in case mix and method, so this summarises the published figures; it is not a meta-analysis."><input type="checkbox" data-pool${st.pool ? ' checked' : ''}> Combine registries</label>
         ${st.series.length ? '<button class="link" data-clear>Clear plot</button>' : ''}</div>
       <div class="rp">${plotHtml()}</div>
       ${DATA.groups.map(groupHtml).join('')}
@@ -118,6 +128,8 @@ export function mountRegistry(root, opts = {}) {
     if (t.closest('[data-clear]')) { st.series = []; render(); return; }
     const drop = t.closest('[data-drop]');
     if (drop) { st.series = st.series.filter((s) => s.key !== drop.dataset.drop); render(); return; }
+    const dropIm = t.closest('[data-drop-im]');
+    if (dropIm) { st.series = st.series.filter((s) => s.im !== dropIm.dataset.dropIm); render(); return; }
     const td = t.closest('td.rc[data-im]');
     if (td) { hideTip(); toggle(td.dataset.im, td.dataset.reg); render(); return; }
     const th = t.closest('th.ri[data-im]');
@@ -129,7 +141,10 @@ export function mountRegistry(root, opts = {}) {
       render();
     }
   });
-  root.addEventListener('change', (ev) => { if (ev.target.matches('[data-ci]')) { st.ci = ev.target.checked; render(); } });
+  root.addEventListener('change', (ev) => {
+    if (ev.target.matches('[data-ci]')) { st.ci = ev.target.checked; render(); }
+    if (ev.target.matches('[data-pool]')) { st.pool = ev.target.checked; render(); }
+  });
   root.addEventListener('toggle', (ev) => {
     const d = ev.target.closest?.('details.rg');
     if (d) { if (d.open) st.open.add(d.dataset.g); else st.open.delete(d.dataset.g); }

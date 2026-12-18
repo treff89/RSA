@@ -56,6 +56,8 @@ IMPLANTS = [
     ('ascend-flex-rev2', 'Ascend Flex + Aequalis Reversed II glenoid', 'Stryker', 'reverse', [A('SSR171', 'Ascend Flex', 'Aequalis'),
         N('Aequalis-Reversed II[G.BP]: Aequalis-Reversed II[G.Sph]: Ascend Flex'), L(LR, 'Aequalis Ascend Flex', 'Aequalis Reversed II'),
         Z('reverse', 'Aequalis Ascend Flex', 'humeral stem only: NZJR does not report the glenoid'), R('Aequalis Ascend Flex')]),
+    ('perform-perform', 'Perform stem + Perform Reversed glenoid', 'Stryker', 'reverse', [N('Tornier Perform[H. RevBear]'),
+        Z('reverse', 'Perform Humeral Stem', 'humeral stem only: NZJR does not report the glenoid'), Z('reverse', 'Tornier Perform')]),
     ('aequalis-reversed-2', 'Aequalis Reversed II', 'Stryker (Tornier)', 'reverse', [A('SSR171', 'Aequalis', 'Aequalis'), N('Aequalis-Reversed II[G.BP:G.Sph:H.RevBear:H. NeckBody:H.Dia]'),
         L(LR, 'Aequalis Reversed II', 'Aequalis Reversed II'), Z('reverse', 'Aequalis Reverse II'), R('Aequalis Reversed II')]),
     ('tm-reverse', 'Trabecular Metal Reverse', 'Zimmer Biomet', 'reverse', [A('SSR171', 'Trabecular Metal', 'Trabecular Metal'), N('TM Reverse[G.BP]: TM Reverse[G.Sph]: Anatomical'),

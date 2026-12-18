@@ -516,3 +516,5 @@ body.working { height: 100vh; overflow: hidden; }
 .reg-tip dt { color: var(--faint); }
 .reg-tip dd { margin: 0; color: var(--text); }
 #tab-implants .rt th.ri { min-width: 120px; }
+/* Outside the workspace the page scrolls: let main grow with its content so the footer stays below it. */
+body:not(.working) > main { flex: 1 0 auto; }

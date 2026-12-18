@@ -79,3 +79,18 @@ test('hover details name the source and list alternative constructs', () => {
   assert.match(map.Source, /23rd Annual Report 2026/);
   assert.ok(rows.some(([k, v]) => k === 'Also listed' && /Delta Xtend/.test(v)));
 });
+
+test('pooled line: inverse-variance mean at each year, monotonic, lists its registries', async () => {
+  const { pooledPoints } = await import('../../src/registry/compare.js');
+  const x = { entries: { A: { n: 1000, cpr: { 1: [2, 1.6, 2.4], 5: [4, 3, 5] } }, B: { n: 100, cpr: { 1: [4, 2, 6], 5: [3, 0, 8] } } } };
+  const p = pooledPoints(x).pts;
+  assert.deepEqual(p.map((q) => q.t), [0, 1, 5]);
+  // year 1: weights 1/(0.204)^2 and 1/(1.02)^2 → dominated by A
+  assert.ok(p[1].s < 98 && p[1].s > 97.7, String(p[1].s));
+  assert.deepEqual(p[2].regs, ['A', 'B']);
+  assert.ok(p[2].s <= p[1].s);
+  const perform = DATA.implants.find((i) => i.id === 'perform-perform');
+  assert.ok(perform && perform.entries.NJR && perform.entries.NZJR, 'Perform / Perform Reversed is listed');
+  const pp = pooledPoints(perform).pts;
+  assert.ok(pp.length >= 3 && pp.every((q, i) => i === 0 || q.s <= pp[i - 1].s));
+});
