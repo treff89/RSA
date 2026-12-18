@@ -1,6 +1,6 @@
 // Pyrocarbon (or any) humeral head hemiarthroplasty — true AP radiograph. Centred on the overstuffing question.
 import { shape } from '../core.js';
-import { signedDistToLine, projectOnLine } from '../geom.js';
+import { angleAt, signedDistToLine, projectOnLine } from '../geom.js';
 import {
   C, HELP, STEM_FINDINGS, lateral, supInf, shaftAxis, varusAngle, proxDist, anatomicCircle, medLat, postureMetrics,
   sub, add, mul, dot, unit, perp, dist,
@@ -70,12 +70,12 @@ export default {
     landmark: 'head',
     label: 'Prosthetic head diameter',
     sizes: [37, 39, 40, 41, 42, 43, 44, 45, 46, 48, 50, 52, 54],
-    hint: 'From the operation note or implant sticker. The head is a sphere segment, so its outline gives true scale whatever the projection.',
+    hint: 'From the operation note or implant sticker. The head is a sphere segment, so its outline gives true scale whatever the projection. A pyrocarbon head\'s outer shell is less radiopaque than its graphite core: if the circle follows the core, distances come out slightly too large.',
   },
   landmarks: [
     { id: 'head', kind: 'circle', label: 'Prosthetic head outline', group: 'Implant', help: 'Circle fitted to the articular surface of the prosthetic head.', auto: true },
     { id: 'stem', kind: 'line', label: 'Humeral stem axis', group: 'Implant', help: 'Centre line of the stem (leave out for a stemless implant).', auto: true, optional: true },
-    { id: 'pcA', kind: 'point', label: 'Best-fit circle 1 — lateral cortex', group: 'Native anatomy', help: 'Lateral cortex of the greater tuberosity at its flare (where the tuberosity meets the shaft). First of three preserved landmarks that define the native head circle.' },
+    { id: 'pcA', kind: 'point', label: 'Best-fit circle 1 — lateral cortex', group: 'Native anatomy', help: 'The most lateral point of the greater tuberosity\'s outer cortex — in the published diagrams about level with the head centre, above where the tuberosity narrows into the shaft. First of three preserved landmarks that define the native head circle.' },
     { id: 'pcB', kind: 'point', label: 'Best-fit circle 2 — cuff footprint', group: 'Native anatomy', help: 'Medial edge of the rotator-cuff footprint on the greater tuberosity (the junction of tuberosity and head / implant collar).' },
     { id: 'pcC', kind: 'point', label: 'Best-fit circle 3 — medial calcar', group: 'Native anatomy', help: 'Medial calcar at the inferior end of the articular margin (where the neck cut meets the medial cortex).' },
     { id: 'gts', kind: 'point', label: 'Greater tuberosity — top', group: 'Native anatomy', help: HELP.gts },
@@ -97,9 +97,9 @@ export default {
       needs: ['head', 'pcA', 'pcB', 'pcC'],
       compute: (ctx) => { const d = corDeviation(ctx); return d ? d.total * ctx.mm : NaN; },
       format: (v, ctx) => { const d = corDeviation(ctx); const w = d ? dirWords(d, ctx.mm) : ''; return `${v.toFixed(1)} mm${w ? ` (${w})` : ''}`; },
-      target: '≤ 3 mm', gauge: { min: 0, max: 10 }, evidence: 'published', refs: ['alolabi2014', 'cointat2022', 'geervliet2019', 'youderian2014'],
+      target: '≤ 3 mm', gauge: { min: 0, max: 10 }, evidence: 'published', refs: ['alolabi2014', 'cointat2022', 'droz2026', 'geervliet2019', 'youderian2014'],
       what: 'Distance between the centre of the prosthetic head and the centre of the native head, reconstructed as the best-fit circle through three preserved landmarks (lateral tuberosity cortex, cuff footprint, medial calcar). The direction is given in the humeral frame.',
-      caveat: 'The 3 mm limit was set by the authors of the method as a clinically significant outlier, not derived from outcomes; a pyrocarbon series later found worse function and more revisions beyond it, and a resurfacing series put its revision cut-off at 5.8 mm. Needs a true AP in neutral rotation: a rotated film can fake several millimetres of deviation.',
+      caveat: 'The 3 mm limit was set by the authors of the method as a clinically significant outlier, not derived from outcomes; a pyrocarbon series later found worse function and more revisions beyond it, and a resurfacing series put its revision cut-off at 5.8 mm. A 2026 pyrocarbon series used 2 mm and called 46% of its shoulders overstuffed; 58% of those whose glenoid erosion progressed were among them. Needs a true AP in neutral rotation: a rotated film can fake several millimetres of deviation.',
       bands: [
         { upTo: 3.0001, status: 'good', tag: 'Anatomic', say: 'The prosthetic centre of rotation is within 3 mm of the reconstructed native centre — the usual definition of an anatomic reconstruction (about 70% of pyrocarbon hemiarthroplasties achieved it in one series).' },
         { status: 'out', tag: 'Non-anatomic', say: (v, ctx) => {
@@ -188,15 +188,28 @@ export default {
       },
     },
     {
+      id: 'csa', label: 'Critical shoulder angle', unit: '°', group: G_JOINT,
+      needs: ['sgt', 'igr', 'acr'],
+      compute: ({ L }) => angleAt(L.sgt, L.igr, L.acr),
+      target: '< 35°', gauge: { min: 20, max: 45 }, evidence: 'published', refs: ['tabeayo2022', 'filer2021', 'cerciello2017', 'droz2026', 'moor2013'],
+      what: 'Angle at the inferior glenoid rim between the glenoid line (to the superior rim) and the line to the inferolateral acromion. A high angle loads the superior cuff (shear) rather than compressing the joint.',
+      caveat: 'The evidence after anatomic replacement is mixed: a registry case-control study tied a CSA of 35° or more to revision (glenoid loosening and cuff tear), a small study found a 2° higher CSA before secondary cuff failure, another found no difference, and in one pyrocarbon series the CSA did not differ with glenoid erosion. Valid only on a true AP with little scapular rotation; glenoid erosion itself changes the angle.',
+      bands: [
+        { upTo: 35, status: 'good', tag: 'Below 35°', say: 'Below the 35° above which revision for glenoid loosening or cuff tear was more frequent after anatomic replacement in a registry case-control study.' },
+        { status: 'borderline', tag: '35° or more', say: 'A CSA of 35° or more carried about 2.4 times the odds of revision (for cuff tear or glenoid loosening) after anatomic replacement in one registry case-control study — a reason to watch the cuff on later films (acromiohumeral distance, upward migration), not a diagnosis.' },
+      ],
+      draw: ({ L }) => [shape.line(L.igr, L.sgt), shape.line(L.igr, L.acr), shape.arc(L.igr, L.sgt, L.acr)],
+    },
+    {
       id: 'glenMed', label: 'Head medial to glenoid rim line', unit: 'mm', group: G_JOINT, scale: true,
       needs: ['head', 'sgt', 'igr'],
       compute: (ctx) => {
         const g = supInf({ a: ctx.L.sgt, b: ctx.L.igr });
         return (ctx.L.head.r - signedDistToLine(C(ctx.L.head), g.a, g.b, lateral(ctx))) * ctx.mm;
       },
-      gauge: { min: -5, max: 15 }, evidence: 'descriptive', refs: ['garret2024', 'schippers2026', 'griswold2025'],
+      gauge: { min: -5, max: 15 }, evidence: 'descriptive', refs: ['garret2024', 'schippers2026', 'griswold2025', 'kleim2024'],
       what: 'How far the head surface lies medial to the line joining the superior and inferior glenoid rim. It grows as the head erodes into the glenoid.',
-      caveat: 'No normal value: a native glenoid is a few millimetres deep to begin with. Useful only for comparison between films taken the same way.',
+      caveat: 'No normal value: a native glenoid is a few millimetres deep to begin with. Useful only for comparison between films taken the same way. For pace, one pyrocarbon series measured 0.8 mm of medial erosion in the first year and 1.4 mm in all at five and a half years.',
       bands: [{ status: 'info', tag: '', say: 'Record it and compare with the next film: an increase is medial glenoid erosion. At six years one pyrocarbon series graded erosion moderate in 24% and severe in 8%, with few revisions for it.' }],
       draw: (ctx) => {
         const g = supInf({ a: ctx.L.sgt, b: ctx.L.igr });

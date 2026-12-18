@@ -155,6 +155,12 @@ test('hemiarthroplasty AP: centre-of-rotation deviation, head size, head height 
   ctx = build(-4, -3, 24);
   const a2 = appraise(PROTOCOLS['pyc-ap'], evaluate(PROTOCOLS['pyc-ap'], ctx), [], ctx);
   assert.equal(a2.extra.find((e) => e.title === 'Overstuffing').status, 'good');
+  // critical shoulder angle on a hemi film: 37° at the inferior rim → flagged at the 35° registry threshold
+  ctx = build(0, 0, 24);
+  ctx.L.igr = P(400, 600); ctx.L.sgt = P(400, 400);
+  ctx.L.acr = P(400 - s * 250 * Math.sin(rad(37)), 600 - 250 * Math.cos(rad(37)));
+  r = byId(evaluate(PROTOCOLS['pyc-ap'], ctx));
+  near(r.csa.value, 37, 1e-6); assert.equal(r.csa.status, 'borderline');
 });
 
 test('native AP and axillary: CSA, acromion index, AHD, inclination, subluxation and version', () => {

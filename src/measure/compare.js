@@ -145,12 +145,29 @@ const GRADE = {
     native: (d) => (d <= -2 ? { status: 'borderline', say: 'The subacromial space has narrowed by 2 mm or more: progressive superior migration.' } : { status: 'good', say: 'Subacromial space maintained within 2 mm.' }),
   },
   glenMed: {
-    'followup-hemi': (d) => (d >= 2 ? { status: 'borderline', say: 'The head surface lies 2 mm or more further medial to the glenoid rim line: medial glenoid erosion. Confirm with Schippers\' medialisation above, which is less sensitive to magnification.' } : { status: 'good', say: 'No medial progression beyond 2 mm.' }),
+    'followup-hemi': (d, months) => {
+      const g = d >= 2 ? { status: 'borderline', say: 'The head surface lies 2 mm or more further medial to the glenoid rim line: medial glenoid erosion. Confirm with Schippers\' medialisation above, which is less sensitive to magnification.' } : { status: 'good', say: 'No medial progression beyond 2 mm.' };
+      return months > 0 ? { ...g, say: `${g.say} ${erosionPace(d, months)}` } : g;
+    },
   },
   stemAlign: {
     'followup-reverse': (d) => stemTilt(d), 'followup-hemi': (d) => stemTilt(d),
   },
 };
+
+/**
+ * Medial glenoid erosion against the pace of a pyrocarbon hemiarthroplasty series (Kleim 2024: 0.8 mm in the first
+ * year and 1.4 mm in all at a mean 5.5 years, so about 0.13 mm a year after the first; 0.3 mm a year on average). Their measure ran to the spinoglenoid notch, not to
+ * the head surface, so this is a yardstick, not a threshold.
+ */
+export function erosionPace(d, months) {
+  const yr = months / 12;
+  const expect = yr <= 1 ? 0.8 * yr : 0.8 + (0.6 / 4.5) * (yr - 1);
+  const over = `${months} month${months === 1 ? '' : 's'}`;
+  const ref = `a pyrocarbon series eroded about ${expect.toFixed(1)} mm over ${over} (0.8 mm in the first year, 1.4 mm by five and a half years)`;
+  if (d <= expect + 1) return `For comparison, ${ref}: this is within that pace and measurement error.`;
+  return `For comparison, ${ref}: this is faster.`;
+}
 
 function stemTilt(d) {
   return Math.abs(d) >= 5 ? { status: 'out', say: 'The stem has tilted by 5° or more relative to the shaft: a change of position, the radiographic definition of a loose humeral component.' }
@@ -230,7 +247,7 @@ export function compareFilms(e, c, opts = {}) {
     const d = b - a;
     let g = null;
     if (id === 'schOX' || id === 'schOY') g = type === 'followup-hemi' ? gradeSchippers(d, opts.months, id === 'schOX' ? 'OX' : 'OY') : null;
-    else if (GRADE[id] && GRADE[id][type] && (q.kind !== 'dist' || unitS === 'mm')) g = GRADE[id][type](d);
+    else if (GRADE[id] && GRADE[id][type] && (q.kind !== 'dist' || unitS === 'mm')) g = GRADE[id][type](d, opts.months);
     let label = q.label;
     if (id === 'atd' && type === 'preop-reverse') label = 'Arm lengthening (acromion–tuberosity distance)';
     if (id === 'gtLat' && type.startsWith('preop')) label = 'Tuberosity lateral to acromion';

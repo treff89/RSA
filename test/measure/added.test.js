@@ -4,7 +4,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { PROTOCOLS, protocolFor, viewsFor } from '../../src/measure/protocols/index.js';
 import { evaluate, evaluateFindings } from '../../src/measure/core.js';
-import { compareFilms, commonScale } from '../../src/measure/compare.js';
+import { compareFilms, commonScale, erosionPace } from '../../src/measure/compare.js';
 import { ssfFromGlenoid } from '../../src/measure/protocols/xray-common.js';
 import { seedXray } from '../../src/measure/seed.js';
 
@@ -195,6 +195,12 @@ test('comparison: Schippers medialisation graded by rate when the interval is gi
     assert.equal(none.scale.mode, 'none');        // no rim points, no calibration: distances skipped
     assert.ok(!none.rows.some((x) => x.id === 'ahdHead'));
   }
+});
+
+test('glenoid erosion pace against the pyrocarbon series (0.8 mm year one, 1.4 mm at 5.5 years)', () => {
+  assert.match(erosionPace(1, 12), /about 0\.8 mm over 12 months.*within that pace/);
+  assert.match(erosionPace(1.4, 66), /about 1\.4 mm over 66 months.*within that pace/);
+  assert.match(erosionPace(3, 12), /faster/);
 });
 
 test('comparison warns when arm position differs by more than 10°', () => {
