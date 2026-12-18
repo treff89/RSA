@@ -17,6 +17,7 @@ import { detectHeadSphere } from '../detect/ct.js';
 import * as panel from './panel.js';
 import * as training from './training.js';
 import { buildText, buildCsv, buildJson } from './report.js';
+import { mountRegistry } from './registry.js';
 
 const $ = (id) => document.getElementById(id);
 const STATUS_COLOR = { good: '#4ecb8f', borderline: '#f2c14e', out: '#ff7b72', info: '#7fa7d6', pending: '#6f7b8a' };
@@ -52,6 +53,9 @@ const state = {
 let xview = null;          // ImageView for radiographs
 let mpr = null;            // Mpr for the current CT
 let panelTimer = 0;
+let registryPanel = null;  // implant comparison widget in the panel tab (mounted on first visit)
+let registryFull = null;   // the same, full width
+let registryBack = null;   // what the full-width view returns to
 
 const cur = () => state.items[state.cur] || null;
 const proto = (item = cur()) => (item ? protocolFor(item.implant || state.implant, item.kind, item.view) : null);
@@ -805,12 +809,27 @@ function donePlacing() {
 
 // ───────────────────────── rendering ─────────────────────────
 function showIntro() {
-  $('intro').hidden = false; $('workspace').hidden = true; $('btn-new').hidden = true;
+  $('intro').hidden = false; $('workspace').hidden = true; $('btn-new').hidden = true; $('registry-page').hidden = true; $('btn-registry').hidden = false;
   document.body.classList.remove('working');
 }
 
+function openRegistry() {
+  if (!$('registry-page').hidden) return;
+  registryBack = $('workspace').hidden ? 'intro' : 'workspace';
+  $('intro').hidden = true; $('workspace').hidden = true; $('registry-page').hidden = false;
+  $('btn-registry').hidden = true;
+  document.body.classList.remove('working');   // the workspace locks page scrolling; this page scrolls
+  if (!registryFull) registryFull = mountRegistry($('registry-full'));
+  window.scrollTo(0, 0);
+}
+
+function closeRegistry() {
+  $('registry-page').hidden = true; $('btn-registry').hidden = false;
+  if (registryBack === 'workspace') { $('workspace').hidden = false; document.body.classList.add('working'); } else $('intro').hidden = false;
+}
+
 function showWorkspace() {
-  $('intro').hidden = true; $('workspace').hidden = false; $('btn-new').hidden = false; $('intro-error').hidden = true;
+  $('intro').hidden = true; $('workspace').hidden = false; $('btn-new').hidden = false; $('intro-error').hidden = true; $('registry-page').hidden = true; $('btn-registry').hidden = false;
   document.body.classList.add('working');
 }
 
@@ -940,7 +959,7 @@ function renderTabs(b) {
       t.innerHTML = `Measurements${badge}`;
     }
   }
-  for (const id of ['landmarks', 'measure', 'muscle', 'decision', 'compare', 'appraisal']) $(`tab-${id}`).hidden = id !== state.tab;
+  for (const id of ['landmarks', 'measure', 'muscle', 'decision', 'compare', 'appraisal', 'implants']) $(`tab-${id}`).hidden = id !== state.tab;
 }
 
 function renderPanel(b) {
@@ -975,6 +994,9 @@ function renderPanel(b) {
     const cmp = comparisonFor(item);
     if (cmp && item.compareWith === undefined) item.compareWith = cmp.other.uid;
     $('compare').innerHTML = panel.compareView(cmp, compareCandidates(item), typeOf(item) === 'reverse');
+  } else if (state.tab === 'implants') {
+    const g = { reverse: 'reverse', pyc: 'hemi', native: 'stemless' }[typeOf(item)] || 'reverse';
+    if (!registryPanel) registryPanel = mountRegistry($('implants'), { open: [g], compact: true });
   } else if (state.tab === 'appraisal') {
     let html = panel.appraisalView(b.appraisal);
     $('appraisal').innerHTML = html;
@@ -1165,6 +1187,9 @@ function bind() {
     e.preventDefault(); drop.classList.remove('over');
     if (e.dataTransfer) open(await filesFromDrop(e.dataTransfer));
   });
+  $('btn-registry').addEventListener('click', () => openRegistry());
+  $('btn-registry-wide').addEventListener('click', () => openRegistry());
+  $('btn-registry-back').addEventListener('click', () => closeRegistry());
   $('btn-new').addEventListener('click', () => {
     disarm(); if (mpr) { mpr.destroy(); mpr = null; }
     state.items = []; state.cur = -1; state.queue = []; state.implantLocked = false;

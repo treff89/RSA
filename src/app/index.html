@@ -21,6 +21,7 @@
   </a>
   
   <span class="spacer"></span>
+  <button id="btn-registry" class="btn ghost small" title="Registry survivorship of the most-used shoulder implants">Implant comparison</button>
   <span class="privacy-pill" title="The page's security policy blocks every outgoing network request.">Offline · nothing uploaded</span>
   <button id="btn-new" class="btn ghost small" hidden>Open another study</button>
 </header>
@@ -62,6 +63,14 @@
       <a href="img/lsa-mdsa.jpg" target="_blank" rel="noopener" title="Open full size"><img src="img/lsa-mdsa.jpg" width="662" height="424" alt="Two copies of a reverse shoulder radiograph. Left: the lateralisation shoulder angle, at the lateral border of the acromion, between lines to the superior glenoid tubercle and to the most lateral point of the greater tuberosity. Right: the modified distalisation shoulder angle, at the superior glenoid tubercle, between lines to the lateral acromion and to the medial end of the humeral osteotomy."></a>
       <figcaption>Lateralisation (LSA) and distalisation (mDSA) shoulder angles, as drawn by Yanagi et al. 2026 (CC BY 4.0). RSA Check finds these landmarks automatically on every reverse film (it reports the DSA, to the top of the tuberosity) and compares them with the pre-op film at the same arm position.</figcaption>
     </figure>
+    </div>
+  </section>
+
+  <!-- ───────────── Implant comparison (registry data, full width) ───────────── -->
+  <section id="registry-page" class="registry-page" hidden>
+    <div class="card">
+      <div class="card-head"><h2>Implant comparison</h2><button id="btn-registry-back" class="btn small">Back</button></div>
+      <div id="registry-full"></div>
     </div>
   </section>
 
@@ -115,6 +124,7 @@
         <button role="tab" data-tab="decision" hidden>Implant choice</button>
         <button role="tab" data-tab="compare" hidden>Comparison</button>
         <button role="tab" data-tab="appraisal">Appraisal</button>
+        <button role="tab" data-tab="implants">Implants</button>
       </div>
 
       <div class="card tabpane" id="tab-landmarks">
@@ -155,6 +165,10 @@
         <div class="card-head"><h2>Comparison</h2></div>
         <input type="file" id="in-preop" multiple hidden>
         <div id="compare"></div>
+      </div>
+      <div class="card tabpane" id="tab-implants" hidden>
+        <div class="card-head"><h2>Implant comparison</h2><button class="link" id="btn-registry-wide">Open full width</button></div>
+        <div id="implants"></div>
       </div>
       <div class="card tabpane" id="tab-appraisal" hidden>
         <div class="card-head"><h2>Appraisal</h2></div>

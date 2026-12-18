@@ -1,0 +1,4622 @@
+{
+ "built": "registry reports current at 2026-12-19",
+ "registries": {
+  "AOA": {
+   "name": "AOANJRR",
+   "country": "Australia",
+   "flag": "AU",
+   "report": "Shoulder Replacement in Australia, 2026 Supplementary Report (data to 31 Dec 2025)",
+   "year": 2026,
+   "url": "https://registry.aoa.org.au/annual-reports-2026",
+   "metric": "Kaplan–Meier cumulative percent revision (95% CI) by prosthesis combination; primary diagnosis osteoarthritis unless stated."
+  },
+  "NJR": {
+   "name": "NJR",
+   "country": "UK",
+   "flag": "UK",
+   "report": "23rd Annual Report 2026, Shoulders (data to 31 Dec 2025)",
+   "year": 2026,
+   "url": "https://reports.njrcentre.org.uk/",
+   "metric": "Kaplan–Meier cumulative revision (95% CI) by brand construct, elective cases (all elective indications), constructs with more than 250 implantations (Table 3.S10)."
+  },
+  "LROI": {
+   "name": "LROI",
+   "country": "Netherlands",
+   "flag": "NL",
+   "report": "LROI annual report 2026 online edition, 2014–2025 (tables read from the report's own data feed)",
+   "year": 2026,
+   "url": "https://www.lroi.nl/jaarrapportage/shoulder/",
+   "metric": "Kaplan–Meier cumulative revision percentage (95% CI) by component combination, primary diagnosis osteoarthritis; combinations with over 50 procedures from at least 3 hospitals; n.a. when fewer than 50 at risk."
+  },
+  "NZJR": {
+   "name": "NZJR",
+   "country": "New Zealand",
+   "flag": "NZ",
+   "report": "Twenty-Six Year Report, Jan 1999 – Dec 2024 (published Nov 2025)",
+   "year": 2025,
+   "url": "https://www.nzoa.org.nz/annual-reports",
+   "metric": "Revisions per 100 observed component-years (95% CI) by humeral prosthesis, all diagnoses. Not a Kaplan–Meier estimate: the curve drawn assumes a constant revision rate."
+  },
+  "NAR": {
+   "name": "NAR",
+   "country": "Norway",
+   "flag": "NO",
+   "report": "Norwegian Arthroplasty Register 2007–2022, Fevang et al. Acta Orthop 2024 (doi 10.2340/17453674.2024.41344); the 2026 annual report gives no brand-level survival",
+   "year": 2024,
+   "url": "https://doi.org/10.2340/17453674.2024.41344",
+   "metric": "Kaplan–Meier survival (95% CI) at 5, 8 and 10 years by brand, all diagnoses, shown here as 100 − survival. Reverse prostheses only."
+  }
+ },
+ "groups": [
+  {
+   "id": "reverse",
+   "label": "Stemmed reverse"
+  },
+  {
+   "id": "hemi",
+   "label": "Hemiarthroplasty (stemmed, stemless and resurfacing)"
+  },
+  {
+   "id": "stemless",
+   "label": "Stemless anatomic total"
+  },
+  {
+   "id": "tsa",
+   "label": "Stemmed anatomic total"
+  }
+ ],
+ "implants": [
+  {
+   "id": "delta-xtend",
+   "name": "Delta Xtend",
+   "maker": "DePuy Synthes",
+   "group": "reverse",
+   "entries": {
+    "AOA": {
+     "label": "Delta Xtend + Delta Xtend",
+     "n": 5767,
+     "nrev": 215,
+     "dx": "Osteoarthritis",
+     "cpr": {
+      "1": [
+       1.8,
+       1.5,
+       2.1
+      ],
+      "3": [
+       2.7,
+       2.3,
+       3.2
+      ],
+      "5": [
+       3.2,
+       2.8,
+       3.8
+      ],
+      "7": [
+       3.8,
+       3.3,
+       4.3
+      ],
+      "10": [
+       4.6,
+       3.9,
+       5.3
+      ],
+      "15": [
+       6.9,
+       5.3,
+       8.8
+      ]
+     },
+     "ref": "Table SSR171, p. 217",
+     "table": "Cumulative Percent Revision of Primary Total Stemmed Reverse Shoulder Replacement by Prosthesis Combination (Primary Diagnosis OA)"
+    },
+    "NJR": {
+     "label": "Delta Xtend[G.BP:G.Sph:H.RevBear:H. RevCup:H.Mod]",
+     "n": 4131,
+     "dx": "Elective (all indications)",
+     "cpr": {
+      "1": [
+       1.17,
+       0.88,
+       1.56
+      ],
+      "3": [
+       1.87,
+       1.48,
+       2.36
+      ],
+      "5": [
+       2.1,
+       1.68,
+       2.62
+      ],
+      "7": [
+       2.37,
+       1.9,
+       2.96
+      ],
+      "10": [
+       2.91,
+       2.25,
+       3.75
+      ],
+      "13": [
+       2.91,
+       2.25,
+       3.75
+      ]
+     },
+     "ref": "Table 3.S10, p. 58",
+     "table": "KM estimates of cumulative revision by brand construct (None)",
+     "alts": [
+      {
+       "label": "Delta Xtend[G.BP:G.Sph:H.RevBear:H.Standard]",
+       "n": 3726,
+       "dx": "Elective (all indications)",
+       "cpr": {
+        "1": [
+         1.2,
+         0.89,
+         1.61
+        ],
+        "3": [
+         1.45,
+         1.1,
+         1.9
+        ],
+        "5": [
+         1.69,
+         1.31,
+         2.19
+        ],
+        "7": [
+         2.05,
+         1.6,
+         2.63
+        ],
+        "10": [
+         2.28,
+         1.78,
+         2.93
+        ],
+        "13": [
+         3.63,
+         2.3,
+         5.73
+        ]
+       },
+       "ref": "Table 3.S10, p. 58",
+       "table": "KM estimates of cumulative revision by brand construct (None)"
+      }
+     ]
+    },
+    "LROI": {
+     "label": "Delta X-tend + Delta X-tend",
+     "n": 2594,
+     "nrev": 62,
+     "dx": "Osteoarthritis",
+     "cpr": {
+      "1": [
+       1.05,
+       0.65,
+       1.45
+      ],
+      "3": [
+       2.32,
+       1.69,
+       2.95
+      ],
+      "5": [
+       2.74,
+       2.03,
+       3.45
+      ],
+      "7": [
+       2.87,
+       2.12,
+       3.63
+      ],
+      "10": [
+       3.28,
+       2.33,
+       4.23
+      ]
+     },
+     "hospitals": 29,
+     "age": "75 (71 - 80)",
+     "types": {
+      "total": 16,
+      "major partial": 13,
+      "minor partial": 25,
+      "other": 6
+     },
+     "ref": "LROI table S020",
+     "table": "Cumulative revision percentages of primary reverse total shoulder arthroplasties by prosthesis component combination of patients who underwent a RTSA for osteoarthritis in the Netherlands in 2014-2025 (n=10,104)"
+    },
+    "NZJR": {
+     "label": "Delta Xtend Cementless Modular",
+     "n": 2283,
+     "nrev": 104,
+     "dx": "All diagnoses",
+     "rate": [
+      0.68,
+      0.56,
+      0.83
+     ],
+     "cy": 15198.1,
+     "ref": "Revision rate of individual shoulder prostheses, p. 113",
+     "table": "Revision rate of individual shoulder prostheses"
+    },
+    "NAR": {
+     "label": "Delta Xtend",
+     "n": 3865,
+     "nrev": 130,
+     "dx": "All diagnoses",
+     "cpr": {
+      "5": [
+       4,
+       3,
+       4
+      ],
+      "8": [
+       4,
+       4,
+       5
+      ],
+      "10": [
+       5,
+       4,
+       6
+      ]
+     },
+     "ref": "Fevang et al. 2024, Table 4",
+     "table": "Kaplan–Meier survival by brand",
+     "note": "Adjusted hazard ratio against Delta Xtend 1 (reference)"
+    }
+   }
+  },
+  {
+   "id": "smr-reverse",
+   "name": "SMR Reverse",
+   "maker": "Lima / Enovis",
+   "group": "reverse",
+   "entries": {
+    "AOA": {
+     "label": "SMR + SMR L1",
+     "n": 5522,
+     "nrev": 200,
+     "dx": "Osteoarthritis",
+     "cpr": {
+      "1": [
+       2.3,
+       1.9,
+       2.7
+      ],
+      "3": [
+       3.2,
+       2.8,
+       3.7
+      ],
+      "5": [
+       3.5,
+       3.0,
+       4.0
+      ],
+      "7": [
+       3.8,
+       3.3,
+       4.4
+      ],
+      "10": [
+       4.4,
+       3.7,
+       5.1
+      ],
+      "15": [
+       5.3,
+       4.2,
+       6.5
+      ]
+     },
+     "ref": "Table SSR171, p. 217",
+     "table": "Cumulative Percent Revision of Primary Total Stemmed Reverse Shoulder Replacement by Prosthesis Combination (Primary Diagnosis OA)",
+     "alts": [
+      {
+       "label": "SMR + SMR Axioma",
+       "n": 120,
+       "nrev": 5,
+       "dx": "Osteoarthritis",
+       "cpr": {
+        "1": [
+         1.7,
+         0.4,
+         6.6
+        ],
+        "3": [
+         4.4,
+         1.9,
+         10.3
+        ],
+        "5": [
+         4.4,
+         1.9,
+         10.3
+        ]
+       },
+       "ref": "Table SSR171, p. 217",
+       "table": "Cumulative Percent Revision of Primary Total Stemmed Reverse Shoulder Replacement by Prosthesis Combination (Primary Diagnosis OA)"
+      }
+     ]
+    },
+    "NJR": {
+     "label": "SMR[G.BP:G.Sph:H.RevBear:H.NeckBody:H.Dia]",
+     "n": 3547,
+     "dx": "Elective (all indications)",
+     "cpr": {
+      "1": [
+       1.89,
+       1.48,
+       2.41
+      ],
+      "3": [
+       2.9,
+       2.36,
+       3.57
+      ],
+      "5": [
+       3.08,
+       2.5,
+       3.78
+      ],
+      "7": [
+       3.55,
+       2.87,
+       4.39
+      ],
+      "10": [
+       3.55,
+       2.87,
+       4.39
+      ]
+     },
+     "ref": "Table 3.S10, p. 58",
+     "table": "KM estimates of cumulative revision by brand construct (None)",
+     "alts": [
+      {
+       "label": "SMR[G.BP:G.Sph:H.RevBear:H.NeckBody:H. Spacer:H.Dia]",
+       "n": 257,
+       "dx": "Elective (all indications)",
+       "cpr": {
+        "1": [
+         4.9,
+         2.81,
+         8.48
+        ],
+        "3": [
+         5.99,
+         3.57,
+         9.95
+        ],
+        "5": [
+         6.77,
+         4.08,
+         11.14
+        ],
+        "7": [
+         6.77,
+         4.08,
+         11.14
+        ],
+        "10": [
+         8.64,
+         4.85,
+         15.13
+        ]
+       },
+       "ref": "Table 3.S10, p. 58",
+       "table": "KM estimates of cumulative revision by brand construct (None)"
+      },
+      {
+       "label": "Axioma[G.Peg]: SMR[G.BP]: SMR[G.Sph]: SMR[H.RevBear]: SMR[H.NeckBody]: SMR[H.Dia]",
+       "n": 424,
+       "dx": "Elective (all indications)",
+       "cpr": {
+        "1": [
+         2.09,
+         1.04,
+         4.17
+        ],
+        "3": [
+         2.61,
+         1.32,
+         5.1
+        ]
+       },
+       "ref": "Table 3.S10, p. 58",
+       "table": "KM estimates of cumulative revision by brand construct (None)"
+      }
+     ]
+    },
+    "LROI": {
+     "label": "SMR stem Cementless + SMR reversed head",
+     "n": 399,
+     "nrev": 8,
+     "dx": "Osteoarthritis",
+     "cpr": {
+      "1": [
+       0.83,
+       0.0,
+       1.78
+      ],
+      "3": [
+       2.48,
+       0.57,
+       4.4
+      ],
+      "5": [
+       3.4,
+       0.8,
+       5.99
+      ]
+     },
+     "hospitals": 14,
+     "age": "77 (73 - 80)",
+     "types": {
+      "total": 4,
+      "major partial": 1,
+      "minor partial": 0,
+      "other": 2
+     },
+     "ref": "LROI table S020",
+     "table": "Cumulative revision percentages of primary reverse total shoulder arthroplasties by prosthesis component combination of patients who underwent a RTSA for osteoarthritis in the Netherlands in 2014-2025 (n=10,104)"
+    },
+    "NZJR": {
+     "label": "SMR Reverse",
+     "n": 4843,
+     "nrev": 127,
+     "dx": "All diagnoses",
+     "rate": [
+      0.51,
+      0.42,
+      0.6
+     ],
+     "cy": 25071.6,
+     "ref": "Revision rate of individual shoulder prostheses, p. 113",
+     "table": "Revision rate of individual shoulder prostheses"
+    },
+    "NAR": {
+     "label": "SMR",
+     "n": 242,
+     "nrev": 17,
+     "dx": "All diagnoses",
+     "cpr": {
+      "5": [
+       7,
+       5,
+       12
+      ]
+     },
+     "ref": "Fevang et al. 2024, Table 4",
+     "table": "Kaplan–Meier survival by brand",
+     "note": "Adjusted hazard ratio against Delta Xtend 2.5 (1.3–4.7)"
+    }
+   }
+  },
+  {
+   "id": "comprehensive-reverse",
+   "name": "Comprehensive Reverse",
+   "maker": "Zimmer Biomet",
+   "group": "reverse",
+   "entries": {
+    "AOA": {
+     "label": "Comprehensive + Comprehensive",
+     "n": 4961,
+     "nrev": 71,
+     "dx": "Osteoarthritis",
+     "cpr": {
+      "1": [
+       0.9,
+       0.7,
+       1.2
+      ],
+      "3": [
+       1.5,
+       1.2,
+       2.0
+      ],
+      "5": [
+       1.9,
+       1.5,
+       2.5
+      ],
+      "7": [
+       2.2,
+       1.6,
+       2.9
+      ],
+      "10": [
+       2.9,
+       1.7,
+       4.9
+      ]
+     },
+     "ref": "Table SSR171, p. 217",
+     "table": "Cumulative Percent Revision of Primary Total Stemmed Reverse Shoulder Replacement by Prosthesis Combination (Primary Diagnosis OA)"
+    },
+    "NJR": {
+     "label": "Comprehensive[G.BP]: Versa-Dial[G.Sph]: Comprehensive[H.RevBear]: Comprehensive[H. Standard]",
+     "n": 5883,
+     "dx": "Elective (all indications)",
+     "cpr": {
+      "1": [
+       1.27,
+       1.0,
+       1.59
+      ],
+      "3": [
+       1.6,
+       1.3,
+       1.99
+      ],
+      "5": [
+       1.93,
+       1.56,
+       2.39
+      ],
+      "7": [
+       2.21,
+       1.78,
+       2.74
+      ],
+      "10": [
+       3.02,
+       2.3,
+       3.96
+      ],
+      "13": [
+       3.71,
+       2.42,
+       5.68
+      ]
+     },
+     "ref": "Table 3.S10, p. 58",
+     "table": "KM estimates of cumulative revision by brand construct (None)"
+    },
+    "LROI": {
+     "label": "COMPREHENSIVE MINI + COMPREHENSIVE",
+     "n": 1099,
+     "nrev": 25,
+     "dx": "Osteoarthritis",
+     "cpr": {
+      "1": [
+       0.94,
+       0.36,
+       1.52
+      ],
+      "3": [
+       2.3,
+       1.31,
+       3.28
+      ],
+      "5": [
+       2.79,
+       1.59,
+       3.98
+      ],
+      "7": [
+       2.79,
+       1.59,
+       3.98
+      ]
+     },
+     "hospitals": 29,
+     "age": "75 (69 - 79)",
+     "types": {
+      "total": 6,
+      "major partial": 15,
+      "minor partial": 4,
+      "other": 0
+     },
+     "ref": "LROI table S020",
+     "table": "Cumulative revision percentages of primary reverse total shoulder arthroplasties by prosthesis component combination of patients who underwent a RTSA for osteoarthritis in the Netherlands in 2014-2025 (n=10,104)",
+     "alts": [
+      {
+       "label": "COMPREHENSIVE NANO + COMPREHENSIVE",
+       "n": 291,
+       "nrev": 15,
+       "dx": "Osteoarthritis",
+       "cpr": {
+        "1": [
+         1.38,
+         0.04,
+         2.72
+        ],
+        "3": [
+         3.54,
+         1.38,
+         5.7
+        ],
+        "5": [
+         6.07,
+         3.03,
+         9.11
+        ],
+        "7": [
+         6.07,
+         3.03,
+         9.11
+        ]
+       },
+       "hospitals": 20,
+       "age": "66 (60 - 71)",
+       "types": {
+        "total": 10,
+        "major partial": 4,
+        "minor partial": 1,
+        "other": 0
+       },
+       "ref": "LROI table S020",
+       "table": "Cumulative revision percentages of primary reverse total shoulder arthroplasties by prosthesis component combination of patients who underwent a RTSA for osteoarthritis in the Netherlands in 2014-2025 (n=10,104)"
+      }
+     ]
+    },
+    "NZJR": {
+     "label": "Comprehensive",
+     "n": 512,
+     "nrev": 9,
+     "dx": "All diagnoses",
+     "rate": [
+      0.49,
+      0.22,
+      0.93
+     ],
+     "cy": 1840.5,
+     "ref": "Revision rate of individual shoulder prostheses, p. 113",
+     "table": "Revision rate of individual shoulder prostheses"
+    },
+    "NAR": {
+     "label": "Comprehensive",
+     "n": 392,
+     "nrev": 6,
+     "dx": "All diagnoses",
+     "cpr": {
+      "5": [
+       2,
+       1,
+       4
+      ]
+     },
+     "ref": "Fevang et al. 2024, Table 4",
+     "table": "Kaplan–Meier survival by brand",
+     "note": "Adjusted hazard ratio against Delta Xtend 0.6 (0.3–1.5)"
+    }
+   }
+  },
+  {
+   "id": "equinoxe-reverse",
+   "name": "Equinoxe Reverse",
+   "maker": "Exactech",
+   "group": "reverse",
+   "entries": {
+    "AOA": {
+     "label": "Equinoxe + Equinoxe",
+     "n": 3905,
+     "nrev": 153,
+     "dx": "Osteoarthritis",
+     "cpr": {
+      "1": [
+       2.0,
+       1.6,
+       2.5
+      ],
+      "3": [
+       3.1,
+       2.6,
+       3.8
+      ],
+      "5": [
+       4.3,
+       3.6,
+       5.2
+      ],
+      "7": [
+       6.2,
+       5.1,
+       7.5
+      ],
+      "10": [
+       9.5,
+       6.5,
+       13.7
+      ]
+     },
+     "ref": "Table SSR171, p. 217",
+     "table": "Cumulative Percent Revision of Primary Total Stemmed Reverse Shoulder Replacement by Prosthesis Combination (Primary Diagnosis OA)"
+    },
+    "NJR": {
+     "label": "Equinoxe[G.BP:G.Sph:H.RevBear:H.Mod]",
+     "n": 7284,
+     "dx": "Elective (all indications)",
+     "cpr": {
+      "1": [
+       1.44,
+       1.19,
+       1.75
+      ],
+      "3": [
+       2.51,
+       2.14,
+       2.95
+      ],
+      "5": [
+       3.3,
+       2.83,
+       3.84
+      ],
+      "7": [
+       4.0,
+       3.42,
+       4.67
+      ],
+      "10": [
+       4.74,
+       3.97,
+       5.65
+      ],
+      "13": [
+       5.36,
+       4.29,
+       6.7
+      ]
+     },
+     "ref": "Table 3.S10, p. 58",
+     "table": "KM estimates of cumulative revision by brand construct (None)",
+     "alts": [
+      {
+       "label": "Equinoxe[G.BP:G.Sph:H.RevBear:H.Standard]",
+       "n": 293,
+       "dx": "Elective (all indications)",
+       "cpr": {
+        "1": [
+         4.62,
+         2.71,
+         7.84
+        ],
+        "3": [
+         6.77,
+         4.21,
+         10.79
+        ],
+        "5": [
+         6.77,
+         4.21,
+         10.79
+        ],
+        "7": [
+         6.77,
+         4.21,
+         10.79
+        ]
+       },
+       "ref": "Table 3.S10, p. 58",
+       "table": "KM estimates of cumulative revision by brand construct (None)"
+      }
+     ]
+    },
+    "LROI": {
+     "label": "Equinoxe + Equinoxe",
+     "n": 447,
+     "nrev": 21,
+     "dx": "Osteoarthritis",
+     "cpr": {
+      "1": [
+       1.37,
+       0.28,
+       2.46
+      ],
+      "3": [
+       4.08,
+       2.11,
+       6.05
+      ],
+      "5": [
+       5.3,
+       2.91,
+       7.68
+      ],
+      "7": [
+       6.09,
+       3.26,
+       8.91
+      ]
+     },
+     "hospitals": 5,
+     "age": "76 (71 - 81)",
+     "types": {
+      "total": 4,
+      "major partial": 7,
+      "minor partial": 10,
+      "other": 0
+     },
+     "ref": "LROI table S020",
+     "table": "Cumulative revision percentages of primary reverse total shoulder arthroplasties by prosthesis component combination of patients who underwent a RTSA for osteoarthritis in the Netherlands in 2014-2025 (n=10,104)"
+    },
+    "NZJR": {
+     "label": "Equinoxe",
+     "n": 235,
+     "nrev": 12,
+     "dx": "All diagnoses",
+     "rate": [
+      1.93,
+      1.0,
+      3.37
+     ],
+     "cy": 622.9,
+     "ref": "Revision rate of individual shoulder prostheses, p. 113",
+     "table": "Revision rate of individual shoulder prostheses"
+    }
+   }
+  },
+  {
+   "id": "ascend-flex-perform",
+   "name": "Ascend Flex + Perform Reversed glenoid",
+   "maker": "Stryker",
+   "group": "reverse",
+   "entries": {
+    "AOA": {
+     "label": "Ascend Flex + Perform Reversed",
+     "n": 1609,
+     "nrev": 23,
+     "dx": "Osteoarthritis",
+     "cpr": {
+      "1": [
+       1.6,
+       1.0,
+       2.4
+      ],
+      "3": [
+       1.7,
+       1.1,
+       2.5
+      ],
+      "5": [
+       1.7,
+       1.1,
+       2.5
+      ]
+     },
+     "ref": "Table SSR171, p. 217",
+     "table": "Cumulative Percent Revision of Primary Total Stemmed Reverse Shoulder Replacement by Prosthesis Combination (Primary Diagnosis OA)"
+    },
+    "NJR": {
+     "label": "Aequalis Perform Reversed[G.BP]: Aequalis Perform Reversed[G.Sph]: Ascend Flex[H. RevBear]: Ascend Flex[H.RevCup]: Ascend Flex[H.Standard]",
+     "n": 4458,
+     "dx": "Elective (all indications)",
+     "cpr": {
+      "1": [
+       1.63,
+       1.29,
+       2.06
+      ],
+      "3": [
+       2.7,
+       2.21,
+       3.28
+      ],
+      "5": [
+       3.54,
+       2.9,
+       4.33
+      ],
+      "7": [
+       4.21,
+       3.31,
+       5.36
+      ]
+     },
+     "ref": "Table 3.S10, p. 57",
+     "table": "KM estimates of cumulative revision by brand construct (Stemmed RTSR)"
+    },
+    "LROI": {
+     "label": "Aequalis Ascend Flex + Perform Reversed",
+     "n": 604,
+     "nrev": 35,
+     "dx": "Osteoarthritis",
+     "cpr": {
+      "1": [
+       4.25,
+       2.54,
+       5.95
+      ],
+      "3": [
+       6.21,
+       3.92,
+       8.5
+      ],
+      "5": [
+       8.47,
+       5.34,
+       11.59
+      ]
+     },
+     "hospitals": 25,
+     "age": "75 (70 - 80)",
+     "types": {
+      "total": 9,
+      "major partial": 16,
+      "minor partial": 8,
+      "other": 2
+     },
+     "ref": "LROI table S020",
+     "table": "Cumulative revision percentages of primary reverse total shoulder arthroplasties by prosthesis component combination of patients who underwent a RTSA for osteoarthritis in the Netherlands in 2014-2025 (n=10,104)"
+    }
+   }
+  },
+  {
+   "id": "ascend-flex-rev2",
+   "name": "Ascend Flex + Aequalis Reversed II glenoid",
+   "maker": "Stryker",
+   "group": "reverse",
+   "entries": {
+    "AOA": {
+     "label": "Ascend Flex + Aequalis",
+     "n": 2234,
+     "nrev": 84,
+     "dx": "Osteoarthritis",
+     "cpr": {
+      "1": [
+       2.1,
+       1.6,
+       2.8
+      ],
+      "3": [
+       3.5,
+       2.8,
+       4.5
+      ],
+      "5": [
+       4.3,
+       3.4,
+       5.3
+      ],
+      "7": [
+       5.3,
+       4.1,
+       6.9
+      ]
+     },
+     "ref": "Table SSR171, p. 217",
+     "table": "Cumulative Percent Revision of Primary Total Stemmed Reverse Shoulder Replacement by Prosthesis Combination (Primary Diagnosis OA)"
+    },
+    "NJR": {
+     "label": "Aequalis-Reversed II[G.BP]: Aequalis-Reversed II[G.Sph]: Ascend Flex[H.RevBear]: Ascend Flex[H.RevCup]: Ascend Flex[H.Standard]",
+     "n": 2534,
+     "dx": "Elective (all indications)",
+     "cpr": {
+      "1": [
+       1.18,
+       0.82,
+       1.69
+      ],
+      "3": [
+       2.19,
+       1.67,
+       2.87
+      ],
+      "5": [
+       2.49,
+       1.92,
+       3.24
+      ],
+      "7": [
+       3.53,
+       2.74,
+       4.54
+      ],
+      "10": [
+       6.07,
+       4.13,
+       8.88
+      ]
+     },
+     "ref": "Table 3.S10, p. 58",
+     "table": "KM estimates of cumulative revision by brand construct (None)"
+    },
+    "LROI": {
+     "label": "Aequalis Ascend Flex + Aequalis Reversed II",
+     "n": 1165,
+     "nrev": 55,
+     "dx": "Osteoarthritis",
+     "cpr": {
+      "1": [
+       2.66,
+       1.7,
+       3.62
+      ],
+      "3": [
+       4.05,
+       2.79,
+       5.3
+      ],
+      "5": [
+       6.31,
+       4.5,
+       8.12
+      ],
+      "7": [
+       7.52,
+       5.27,
+       9.76
+      ]
+     },
+     "hospitals": 29,
+     "age": "76 (70 - 80)",
+     "types": {
+      "total": 19,
+      "major partial": 18,
+      "minor partial": 17,
+      "other": 1
+     },
+     "ref": "LROI table S020",
+     "table": "Cumulative revision percentages of primary reverse total shoulder arthroplasties by prosthesis component combination of patients who underwent a RTSA for osteoarthritis in the Netherlands in 2014-2025 (n=10,104)"
+    },
+    "NZJR": {
+     "label": "Aequalis Ascend Flex",
+     "n": 667,
+     "nrev": 29,
+     "dx": "All diagnoses",
+     "rate": [
+      0.78,
+      0.52,
+      1.12
+     ],
+     "cy": 3708.0,
+     "ref": "Revision rate of individual shoulder prostheses, p. 112",
+     "table": "Revision rate of individual shoulder prostheses",
+     "note": "humeral stem only: NZJR does not report the glenoid"
+    },
+    "NAR": {
+     "label": "Aequalis Ascend Flex",
+     "n": 369,
+     "nrev": 32,
+     "dx": "All diagnoses",
+     "cpr": {
+      "5": [
+       7,
+       7,
+       14
+      ],
+      "8": [
+       12,
+       8,
+       17
+      ]
+     },
+     "ref": "Fevang et al. 2024, Table 4",
+     "table": "Kaplan–Meier survival by brand",
+     "note": "Adjusted hazard ratio against Delta Xtend 2.8 (1.7–4.6)"
+    }
+   }
+  },
+  {
+   "id": "aequalis-reversed-2",
+   "name": "Aequalis Reversed II",
+   "maker": "Stryker (Tornier)",
+   "group": "reverse",
+   "entries": {
+    "AOA": {
+     "label": "Aequalis + Aequalis",
+     "n": 1632,
+     "nrev": 85,
+     "dx": "Osteoarthritis",
+     "cpr": {
+      "1": [
+       2.0,
+       1.4,
+       2.8
+      ],
+      "3": [
+       3.4,
+       2.6,
+       4.4
+      ],
+      "5": [
+       3.9,
+       3.0,
+       5.0
+      ],
+      "7": [
+       5.3,
+       4.3,
+       6.7
+      ],
+      "10": [
+       6.5,
+       5.2,
+       8.1
+      ],
+      "15": [
+       7.4,
+       5.8,
+       9.3
+      ]
+     },
+     "ref": "Table SSR171, p. 217",
+     "table": "Cumulative Percent Revision of Primary Total Stemmed Reverse Shoulder Replacement by Prosthesis Combination (Primary Diagnosis OA)"
+    },
+    "NJR": {
+     "label": "Aequalis-Reversed II[G.BP:G.Sph:H.RevBear:H. NeckBody:H.Dia]",
+     "n": 1457,
+     "dx": "Elective (all indications)",
+     "cpr": {
+      "1": [
+       1.46,
+       0.95,
+       2.23
+      ],
+      "3": [
+       2.34,
+       1.67,
+       3.28
+      ],
+      "5": [
+       2.43,
+       1.74,
+       3.38
+      ],
+      "7": [
+       2.68,
+       1.93,
+       3.71
+      ],
+      "10": [
+       3.34,
+       2.4,
+       4.64
+      ],
+      "13": [
+       4.23,
+       2.6,
+       6.84
+      ]
+     },
+     "ref": "Table 3.S10, p. 57",
+     "table": "KM estimates of cumulative revision by brand construct (Stemmed RTSR)"
+    },
+    "LROI": {
+     "label": "Aequalis Reversed II + Aequalis Reversed II",
+     "n": 859,
+     "nrev": 34,
+     "dx": "Osteoarthritis",
+     "cpr": {
+      "1": [
+       2.22,
+       1.23,
+       3.21
+      ],
+      "3": [
+       3.48,
+       2.23,
+       4.73
+      ],
+      "5": [
+       3.77,
+       2.46,
+       5.08
+      ],
+      "7": [
+       3.96,
+       2.61,
+       5.32
+      ],
+      "10": [
+       4.46,
+       2.8,
+       6.12
+      ]
+     },
+     "hospitals": 30,
+     "age": "76 (72 - 80)",
+     "types": {
+      "total": 10,
+      "major partial": 10,
+      "minor partial": 13,
+      "other": 1
+     },
+     "ref": "LROI table S020",
+     "table": "Cumulative revision percentages of primary reverse total shoulder arthroplasties by prosthesis component combination of patients who underwent a RTSA for osteoarthritis in the Netherlands in 2014-2025 (n=10,104)"
+    },
+    "NZJR": {
+     "label": "Aequalis Reverse II",
+     "n": 237,
+     "nrev": 8,
+     "dx": "All diagnoses",
+     "rate": [
+      0.52,
+      0.23,
+      1.03
+     ],
+     "cy": 1531.4,
+     "ref": "Revision rate of individual shoulder prostheses, p. 112",
+     "table": "Revision rate of individual shoulder prostheses"
+    },
+    "NAR": {
+     "label": "Aequalis Reversed II",
+     "n": 190,
+     "nrev": 11,
+     "dx": "All diagnoses",
+     "cpr": {
+      "5": [
+       8,
+       4,
+       14
+      ],
+      "8": [
+       8,
+       4,
+       14
+      ]
+     },
+     "ref": "Fevang et al. 2024, Table 4",
+     "table": "Kaplan–Meier survival by brand",
+     "note": "Adjusted hazard ratio against Delta Xtend 2.2 (1.2–4.2)"
+    }
+   }
+  },
+  {
+   "id": "tm-reverse",
+   "name": "Trabecular Metal Reverse",
+   "maker": "Zimmer Biomet",
+   "group": "reverse",
+   "entries": {
+    "AOA": {
+     "label": "Trabecular Metal + Trabecular Metal",
+     "n": 861,
+     "nrev": 42,
+     "dx": "Osteoarthritis",
+     "cpr": {
+      "1": [
+       1.5,
+       0.9,
+       2.6
+      ],
+      "3": [
+       3.8,
+       2.7,
+       5.4
+      ],
+      "5": [
+       4.9,
+       3.5,
+       6.7
+      ],
+      "7": [
+       5.1,
+       3.7,
+       6.9
+      ],
+      "10": [
+       5.8,
+       4.2,
+       8.0
+      ]
+     },
+     "ref": "Table SSR171, p. 217",
+     "table": "Cumulative Percent Revision of Primary Total Stemmed Reverse Shoulder Replacement by Prosthesis Combination (Primary Diagnosis OA)"
+    },
+    "NJR": {
+     "label": "TM Reverse[G.BP]: TM Reverse[G.Sph]: Anatomical I/R[H.RevBear]: Anatomical[H.Mod]",
+     "n": 1640,
+     "dx": "Elective (all indications)",
+     "cpr": {
+      "1": [
+       2.06,
+       1.47,
+       2.88
+      ],
+      "3": [
+       3.44,
+       2.63,
+       4.49
+      ],
+      "5": [
+       4.17,
+       3.24,
+       5.35
+      ],
+      "7": [
+       4.92,
+       3.85,
+       6.27
+      ],
+      "10": [
+       5.49,
+       4.28,
+       7.02
+      ],
+      "13": [
+       7.88,
+       4.84,
+       12.69
+      ]
+     },
+     "ref": "Table 3.S10, p. 57",
+     "table": "KM estimates of cumulative revision by brand construct (Stemmed RTSR)",
+     "alts": [
+      {
+       "label": "TM Reverse[G.BP:G.Sph:H.RevBear:H.Mod]",
+       "n": 902,
+       "dx": "Elective (all indications)",
+       "cpr": {
+        "1": [
+         1.14,
+         0.61,
+         2.11
+        ],
+        "3": [
+         1.92,
+         1.18,
+         3.12
+        ],
+        "5": [
+         2.52,
+         1.63,
+         3.89
+        ],
+        "7": [
+         2.74,
+         1.78,
+         4.21
+        ],
+        "10": [
+         2.74,
+         1.78,
+         4.21
+        ]
+       },
+       "ref": "Table 3.S10, p. 58",
+       "table": "KM estimates of cumulative revision by brand construct (None)"
+      }
+     ]
+    },
+    "LROI": {
+     "label": "Anatomical Shoulder Stems + TM Reverse Glenoid Heads",
+     "n": 241,
+     "nrev": 18,
+     "dx": "Osteoarthritis",
+     "cpr": {
+      "1": [
+       2.5,
+       0.52,
+       4.47
+      ],
+      "3": [
+       4.25,
+       1.67,
+       6.83
+      ],
+      "5": [
+       7.4,
+       3.88,
+       10.92
+      ],
+      "7": [
+       9.0,
+       4.89,
+       13.12
+      ]
+     },
+     "hospitals": 3,
+     "age": "75 (71 - 80)",
+     "types": {
+      "total": 7,
+      "major partial": 5,
+      "minor partial": 6,
+      "other": 0
+     },
+     "ref": "LROI table S020",
+     "table": "Cumulative revision percentages of primary reverse total shoulder arthroplasties by prosthesis component combination of patients who underwent a RTSA for osteoarthritis in the Netherlands in 2014-2025 (n=10,104)"
+    },
+    "NZJR": {
+     "label": "Trabecular Metal Reverse",
+     "n": 72,
+     "nrev": 2,
+     "dx": "All diagnoses",
+     "rate": [
+      0.5,
+      0.06,
+      1.8
+     ],
+     "cy": 400.5,
+     "ref": "Revision rate of individual shoulder prostheses, p. 113",
+     "table": "Revision rate of individual shoulder prostheses"
+    }
+   }
+  },
+  {
+   "id": "altivate-rsp",
+   "name": "AltiVate Reverse / RSP",
+   "maker": "Enovis (DJO)",
+   "group": "reverse",
+   "entries": {
+    "AOA": {
+     "label": "AltiVate + RSP",
+     "n": 1547,
+     "nrev": 30,
+     "dx": "Osteoarthritis",
+     "cpr": {
+      "1": [
+       1.5,
+       1.0,
+       2.3
+      ],
+      "3": [
+       2.5,
+       1.7,
+       3.6
+      ],
+      "5": [
+       2.5,
+       1.7,
+       3.6
+      ]
+     },
+     "ref": "Table SSR171, p. 217",
+     "table": "Cumulative Percent Revision of Primary Total Stemmed Reverse Shoulder Replacement by Prosthesis Combination (Primary Diagnosis OA)",
+     "alts": [
+      {
+       "label": "RSP + RSP",
+       "n": 801,
+       "nrev": 35,
+       "dx": "Osteoarthritis",
+       "cpr": {
+        "1": [
+         2.4,
+         1.5,
+         3.7
+        ],
+        "3": [
+         3.8,
+         2.7,
+         5.4
+        ],
+        "5": [
+         4.6,
+         3.3,
+         6.3
+        ],
+        "7": [
+         4.6,
+         3.3,
+         6.3
+        ]
+       },
+       "ref": "Table SSR171, p. 217",
+       "table": "Cumulative Percent Revision of Primary Total Stemmed Reverse Shoulder Replacement by Prosthesis Combination (Primary Diagnosis OA)"
+      }
+     ]
+    },
+    "NJR": {
+     "label": "RSP[G.BP:G.Sph:H.RevBear:H.Standard]",
+     "n": 767,
+     "dx": "Elective (all indications)",
+     "cpr": {
+      "1": [
+       1.83,
+       1.09,
+       3.07
+      ],
+      "3": [
+       2.37,
+       1.5,
+       3.73
+      ],
+      "5": [
+       3.21,
+       2.1,
+       4.9
+      ],
+      "7": [
+       3.51,
+       2.3,
+       5.33
+      ],
+      "10": [
+       4.03,
+       2.58,
+       6.26
+      ]
+     },
+     "ref": "Table 3.S10, p. 58",
+     "table": "KM estimates of cumulative revision by brand construct (None)",
+     "alts": [
+      {
+       "label": "RSP[G.BP]: RSP[G.Sph]: AltiVate[H.RevBear]: AltiVate[H.Standard]",
+       "n": 323,
+       "dx": "Elective (all indications)",
+       "cpr": {
+        "1": [
+         0.87,
+         0.21,
+         3.62
+        ]
+       },
+       "ref": "Table 3.S10, p. 57",
+       "table": "KM estimates of cumulative revision by brand construct (Stemmed RTSR)"
+      }
+     ]
+    },
+    "NZJR": {
+     "label": "AltiVate Reverse",
+     "n": 50,
+     "nrev": 0,
+     "dx": "All diagnoses",
+     "rate": [
+      0.0,
+      0.0,
+      10.35
+     ],
+     "cy": 35.6,
+     "ref": "Revision rate of individual shoulder prostheses, p. 112",
+     "table": "Revision rate of individual shoulder prostheses"
+    }
+   }
+  },
+  {
+   "id": "affinis-inverse",
+   "name": "Affinis Inverse",
+   "maker": "Mathys",
+   "group": "reverse",
+   "entries": {
+    "AOA": {
+     "label": "Affinis + Affinis",
+     "n": 841,
+     "nrev": 29,
+     "dx": "Osteoarthritis",
+     "cpr": {
+      "1": [
+       1.3,
+       0.7,
+       2.4
+      ],
+      "3": [
+       3.0,
+       2.0,
+       4.4
+      ],
+      "5": [
+       3.2,
+       2.1,
+       4.6
+      ],
+      "7": [
+       3.7,
+       2.5,
+       5.4
+      ]
+     },
+     "ref": "Table SSR171, p. 217",
+     "table": "Cumulative Percent Revision of Primary Total Stemmed Reverse Shoulder Replacement by Prosthesis Combination (Primary Diagnosis OA)"
+    },
+    "NJR": {
+     "label": "Affinis[G.BP:G.Sph:H.RevBear:H.Standard]",
+     "n": 1074,
+     "dx": "Elective (all indications)",
+     "cpr": {
+      "1": [
+       3.3,
+       2.38,
+       4.57
+      ],
+      "3": [
+       4.88,
+       3.72,
+       6.39
+      ],
+      "5": [
+       5.55,
+       4.28,
+       7.19
+      ],
+      "7": [
+       6.11,
+       4.73,
+       7.89
+      ],
+      "10": [
+       7.0,
+       5.25,
+       9.3
+      ]
+     },
+     "ref": "Table 3.S10, p. 57",
+     "table": "KM estimates of cumulative revision by brand construct (Stemmed RTSR)"
+    },
+    "LROI": {
+     "label": "Affinis Inverse + Affinis Inverse",
+     "n": 184,
+     "nrev": 6,
+     "dx": "Osteoarthritis",
+     "cpr": {
+      "1": [
+       1.65,
+       0.0,
+       3.51
+      ],
+      "3": [
+       3.46,
+       0.73,
+       6.18
+      ],
+      "5": [
+       3.46,
+       0.73,
+       6.18
+      ]
+     },
+     "hospitals": 12,
+     "age": "76 (72 - 79)",
+     "types": {
+      "total": 3,
+      "major partial": 2,
+      "minor partial": 1,
+      "other": 0
+     },
+     "ref": "LROI table S020",
+     "table": "Cumulative revision percentages of primary reverse total shoulder arthroplasties by prosthesis component combination of patients who underwent a RTSA for osteoarthritis in the Netherlands in 2014-2025 (n=10,104)",
+     "alts": [
+      {
+       "label": "Affinis Inverse + Affinis Inverse Vitamys",
+       "n": 204,
+       "nrev": 5,
+       "dx": "Osteoarthritis",
+       "cpr": {
+        "1": [
+         1.14,
+         0.0,
+         2.71
+        ],
+        "3": [
+         3.84,
+         0.4,
+         7.27
+        ]
+       },
+       "hospitals": 8,
+       "age": "75 (71 - 79)",
+       "types": {
+        "total": 1,
+        "major partial": 1,
+        "minor partial": 2,
+        "other": 1
+       },
+       "ref": "LROI table S020",
+       "table": "Cumulative revision percentages of primary reverse total shoulder arthroplasties by prosthesis component combination of patients who underwent a RTSA for osteoarthritis in the Netherlands in 2014-2025 (n=10,104)"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "global-unite-reverse",
+   "name": "Global Unite (reverse)",
+   "maker": "DePuy Synthes",
+   "group": "reverse",
+   "entries": {
+    "AOA": {
+     "label": "Global Unite + Delta Xtend",
+     "n": 844,
+     "nrev": 22,
+     "dx": "Osteoarthritis",
+     "cpr": {
+      "1": [
+       1.3,
+       0.7,
+       2.4
+      ],
+      "3": [
+       3.3,
+       2.1,
+       5.2
+      ],
+      "5": [
+       3.7,
+       2.4,
+       5.8
+      ],
+      "7": [
+       4.3,
+       2.7,
+       6.7
+      ]
+     },
+     "ref": "Table SSR171, p. 217",
+     "table": "Cumulative Percent Revision of Primary Total Stemmed Reverse Shoulder Replacement by Prosthesis Combination (Primary Diagnosis OA)"
+    },
+    "LROI": {
+     "label": "Global Unite + Delta X-tend",
+     "n": 389,
+     "nrev": 10,
+     "dx": "Osteoarthritis",
+     "cpr": {
+      "1": [
+       2.14,
+       0.57,
+       3.72
+      ],
+      "3": [
+       3.77,
+       1.31,
+       6.24
+      ]
+     },
+     "hospitals": 16,
+     "age": "75 (70 - 79)",
+     "types": {
+      "total": 2,
+      "major partial": 4,
+      "minor partial": 4,
+      "other": 0
+     },
+     "ref": "LROI table S020",
+     "table": "Cumulative revision percentages of primary reverse total shoulder arthroplasties by prosthesis component combination of patients who underwent a RTSA for osteoarthritis in the Netherlands in 2014-2025 (n=10,104)"
+    },
+    "NZJR": {
+     "label": "Global Unite",
+     "n": 397,
+     "nrev": 10,
+     "dx": "All diagnoses",
+     "rate": [
+      1.73,
+      0.83,
+      3.19
+     ],
+     "cy": 576.9,
+     "ref": "Revision rate of individual shoulder prostheses, p. 113",
+     "table": "Revision rate of individual shoulder prostheses"
+    }
+   }
+  },
+  {
+   "id": "univers-revers",
+   "name": "Univers Revers",
+   "maker": "Arthrex",
+   "group": "reverse",
+   "entries": {
+    "NJR": {
+     "label": "Universal Glenoid[G.BP]: Univers Revers[G. Sph]: Univers Revers[H.RevBear]: Univers Revers[H.RevCup]: Univers Revers[H.Standard]",
+     "n": 264,
+     "dx": "Elective (all indications)",
+     "cpr": {
+      "1": [
+       1.52,
+       0.57,
+       4.01
+      ],
+      "3": [
+       2.7,
+       1.3,
+       5.58
+      ],
+      "5": [
+       2.7,
+       1.3,
+       5.58
+      ],
+      "7": [
+       2.7,
+       1.3,
+       5.58
+      ]
+     },
+     "ref": "Table 3.S10, p. 58",
+     "table": "KM estimates of cumulative revision by brand construct (None)"
+    },
+    "LROI": {
+     "label": "UNIVERS REVERS + UNIVERS REVERS",
+     "n": 151,
+     "nrev": 4,
+     "dx": "Osteoarthritis",
+     "cpr": {
+      "1": [
+       2.21,
+       0.0,
+       4.7
+      ],
+      "3": [
+       2.21,
+       0.0,
+       4.7
+      ]
+     },
+     "hospitals": 4,
+     "age": "75 (68 - 80)",
+     "types": {
+      "total": 1,
+      "major partial": 1,
+      "minor partial": 2,
+      "other": 0
+     },
+     "ref": "LROI table S020",
+     "table": "Cumulative revision percentages of primary reverse total shoulder arthroplasties by prosthesis component combination of patients who underwent a RTSA for osteoarthritis in the Netherlands in 2014-2025 (n=10,104)"
+    },
+    "NZJR": {
+     "label": "Arthrex Univers Reverse Stem",
+     "n": 374,
+     "nrev": 4,
+     "dx": "All diagnoses",
+     "rate": [
+      0.41,
+      0.09,
+      0.96
+     ],
+     "cy": 987.2,
+     "ref": "Revision rate of individual shoulder prostheses, p. 113",
+     "table": "Revision rate of individual shoulder prostheses"
+    }
+   }
+  },
+  {
+   "id": "mss",
+   "name": "MSS (Medacta Shoulder System)",
+   "maker": "Medacta",
+   "group": "reverse",
+   "entries": {
+    "AOA": {
+     "label": "MSS + MSS",
+     "n": 544,
+     "nrev": 6,
+     "dx": "Osteoarthritis",
+     "cpr": {
+      "1": [
+       1.0,
+       0.4,
+       2.6
+      ],
+      "3": [
+       1.3,
+       0.5,
+       3.3
+      ]
+     },
+     "ref": "Table SSR171, p. 217",
+     "table": "Cumulative Percent Revision of Primary Total Stemmed Reverse Shoulder Replacement by Prosthesis Combination (Primary Diagnosis OA)"
+    }
+   }
+  },
+  {
+   "id": "ascend-flex-pyc",
+   "name": "Ascend Flex pyrocarbon head (stemmed)",
+   "maker": "Stryker",
+   "group": "hemi",
+   "entries": {
+    "AOA": {
+     "label": "Ascend Flex PyC + Ascend Flex",
+     "n": 905,
+     "nrev": 23,
+     "dx": "Osteoarthritis",
+     "cpr": {
+      "1": [
+       0.5,
+       0.2,
+       1.3
+      ],
+      "3": [
+       2.5,
+       1.5,
+       4.1
+      ],
+      "5": [
+       3.9,
+       2.5,
+       6.1
+      ],
+      "7": [
+       5.1,
+       3.2,
+       8.2
+      ]
+     },
+     "ref": "Table SSR58, p. 69",
+     "table": "Cumulative Percent Revision of Primary Hemi Stemmed Anatomic Shoulder Replacement by Humeral Head and Humeral Stem (Primary Diagnosis OA)"
+    },
+    "NJR": {
+     "label": "Tornier Pyrocarbon[HH.Stand]: Ascend Flex[H. Standard]",
+     "n": 501,
+     "dx": "Elective (all indications)",
+     "cpr": {
+      "1": [
+       1.45,
+       0.69,
+       3.02
+      ],
+      "3": [
+       5.82,
+       3.93,
+       8.58
+      ],
+      "5": [
+       10.46,
+       7.62,
+       14.26
+      ],
+      "7": [
+       10.95,
+       8.0,
+       14.9
+      ],
+      "10": [
+       13.38,
+       9.35,
+       18.94
+      ]
+     },
+     "ref": "Table 3.S10, p. 56",
+     "table": "KM estimates of cumulative revision by brand construct (Stemmed HHA)"
+    },
+    "LROI": {
+     "label": "Aequalis Ascend Flex",
+     "n": 279,
+     "nrev": 24,
+     "dx": "Osteoarthritis",
+     "cpr": {
+      "1": [
+       2.62,
+       0.7,
+       4.53
+      ],
+      "3": [
+       7.95,
+       4.5,
+       11.41
+      ],
+      "5": [
+       8.72,
+       4.98,
+       12.46
+      ],
+      "7": [
+       12.7,
+       7.43,
+       17.98
+      ]
+     },
+     "hospitals": 31,
+     "age": "63 (55 - 69)",
+     "types": {
+      "total": 6,
+      "major partial": 4,
+      "minor partial": 13,
+      "other": 0
+     },
+     "ref": "LROI table S075",
+     "table": "Cumulative revision percentages of primary shoulder hemiarthroplasties by prosthesis component of patients who underwent a hemi SA for osteoarthritis in the Netherlands in 2014-2025 (n=1,114)"
+    },
+    "NZJR": {
+     "label": "Aequalis Ascend Flex",
+     "n": 322,
+     "nrev": 11,
+     "dx": "All diagnoses",
+     "rate": [
+      0.84,
+      0.42,
+      1.5
+     ],
+     "cy": 1312.1,
+     "ref": "Revision rate of individual shoulder prostheses, p. 111",
+     "table": "Revision rate of individual shoulder prostheses",
+     "note": "Ascend Flex hemi stem; NZJR does not separate pyrocarbon from metal heads"
+    }
+   }
+  },
+  {
+   "id": "pyrotitan",
+   "name": "PyroTITAN (pyrocarbon resurfacing)",
+   "maker": "Integra",
+   "group": "hemi",
+   "entries": {
+    "AOA": {
+     "label": "PyroTITAN",
+     "n": 641,
+     "nrev": 36,
+     "dx": "Osteoarthritis",
+     "cpr": {
+      "1": [
+       1.1,
+       0.5,
+       2.3
+      ],
+      "3": [
+       3.0,
+       1.9,
+       4.6
+      ],
+      "5": [
+       4.3,
+       2.9,
+       6.2
+      ],
+      "7": [
+       4.7,
+       3.3,
+       6.8
+      ],
+      "10": [
+       6.7,
+       4.8,
+       9.5
+      ]
+     },
+     "ref": "Table SSR34, p. 48",
+     "table": "Cumulative Percent Revision of Primary Hemi Resurfacing Anatomic Shoulder Replacement by Humeral Head (Primary Diagnosis OA)"
+    }
+   }
+  },
+  {
+   "id": "copeland",
+   "name": "Copeland (resurfacing)",
+   "maker": "Zimmer Biomet",
+   "group": "hemi",
+   "entries": {
+    "AOA": {
+     "label": "Copeland",
+     "n": 556,
+     "nrev": 100,
+     "dx": "Osteoarthritis",
+     "cpr": {
+      "1": [
+       1.6,
+       0.8,
+       3.1
+      ],
+      "3": [
+       6.6,
+       4.8,
+       9.0
+      ],
+      "5": [
+       10.1,
+       7.8,
+       12.9
+      ],
+      "7": [
+       12.7,
+       10.1,
+       15.9
+      ],
+      "10": [
+       16.1,
+       13.2,
+       19.6
+      ],
+      "15": [
+       20.5,
+       17.0,
+       24.5
+      ]
+     },
+     "ref": "Table SSR34, p. 48",
+     "table": "Cumulative Percent Revision of Primary Hemi Resurfacing Anatomic Shoulder Replacement by Humeral Head (Primary Diagnosis OA)"
+    },
+    "NJR": {
+     "label": "Copeland[HH.Resurf]",
+     "n": 2064,
+     "dx": "Elective (all indications)",
+     "cpr": {
+      "1": [
+       0.49,
+       0.26,
+       0.91
+      ],
+      "3": [
+       4.03,
+       3.25,
+       5.0
+      ],
+      "5": [
+       7.36,
+       6.27,
+       8.63
+      ],
+      "7": [
+       8.89,
+       7.67,
+       10.28
+      ],
+      "10": [
+       10.72,
+       9.34,
+       12.29
+      ],
+      "13": [
+       12.39,
+       10.77,
+       14.23
+      ]
+     },
+     "ref": "Table 3.S10, p. 56",
+     "table": "KM estimates of cumulative revision by brand construct (Resurfacing HHA)"
+    }
+   }
+  },
+  {
+   "id": "global-cap",
+   "name": "Global CAP (resurfacing)",
+   "maker": "DePuy Synthes",
+   "group": "hemi",
+   "entries": {
+    "AOA": {
+     "label": "Global CAP",
+     "n": 224,
+     "nrev": 47,
+     "dx": "Osteoarthritis",
+     "cpr": {
+      "1": [
+       0.4,
+       0.1,
+       3.1
+      ],
+      "3": [
+       9.0,
+       5.9,
+       13.6
+      ],
+      "5": [
+       12.2,
+       8.5,
+       17.3
+      ],
+      "7": [
+       15.4,
+       11.3,
+       20.9
+      ],
+      "10": [
+       20.2,
+       15.4,
+       26.3
+      ],
+      "15": [
+       22.9,
+       17.6,
+       29.4
+      ]
+     },
+     "ref": "Table SSR34, p. 48",
+     "table": "Cumulative Percent Revision of Primary Hemi Resurfacing Anatomic Shoulder Replacement by Humeral Head (Primary Diagnosis OA)"
+    },
+    "NJR": {
+     "label": "Global CAP[HH.Resurf]",
+     "n": 743,
+     "dx": "Elective (all indications)",
+     "cpr": {
+      "1": [
+       0.95,
+       0.45,
+       1.97
+      ],
+      "3": [
+       6.09,
+       4.57,
+       8.1
+      ],
+      "5": [
+       10.15,
+       8.13,
+       12.65
+      ],
+      "7": [
+       12.86,
+       10.54,
+       15.64
+      ],
+      "10": [
+       15.27,
+       12.65,
+       18.36
+      ],
+      "13": [
+       17.16,
+       13.88,
+       21.1
+      ]
+     },
+     "ref": "Table 3.S10, p. 56",
+     "table": "KM estimates of cumulative revision by brand construct (Resurfacing HHA)"
+    }
+   }
+  },
+  {
+   "id": "aequalis-resurf",
+   "name": "Aequalis Resurfacing",
+   "maker": "Stryker (Tornier)",
+   "group": "hemi",
+   "entries": {
+    "AOA": {
+     "label": "Aequalis",
+     "n": 78,
+     "nrev": 19,
+     "dx": "Osteoarthritis",
+     "cpr": {
+      "1": [
+       1.3,
+       0.2,
+       8.9
+      ],
+      "3": [
+       10.4,
+       5.3,
+       19.7
+      ],
+      "5": [
+       15.9,
+       9.3,
+       26.3
+      ],
+      "7": [
+       19.0,
+       11.7,
+       30.0
+      ],
+      "10": [
+       23.6,
+       15.3,
+       35.3
+      ],
+      "15": [
+       26.9,
+       18.0,
+       39.0
+      ]
+     },
+     "ref": "Table SSR34, p. 48",
+     "table": "Cumulative Percent Revision of Primary Hemi Resurfacing Anatomic Shoulder Replacement by Humeral Head (Primary Diagnosis OA)"
+    },
+    "NJR": {
+     "label": "Aequalis Resurfacing[HH.Resurf]",
+     "n": 281,
+     "dx": "Elective (all indications)",
+     "cpr": {
+      "1": [
+       0.71,
+       0.18,
+       2.82
+      ],
+      "3": [
+       5.77,
+       3.57,
+       9.25
+      ],
+      "5": [
+       7.66,
+       5.06,
+       11.52
+      ],
+      "7": [
+       10.12,
+       7.04,
+       14.42
+      ],
+      "10": [
+       11.03,
+       7.79,
+       15.52
+      ],
+      "13": [
+       12.92,
+       9.05,
+       18.26
+      ]
+     },
+     "ref": "Table 3.S10, p. 56",
+     "table": "KM estimates of cumulative revision by brand construct (Resurfacing HHA)"
+    }
+   }
+  },
+  {
+   "id": "smr-hemi",
+   "name": "SMR (stemmed hemi)",
+   "maker": "Lima / Enovis",
+   "group": "hemi",
+   "entries": {
+    "AOA": {
+     "label": "SMR + SMR",
+     "n": 278,
+     "nrev": 49,
+     "dx": "Osteoarthritis",
+     "cpr": {
+      "1": [
+       4.0,
+       2.2,
+       7.1
+      ],
+      "3": [
+       9.6,
+       6.7,
+       13.8
+      ],
+      "5": [
+       13.2,
+       9.7,
+       17.9
+      ],
+      "7": [
+       15.4,
+       11.5,
+       20.5
+      ],
+      "10": [
+       17.6,
+       13.4,
+       23.0
+      ],
+      "15": [
+       21.5,
+       16.4,
+       27.9
+      ]
+     },
+     "ref": "Table SSR58, p. 69",
+     "table": "Cumulative Percent Revision of Primary Hemi Stemmed Anatomic Shoulder Replacement by Humeral Head and Humeral Stem (Primary Diagnosis OA)"
+    },
+    "NJR": {
+     "label": "SMR[HH.Stand:H.NeckBody:H.Dia]",
+     "n": 282,
+     "dx": "Elective (all indications)",
+     "cpr": {
+      "1": [
+       1.45,
+       0.55,
+       3.82
+      ],
+      "3": [
+       5.09,
+       2.98,
+       8.62
+      ],
+      "5": [
+       6.58,
+       4.07,
+       10.56
+      ],
+      "7": [
+       6.58,
+       4.07,
+       10.56
+      ],
+      "10": [
+       6.58,
+       4.07,
+       10.56
+      ],
+      "13": [
+       6.58,
+       4.07,
+       10.56
+      ]
+     },
+     "ref": "Table 3.S10, p. 56",
+     "table": "KM estimates of cumulative revision by brand construct (Stemmed HHA)"
+    },
+    "NZJR": {
+     "label": "SMR",
+     "n": 416,
+     "nrev": 63,
+     "dx": "All diagnoses",
+     "rate": [
+      1.79,
+      1.37,
+      2.29
+     ],
+     "cy": 3521.0,
+     "ref": "Revision rate of individual shoulder prostheses, p. 112",
+     "table": "Revision rate of individual shoulder prostheses"
+    }
+   }
+  },
+  {
+   "id": "global-advantage-hemi",
+   "name": "Global Advantage / Global AP (stemmed hemi)",
+   "maker": "DePuy Synthes",
+   "group": "hemi",
+   "entries": {
+    "AOA": {
+     "label": "Global AP + Global AP",
+     "n": 168,
+     "nrev": 13,
+     "dx": "Osteoarthritis",
+     "cpr": {
+      "1": [
+       0.6,
+       0.1,
+       4.1
+      ],
+      "3": [
+       4.2,
+       2.0,
+       8.6
+      ],
+      "5": [
+       6.1,
+       3.3,
+       11.0
+      ],
+      "7": [
+       6.8,
+       3.8,
+       11.9
+      ],
+      "10": [
+       7.6,
+       4.4,
+       13.0
+      ]
+     },
+     "ref": "Table SSR58, p. 69",
+     "table": "Cumulative Percent Revision of Primary Hemi Stemmed Anatomic Shoulder Replacement by Humeral Head and Humeral Stem (Primary Diagnosis OA)"
+    },
+    "NJR": {
+     "label": "Global Advantage[HH.Stand:H.Standard]",
+     "n": 322,
+     "dx": "Elective (all indications)",
+     "cpr": {
+      "1": [
+       0.94,
+       0.3,
+       2.88
+      ],
+      "3": [
+       3.25,
+       1.76,
+       5.96
+      ],
+      "5": [
+       4.31,
+       2.53,
+       7.32
+      ],
+      "7": [
+       5.06,
+       3.08,
+       8.26
+      ],
+      "10": [
+       5.67,
+       3.48,
+       9.18
+      ],
+      "13": [
+       7.24,
+       4.47,
+       11.64
+      ]
+     },
+     "ref": "Table 3.S10, p. 56",
+     "table": "KM estimates of cumulative revision by brand construct (Stemmed HHA)",
+     "alts": [
+      {
+       "label": "Global AP[HH.Stand:H.Mod]",
+       "n": 254,
+       "dx": "Elective (all indications)",
+       "cpr": {
+        "1": [
+         1.19,
+         0.38,
+         3.63
+        ],
+        "3": [
+         8.06,
+         5.28,
+         12.22
+        ],
+        "5": [
+         9.34,
+         6.31,
+         13.73
+        ],
+        "7": [
+         10.38,
+         7.12,
+         15.0
+        ],
+        "10": [
+         11.55,
+         8.04,
+         16.47
+        ],
+        "13": [
+         18.92,
+         8.63,
+         38.59
+        ]
+       },
+       "ref": "Table 3.S10, p. 56",
+       "table": "KM estimates of cumulative revision by brand construct (Stemmed HHA)"
+      }
+     ]
+    },
+    "NZJR": {
+     "label": "Global Advantage",
+     "n": 450,
+     "nrev": 36,
+     "dx": "All diagnoses",
+     "rate": [
+      0.67,
+      0.47,
+      0.92
+     ],
+     "cy": 5405.4,
+     "ref": "Revision rate of individual shoulder prostheses, p. 111",
+     "table": "Revision rate of individual shoulder prostheses",
+     "alts": [
+      {
+       "label": "Global AP",
+       "n": 97,
+       "nrev": 7,
+       "dx": "All diagnoses",
+       "rate": [
+        0.85,
+        0.3,
+        1.66
+       ],
+       "cy": 826.9,
+       "ref": "Revision rate of individual shoulder prostheses, p. 112",
+       "table": "Revision rate of individual shoulder prostheses"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "aequalis-hemi",
+   "name": "Aequalis (stemmed hemi)",
+   "maker": "Stryker (Tornier)",
+   "group": "hemi",
+   "entries": {
+    "AOA": {
+     "label": "Aequalis + Aequalis",
+     "n": 140,
+     "nrev": 11,
+     "dx": "Osteoarthritis",
+     "cpr": {
+      "1": [
+       1.4,
+       0.4,
+       5.6
+      ],
+      "3": [
+       5.1,
+       2.5,
+       10.4
+      ],
+      "5": [
+       5.9,
+       3.0,
+       11.5
+      ],
+      "7": [
+       8.7,
+       4.9,
+       15.3
+      ],
+      "10": [
+       8.7,
+       4.9,
+       15.3
+      ]
+     },
+     "ref": "Table SSR58, p. 69",
+     "table": "Cumulative Percent Revision of Primary Hemi Stemmed Anatomic Shoulder Replacement by Humeral Head and Humeral Stem (Primary Diagnosis OA)"
+    },
+    "NZJR": {
+     "label": "Aequalis Cemented",
+     "n": 59,
+     "nrev": 6,
+     "dx": "All diagnoses",
+     "rate": [
+      0.74,
+      0.27,
+      1.61
+     ],
+     "cy": 812.1,
+     "ref": "Revision rate of individual shoulder prostheses, p. 111",
+     "table": "Revision rate of individual shoulder prostheses",
+     "alts": [
+      {
+       "label": "Aequalis Press-Fit",
+       "n": 46,
+       "nrev": 6,
+       "dx": "All diagnoses",
+       "rate": [
+        1.23,
+        0.45,
+        2.67
+       ],
+       "cy": 489.4,
+       "ref": "Revision rate of individual shoulder prostheses, p. 111",
+       "table": "Revision rate of individual shoulder prostheses"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "affinis-hemi",
+   "name": "Affinis Short (stemless hemi)",
+   "maker": "Mathys",
+   "group": "hemi",
+   "entries": {
+    "AOA": {
+     "label": "Affinis + Affinis",
+     "n": 86,
+     "nrev": 10,
+     "dx": "All diagnoses",
+     "cpr": {
+      "1": [
+       3.6,
+       1.2,
+       10.9
+      ],
+      "3": [
+       7.7,
+       3.5,
+       16.5
+      ],
+      "5": [
+       14.5,
+       8.0,
+       25.5
+      ],
+      "7": [
+       14.5,
+       8.0,
+       25.5
+      ]
+     },
+     "ref": "Table SSR39, p. 50",
+     "table": "Cumulative Percent Revision of Primary Hemi Stemless Anatomic Shoulder Replacement by Prosthesis Combination"
+    },
+    "NJR": {
+     "label": "Affinis[HH.Stand:H.Stemless]",
+     "n": 762,
+     "dx": "Elective (all indications)",
+     "cpr": {
+      "1": [
+       0.53,
+       0.2,
+       1.41
+      ],
+      "3": [
+       3.07,
+       2.03,
+       4.63
+      ],
+      "5": [
+       6.22,
+       4.61,
+       8.37
+      ],
+      "7": [
+       8.7,
+       6.71,
+       11.24
+      ],
+      "10": [
+       9.56,
+       7.32,
+       12.43
+      ]
+     },
+     "ref": "Table 3.S10, p. 56",
+     "table": "KM estimates of cumulative revision by brand construct (Stemless HHA)"
+    },
+    "LROI": {
+     "label": "Affinis Short",
+     "n": 123,
+     "nrev": 3,
+     "dx": "Osteoarthritis",
+     "cpr": {
+      "1": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "3": [
+       0.94,
+       0.0,
+       2.78
+      ],
+      "5": [
+       2.27,
+       0.0,
+       5.43
+      ]
+     },
+     "hospitals": 9,
+     "age": "69 (60 - 75)",
+     "types": {
+      "total": 2,
+      "major partial": 1,
+      "minor partial": 0,
+      "other": 0
+     },
+     "ref": "LROI table S075",
+     "table": "Cumulative revision percentages of primary shoulder hemiarthroplasties by prosthesis component of patients who underwent a hemi SA for osteoarthritis in the Netherlands in 2014-2025 (n=1,114)"
+    }
+   }
+  },
+  {
+   "id": "affinis-short",
+   "name": "Affinis Short",
+   "maker": "Mathys",
+   "group": "stemless",
+   "entries": {
+    "AOA": {
+     "label": "Affinis + Affinis",
+     "n": 3738,
+     "nrev": 146,
+     "dx": "All diagnoses",
+     "cpr": {
+      "1": [
+       1.7,
+       1.3,
+       2.2
+      ],
+      "2": [
+       2.9,
+       2.4,
+       3.5
+      ],
+      "3": [
+       3.7,
+       3.1,
+       4.4
+      ],
+      "4": [
+       4.1,
+       3.4,
+       4.9
+      ],
+      "5": [
+       4.4,
+       3.7,
+       5.2
+      ],
+      "6": [
+       4.7,
+       4.0,
+       5.6
+      ],
+      "7": [
+       5.0,
+       4.2,
+       5.9
+      ]
+     },
+     "ref": "Table SSR71, p. 79",
+     "table": "Cumulative Percent Revision of Primary Total Stemless Anatomic Shoulder Replacement by Prosthesis Combination",
+     "alts": [
+      {
+       "label": "Affinis + Global",
+       "n": 206,
+       "nrev": 2,
+       "dx": "All diagnoses",
+       "cpr": {
+        "1": [
+         0.5,
+         0.1,
+         3.7
+        ],
+        "2": [
+         0.5,
+         0.1,
+         3.7
+        ],
+        "3": [
+         1.3,
+         0.3,
+         5.1
+        ],
+        "4": [
+         1.3,
+         0.3,
+         5.1
+        ],
+        "5": [
+         1.3,
+         0.3,
+         5.1
+        ]
+       },
+       "ref": "Table SSR71, p. 79",
+       "table": "Cumulative Percent Revision of Primary Total Stemless Anatomic Shoulder Replacement by Prosthesis Combination"
+      }
+     ]
+    },
+    "NJR": {
+     "label": "Affinis[G.Ana:HH.Stand:H.Stemless]",
+     "n": 3451,
+     "dx": "Elective (all indications)",
+     "cpr": {
+      "1": [
+       0.48,
+       0.3,
+       0.79
+      ],
+      "3": [
+       1.25,
+       0.91,
+       1.72
+      ],
+      "5": [
+       1.81,
+       1.37,
+       2.39
+      ],
+      "7": [
+       2.63,
+       2.05,
+       3.38
+      ],
+      "10": [
+       3.46,
+       2.62,
+       4.55
+      ],
+      "13": [
+       3.97,
+       2.94,
+       5.34
+      ]
+     },
+     "ref": "Table 3.S10, p. 56",
+     "table": "KM estimates of cumulative revision by brand construct (Stemless TSR)"
+    },
+    "LROI": {
+     "label": "Affinis Short + Affinis",
+     "n": 223,
+     "nrev": 3,
+     "dx": "Osteoarthritis",
+     "cpr": {
+      "1": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "3": [
+       1.02,
+       0.0,
+       2.43
+      ],
+      "5": [
+       1.02,
+       0.0,
+       2.43
+      ],
+      "7": [
+       1.02,
+       0.0,
+       2.43
+      ]
+     },
+     "hospitals": 8,
+     "age": "70 (65 - 75)",
+     "types": {
+      "total": 2,
+      "major partial": 0,
+      "minor partial": 0,
+      "other": 1
+     },
+     "ref": "LROI table S049",
+     "table": "Cumulative revision percentages of primary anatomical total shoulder arthroplasties by prosthesis component combination of patients who underwent a ATSA for osteoarthritis in the Netherlands in 2014-2025 (n=5,689)",
+     "alts": [
+      {
+       "label": "Affinis Short + Affinis Vitamys",
+       "n": 200,
+       "nrev": 8,
+       "dx": "Osteoarthritis",
+       "cpr": {
+        "1": [
+         3.49,
+         0.74,
+         6.24
+        ],
+        "3": [
+         5.02,
+         1.59,
+         8.44
+        ]
+       },
+       "hospitals": 9,
+       "age": "62 (58 - 68)",
+       "types": {
+        "total": 5,
+        "major partial": 0,
+        "minor partial": 1,
+        "other": 2
+       },
+       "ref": "LROI table S049",
+       "table": "Cumulative revision percentages of primary anatomical total shoulder arthroplasties by prosthesis component combination of patients who underwent a ATSA for osteoarthritis in the Netherlands in 2014-2025 (n=5,689)"
+      }
+     ]
+    },
+    "NZJR": {
+     "label": "Affinis",
+     "n": 359,
+     "nrev": 6,
+     "dx": "All diagnoses",
+     "rate": [
+      0.45,
+      0.16,
+      0.97
+     ],
+     "cy": 1342.6,
+     "ref": "Revision rate of individual shoulder prostheses, p. 114",
+     "table": "Revision rate of individual shoulder prostheses",
+     "note": "listed by NZJR among total shoulders as \"Affinis\""
+    }
+   }
+  },
+  {
+   "id": "simpliciti",
+   "name": "Simpliciti",
+   "maker": "Stryker",
+   "group": "stemless",
+   "entries": {
+    "AOA": {
+     "label": "Simpliciti + Perform",
+     "n": 1660,
+     "nrev": 35,
+     "dx": "All diagnoses",
+     "cpr": {
+      "1": [
+       1.0,
+       0.6,
+       1.7
+      ],
+      "2": [
+       2.0,
+       1.3,
+       2.9
+      ],
+      "3": [
+       2.3,
+       1.6,
+       3.2
+      ],
+      "4": [
+       2.7,
+       1.9,
+       3.9
+      ],
+      "5": [
+       2.9,
+       2.0,
+       4.1
+      ],
+      "6": [
+       3.2,
+       2.2,
+       4.7
+      ],
+      "7": [
+       3.9,
+       2.5,
+       6.3
+      ]
+     },
+     "ref": "Table SSR71, p. 79",
+     "table": "Cumulative Percent Revision of Primary Total Stemless Anatomic Shoulder Replacement by Prosthesis Combination"
+    },
+    "NJR": {
+     "label": "Aequalis Perform+[G.Ana]: Simpliciti[HH.Stand]: Simpliciti[H.Stemless]",
+     "n": 1663,
+     "dx": "Elective (all indications)",
+     "cpr": {
+      "1": [
+       0.71,
+       0.4,
+       1.28
+      ],
+      "3": [
+       1.73,
+       1.16,
+       2.58
+      ],
+      "5": [
+       2.26,
+       1.54,
+       3.31
+      ],
+      "7": [
+       2.26,
+       1.54,
+       3.31
+      ],
+      "10": [
+       3.75,
+       2.35,
+       5.95
+      ]
+     },
+     "ref": "Table 3.S10, p. 56",
+     "table": "KM estimates of cumulative revision by brand construct (Stemless TSR)"
+    },
+    "LROI": {
+     "label": "Simpliciti Shoulder System + Aequalis Perform Pegged",
+     "n": 66,
+     "nrev": 3,
+     "dx": "Osteoarthritis",
+     "cpr": {
+      "1": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "hospitals": 7,
+     "age": "67 (62 - 72)",
+     "types": {
+      "total": 2,
+      "major partial": 0,
+      "minor partial": 0,
+      "other": 1
+     },
+     "ref": "LROI table S049",
+     "table": "Cumulative revision percentages of primary anatomical total shoulder arthroplasties by prosthesis component combination of patients who underwent a ATSA for osteoarthritis in the Netherlands in 2014-2025 (n=5,689)"
+    }
+   }
+  },
+  {
+   "id": "global-icon",
+   "name": "Global Icon",
+   "maker": "DePuy Synthes",
+   "group": "stemless",
+   "entries": {
+    "AOA": {
+     "label": "Global Icon + Global",
+     "n": 276,
+     "nrev": 7,
+     "dx": "All diagnoses",
+     "cpr": {
+      "1": [
+       1.3,
+       0.4,
+       3.8
+      ],
+      "2": [
+       2.7,
+       1.2,
+       6.0
+      ],
+      "3": [
+       3.3,
+       1.6,
+       6.9
+      ],
+      "4": [
+       3.3,
+       1.6,
+       6.9
+      ],
+      "5": [
+       3.3,
+       1.6,
+       6.9
+      ]
+     },
+     "ref": "Table SSR71, p. 79",
+     "table": "Cumulative Percent Revision of Primary Total Stemless Anatomic Shoulder Replacement by Prosthesis Combination"
+    },
+    "NJR": {
+     "label": "Global Anchor Peg[G.Ana]: Global ICON[HH. Stand]: Global ICON[H.Stemless]",
+     "n": 828,
+     "dx": "Elective (all indications)",
+     "cpr": {
+      "1": [
+       0.52,
+       0.2,
+       1.39
+      ],
+      "3": [
+       1.38,
+       0.71,
+       2.68
+      ],
+      "5": [
+       1.65,
+       0.87,
+       3.1
+      ],
+      "7": [
+       1.65,
+       0.87,
+       3.1
+      ]
+     },
+     "ref": "Table 3.S10, p. 56",
+     "table": "KM estimates of cumulative revision by brand construct (Stemless TSR)"
+    },
+    "LROI": {
+     "label": "GLOBAL ICON + Global APG+",
+     "n": 506,
+     "nrev": 24,
+     "dx": "Osteoarthritis",
+     "cpr": {
+      "1": [
+       1.37,
+       0.28,
+       2.46
+      ],
+      "3": [
+       6.8,
+       3.97,
+       9.63
+      ],
+      "5": [
+       8.1,
+       4.78,
+       11.42
+      ]
+     },
+     "hospitals": 21,
+     "age": "65 (58 - 70)",
+     "types": {
+      "total": 19,
+      "major partial": 1,
+      "minor partial": 3,
+      "other": 0
+     },
+     "ref": "LROI table S049",
+     "table": "Cumulative revision percentages of primary anatomical total shoulder arthroplasties by prosthesis component combination of patients who underwent a ATSA for osteoarthritis in the Netherlands in 2014-2025 (n=5,689)"
+    }
+   }
+  },
+  {
+   "id": "eclipse",
+   "name": "Eclipse",
+   "maker": "Arthrex",
+   "group": "stemless",
+   "entries": {
+    "NJR": {
+     "label": "Keeled Glenoid[G.Ana]: Eclipse[HH.Stand]: Eclipse[H.Stemless]",
+     "n": 421,
+     "dx": "Elective (all indications)",
+     "cpr": {
+      "1": [
+       0.24,
+       0.03,
+       1.67
+      ],
+      "3": [
+       1.42,
+       0.59,
+       3.4
+      ],
+      "5": [
+       1.77,
+       0.8,
+       3.93
+      ],
+      "7": [
+       2.32,
+       1.08,
+       4.96
+      ],
+      "10": [
+       6.02,
+       2.8,
+       12.69
+      ],
+      "13": [
+       14.53,
+       6.18,
+       32.05
+      ]
+     },
+     "ref": "Table 3.S10, p. 56",
+     "table": "KM estimates of cumulative revision by brand construct (Stemless TSR)",
+     "alts": [
+      {
+       "label": "Pegged Glenoid[G.Ana]: Eclipse[HH.Stand]: Eclipse[H.Stemless]",
+       "n": 261,
+       "dx": "Elective (all indications)",
+       "cpr": {
+        "1": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "3": [
+         3.49,
+         1.83,
+         6.6
+        ],
+        "5": [
+         4.7,
+         2.7,
+         8.14
+        ],
+        "7": [
+         8.72,
+         5.68,
+         13.28
+        ],
+        "10": [
+         9.77,
+         6.33,
+         14.93
+        ]
+       },
+       "ref": "Table 3.S10, p. 56",
+       "table": "KM estimates of cumulative revision by brand construct (Stemless TSR)"
+      },
+      {
+       "label": "Vaultlock[G.Ana]: Eclipse[HH.Stand]: Eclipse[H. Stemless]",
+       "n": 284,
+       "dx": "Elective (all indications)",
+       "cpr": {
+        "1": [
+         0.36,
+         0.05,
+         2.54
+        ],
+        "3": [
+         1.55,
+         0.49,
+         4.84
+        ],
+        "5": [
+         1.55,
+         0.49,
+         4.84
+        ]
+       },
+       "ref": "Table 3.S10, p. 56",
+       "table": "KM estimates of cumulative revision by brand construct (Stemless TSR)"
+      }
+     ]
+    },
+    "NZJR": {
+     "label": "Arthrex Eclipse",
+     "n": 42,
+     "nrev": 1,
+     "dx": "All diagnoses",
+     "rate": [
+      0.8,
+      0.02,
+      4.45
+     ],
+     "cy": 125.3,
+     "ref": "Revision rate of individual shoulder prostheses, p. 114",
+     "table": "Revision rate of individual shoulder prostheses"
+    }
+   }
+  },
+  {
+   "id": "nano",
+   "name": "Comprehensive Nano",
+   "maker": "Zimmer Biomet",
+   "group": "stemless",
+   "entries": {
+    "NJR": {
+     "label": "Comprehensive[G.Peg]: Comprehensive[G.Ana]: Versa-Dial[HH.Stand]: Nano[H.Stemless]",
+     "n": 947,
+     "dx": "Elective (all indications)",
+     "cpr": {
+      "1": [
+       1.06,
+       0.57,
+       1.96
+      ],
+      "3": [
+       2.62,
+       1.74,
+       3.92
+      ],
+      "5": [
+       3.83,
+       2.67,
+       5.48
+      ],
+      "7": [
+       3.83,
+       2.67,
+       5.48
+      ],
+      "10": [
+       5.32,
+       3.52,
+       8.01
+      ]
+     },
+     "ref": "Table 3.S10, p. 56",
+     "table": "KM estimates of cumulative revision by brand construct (Stemless TSR)",
+     "alts": [
+      {
+       "label": "Alliance[G.Ana]: Versa-Dial[HH.Stand]: Nano[H. Stemless]",
+       "n": 318,
+       "dx": "Elective (all indications)",
+       "cpr": {
+        "1": [
+         0.0,
+         0.0,
+         0.0
+        ]
+       },
+       "ref": "Table 3.S10, p. 56",
+       "table": "KM estimates of cumulative revision by brand construct (Stemless TSR)"
+      }
+     ]
+    },
+    "LROI": {
+     "label": "COMPREHENSIVE NANO + COMPREHENSIVE",
+     "n": 143,
+     "nrev": 5,
+     "dx": "Osteoarthritis",
+     "cpr": {
+      "1": [
+       1.41,
+       0.0,
+       3.34
+      ],
+      "3": [
+       2.14,
+       0.0,
+       4.53
+      ],
+      "5": [
+       3.03,
+       0.09,
+       5.98
+      ],
+      "7": [
+       3.03,
+       0.09,
+       5.98
+      ]
+     },
+     "hospitals": 13,
+     "age": "66 (61 - 74)",
+     "types": {
+      "total": 3,
+      "major partial": 0,
+      "minor partial": 0,
+      "other": 2
+     },
+     "ref": "LROI table S049",
+     "table": "Cumulative revision percentages of primary anatomical total shoulder arthroplasties by prosthesis component combination of patients who underwent a ATSA for osteoarthritis in the Netherlands in 2014-2025 (n=5,689)",
+     "note": "No reported use of this combination in the Netherlands in 2025"
+    }
+   }
+  },
+  {
+   "id": "smr-stemless",
+   "name": "SMR Stemless",
+   "maker": "Lima / Enovis",
+   "group": "stemless",
+   "entries": {
+    "AOA": {
+     "label": "SMR + SMR",
+     "n": 60,
+     "nrev": 7,
+     "dx": "All diagnoses",
+     "cpr": {
+      "1": [
+       3.4,
+       0.9,
+       12.9
+      ],
+      "2": [
+       6.8,
+       2.6,
+       17.2
+      ],
+      "3": [
+       8.6,
+       3.7,
+       19.4
+      ],
+      "4": [
+       8.6,
+       3.7,
+       19.4
+      ],
+      "5": [
+       8.6,
+       3.7,
+       19.4
+      ],
+      "6": [
+       8.6,
+       3.7,
+       19.4
+      ],
+      "7": [
+       11.6,
+       5.2,
+       24.8
+      ]
+     },
+     "ref": "Table SSR71, p. 79",
+     "table": "Cumulative Percent Revision of Primary Total Stemless Anatomic Shoulder Replacement by Prosthesis Combination"
+    },
+    "NJR": {
+     "label": "SMR[G.Ana:HH.Stand:H.Stemless]",
+     "n": 341,
+     "dx": "Elective (all indications)",
+     "cpr": {
+      "1": [
+       1.73,
+       0.72,
+       4.14
+      ],
+      "3": [
+       2.86,
+       1.33,
+       6.09
+      ],
+      "5": [
+       4.53,
+       1.9,
+       10.58
+      ]
+     },
+     "ref": "Table 3.S10, p. 56",
+     "table": "KM estimates of cumulative revision by brand construct (Stemless TSR)"
+    },
+    "LROI": {
+     "label": "SMR Stemless + SMR uncemented glenoid",
+     "n": 81,
+     "nrev": 14,
+     "dx": "Osteoarthritis",
+     "cpr": {
+      "1": [
+       3.7,
+       0.0,
+       7.82
+      ],
+      "3": [
+       12.36,
+       5.19,
+       19.54
+      ],
+      "5": [
+       15.16,
+       7.24,
+       23.08
+      ]
+     },
+     "hospitals": 8,
+     "age": "61 (56 - 67)",
+     "types": {
+      "total": 2,
+      "major partial": 10,
+      "minor partial": 0,
+      "other": 2
+     },
+     "ref": "LROI table S049",
+     "table": "Cumulative revision percentages of primary anatomical total shoulder arthroplasties by prosthesis component combination of patients who underwent a ATSA for osteoarthritis in the Netherlands in 2014-2025 (n=5,689)",
+     "note": "No reported use of this combination in the Netherlands in 2025",
+     "alts": [
+      {
+       "label": "SMR Stemless + SMR TT hybrid glenoid",
+       "n": 224,
+       "nrev": 1,
+       "dx": "Osteoarthritis",
+       "cpr": {
+        "1": [
+         0.6,
+         0.0,
+         1.76
+        ]
+       },
+       "hospitals": 11,
+       "age": "66 (60 - 72)",
+       "types": {
+        "total": 1,
+        "major partial": 0,
+        "minor partial": 0,
+        "other": 0
+       },
+       "ref": "LROI table S049",
+       "table": "Cumulative revision percentages of primary anatomical total shoulder arthroplasties by prosthesis component combination of patients who underwent a ATSA for osteoarthritis in the Netherlands in 2014-2025 (n=5,689)"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sidus",
+   "name": "Sidus",
+   "maker": "Zimmer Biomet",
+   "group": "stemless",
+   "entries": {
+    "NJR": {
+     "label": "Comprehensive[G.Peg]: Comprehensive[G.Ana]: Sidus[HH.Stand]: Sidus[H.Stemless]",
+     "n": 299,
+     "dx": "Elective (all indications)",
+     "cpr": {
+      "1": [
+       1.69,
+       0.71,
+       4.01
+      ],
+      "3": [
+       4.11,
+       2.35,
+       7.12
+      ],
+      "5": [
+       4.65,
+       2.71,
+       7.94
+      ],
+      "7": [
+       6.94,
+       3.83,
+       12.42
+      ]
+     },
+     "ref": "Table 3.S10, p. 56",
+     "table": "KM estimates of cumulative revision by brand construct (Stemless TSR)"
+    },
+    "LROI": {
+     "label": "Sidus Baseplate + Anatomical Shoulder Glenoids",
+     "n": 104,
+     "nrev": 15,
+     "dx": "Osteoarthritis",
+     "cpr": {
+      "1": [
+       0.96,
+       0.0,
+       2.84
+      ],
+      "3": [
+       9.08,
+       3.42,
+       14.75
+      ],
+      "5": [
+       10.35,
+       4.25,
+       16.45
+      ]
+     },
+     "hospitals": 6,
+     "age": "63 (55 - 68)",
+     "types": {
+      "total": 13,
+      "major partial": 1,
+      "minor partial": 1,
+      "other": 0
+     },
+     "ref": "LROI table S049",
+     "table": "Cumulative revision percentages of primary anatomical total shoulder arthroplasties by prosthesis component combination of patients who underwent a ATSA for osteoarthritis in the Netherlands in 2014-2025 (n=5,689)",
+     "note": "No reported use of this combination in the Netherlands in 2025"
+    }
+   }
+  },
+  {
+   "id": "equinoxe-stemless",
+   "name": "Equinoxe Stemless",
+   "maker": "Exactech",
+   "group": "stemless",
+   "entries": {
+    "AOA": {
+     "label": "Equinoxe + Equinoxe",
+     "n": 128,
+     "nrev": 7,
+     "dx": "All diagnoses",
+     "cpr": {
+      "1": [
+       1.7,
+       0.4,
+       6.6
+      ],
+      "2": [
+       2.9,
+       0.9,
+       8.9
+      ]
+     },
+     "ref": "Table SSR71, p. 79",
+     "table": "Cumulative Percent Revision of Primary Total Stemless Anatomic Shoulder Replacement by Prosthesis Combination"
+    },
+    "NJR": {
+     "label": "Equinoxe[G.Ana:HH.Stand:H.Stemless]",
+     "n": 494,
+     "dx": "Elective (all indications)",
+     "cpr": {
+      "1": [
+       1.3,
+       0.54,
+       3.11
+      ],
+      "3": [
+       2.78,
+       1.34,
+       5.71
+      ]
+     },
+     "ref": "Table 3.S10, p. 56",
+     "table": "KM estimates of cumulative revision by brand construct (Stemless TSR)"
+    }
+   }
+  },
+  {
+   "id": "ascend-flex-tsa",
+   "name": "Ascend Flex (anatomic)",
+   "maker": "Stryker",
+   "group": "tsa",
+   "entries": {
+    "AOA": {
+     "label": "Ascend Flex + Perform",
+     "n": 1526,
+     "nrev": 57,
+     "dx": "Osteoarthritis",
+     "cpr": {
+      "1": [
+       1.0,
+       0.6,
+       1.6
+      ],
+      "3": [
+       2.3,
+       1.6,
+       3.3
+      ],
+      "5": [
+       3.3,
+       2.4,
+       4.5
+      ],
+      "7": [
+       4.9,
+       3.7,
+       6.5
+      ],
+      "10": [
+       7.6,
+       5.4,
+       10.8
+      ]
+     },
+     "ref": "Table SSR131, p. 140",
+     "table": "Cumulative Percent Revision of Primary Total Stemmed Anatomic Shoulder Replacement by Prosthesis Combination (Primary Diagnosis OA)"
+    },
+    "NJR": {
+     "label": "Aequalis Perform+[G.Ana]: Ascend Flex[HH. Stand]: Ascend Flex[H.Standard]",
+     "n": 2821,
+     "dx": "Elective (all indications)",
+     "cpr": {
+      "1": [
+       0.3,
+       0.15,
+       0.59
+      ],
+      "3": [
+       1.49,
+       1.07,
+       2.07
+      ],
+      "5": [
+       2.22,
+       1.66,
+       2.96
+      ],
+      "7": [
+       2.61,
+       1.96,
+       3.47
+      ],
+      "10": [
+       4.86,
+       3.43,
+       6.87
+      ]
+     },
+     "ref": "Table 3.S10, p. 57",
+     "table": "KM estimates of cumulative revision by brand construct (Stemmed TSR)"
+    },
+    "LROI": {
+     "label": "Aequalis Ascend Flex + Aequalis Perform Keeled",
+     "n": 969,
+     "nrev": 15,
+     "dx": "Osteoarthritis",
+     "cpr": {
+      "1": [
+       0.33,
+       0.0,
+       0.69
+      ],
+      "3": [
+       1.52,
+       0.66,
+       2.38
+      ],
+      "5": [
+       1.52,
+       0.66,
+       2.38
+      ],
+      "7": [
+       3.01,
+       1.11,
+       4.9
+      ]
+     },
+     "hospitals": 25,
+     "age": "69 (62 - 73)",
+     "types": {
+      "total": 7,
+      "major partial": 7,
+      "minor partial": 1,
+      "other": 0
+     },
+     "ref": "LROI table S049",
+     "table": "Cumulative revision percentages of primary anatomical total shoulder arthroplasties by prosthesis component combination of patients who underwent a ATSA for osteoarthritis in the Netherlands in 2014-2025 (n=5,689)",
+     "alts": [
+      {
+       "label": "Aequalis Ascend Flex + Aequalis Perform Pegged",
+       "n": 439,
+       "nrev": 22,
+       "dx": "Osteoarthritis",
+       "cpr": {
+        "1": [
+         1.21,
+         0.15,
+         2.27
+        ],
+        "3": [
+         5.2,
+         2.76,
+         7.65
+        ],
+        "5": [
+         5.73,
+         3.09,
+         8.37
+        ],
+        "7": [
+         7.86,
+         4.35,
+         11.38
+        ]
+       },
+       "hospitals": 24,
+       "age": "67 (61 - 73)",
+       "types": {
+        "total": 9,
+        "major partial": 9,
+        "minor partial": 3,
+        "other": 1
+       },
+       "ref": "LROI table S049",
+       "table": "Cumulative revision percentages of primary anatomical total shoulder arthroplasties by prosthesis component combination of patients who underwent a ATSA for osteoarthritis in the Netherlands in 2014-2025 (n=5,689)"
+      },
+      {
+       "label": "Aequalis Ascend Flex + Aequalis Spherical Glenoid",
+       "n": 170,
+       "nrev": 19,
+       "dx": "Osteoarthritis",
+       "cpr": {
+        "1": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "3": [
+         4.17,
+         1.15,
+         7.2
+        ],
+        "5": [
+         7.22,
+         3.28,
+         11.15
+        ],
+        "7": [
+         9.77,
+         5.22,
+         14.33
+        ]
+       },
+       "hospitals": 16,
+       "age": "67 (60 - 73)",
+       "types": {
+        "total": 5,
+        "major partial": 11,
+        "minor partial": 1,
+        "other": 2
+       },
+       "ref": "LROI table S049",
+       "table": "Cumulative revision percentages of primary anatomical total shoulder arthroplasties by prosthesis component combination of patients who underwent a ATSA for osteoarthritis in the Netherlands in 2014-2025 (n=5,689)",
+       "note": "No reported use of this combination in the Netherlands in 2025"
+      }
+     ]
+    },
+    "NZJR": {
+     "label": "Aequalis Ascend Flex",
+     "n": 377,
+     "nrev": 12,
+     "dx": "All diagnoses",
+     "rate": [
+      0.45,
+      0.23,
+      0.79
+     ],
+     "cy": 2666.0,
+     "ref": "Revision rate of individual shoulder prostheses, p. 114",
+     "table": "Revision rate of individual shoulder prostheses"
+    }
+   }
+  },
+  {
+   "id": "global-unite-tsa",
+   "name": "Global Unite (anatomic)",
+   "maker": "DePuy Synthes",
+   "group": "tsa",
+   "entries": {
+    "AOA": {
+     "label": "Global Unite + Global",
+     "n": 1327,
+     "nrev": 39,
+     "dx": "Osteoarthritis",
+     "cpr": {
+      "1": [
+       1.2,
+       0.7,
+       1.9
+      ],
+      "3": [
+       2.0,
+       1.3,
+       2.9
+      ],
+      "5": [
+       2.7,
+       1.9,
+       3.8
+      ],
+      "7": [
+       3.5,
+       2.5,
+       4.8
+      ],
+      "10": [
+       3.7,
+       2.7,
+       5.1
+      ]
+     },
+     "ref": "Table SSR131, p. 140",
+     "table": "Cumulative Percent Revision of Primary Total Stemmed Anatomic Shoulder Replacement by Prosthesis Combination (Primary Diagnosis OA)"
+    },
+    "NJR": {
+     "label": "Global Anchor Peg[G.Ana]: Global Unite[HH. Stand]: Global Unite[H.NeckBody]: Global Unite[H.Mod]",
+     "n": 670,
+     "dx": "Elective (all indications)",
+     "cpr": {
+      "1": [
+       0.76,
+       0.32,
+       1.82
+      ],
+      "3": [
+       2.43,
+       1.47,
+       4.0
+      ],
+      "5": [
+       3.01,
+       1.9,
+       4.75
+      ],
+      "7": [
+       3.46,
+       2.23,
+       5.33
+      ],
+      "10": [
+       3.79,
+       2.46,
+       5.82
+      ]
+     },
+     "ref": "Table 3.S10, p. 57",
+     "table": "KM estimates of cumulative revision by brand construct (Stemmed TSR)",
+     "alts": [
+      {
+       "label": "Global Anchor Peg[G.Ana]: Global Unite[HH. Stand]: Global AP[H.Mod]",
+       "n": 252,
+       "dx": "Elective (all indications)",
+       "cpr": {
+        "1": [
+         0.79,
+         0.2,
+         3.14
+        ],
+        "3": [
+         1.22,
+         0.4,
+         3.75
+        ],
+        "5": [
+         2.38,
+         0.98,
+         5.71
+        ],
+        "7": [
+         2.38,
+         0.98,
+         5.71
+        ]
+       },
+       "ref": "Table 3.S10, p. 57",
+       "table": "KM estimates of cumulative revision by brand construct (Stemmed TSR)"
+      }
+     ]
+    },
+    "LROI": {
+     "label": "Global Unite + Global APG+",
+     "n": 488,
+     "nrev": 21,
+     "dx": "Osteoarthritis",
+     "cpr": {
+      "1": [
+       1.7,
+       0.53,
+       2.87
+      ],
+      "3": [
+       3.81,
+       2.03,
+       5.59
+      ],
+      "5": [
+       4.46,
+       2.47,
+       6.44
+      ],
+      "7": [
+       4.84,
+       2.73,
+       6.95
+      ]
+     },
+     "hospitals": 20,
+     "age": "67 (61 - 73)",
+     "types": {
+      "total": 9,
+      "major partial": 8,
+      "minor partial": 2,
+      "other": 2
+     },
+     "ref": "LROI table S049",
+     "table": "Cumulative revision percentages of primary anatomical total shoulder arthroplasties by prosthesis component combination of patients who underwent a ATSA for osteoarthritis in the Netherlands in 2014-2025 (n=5,689)"
+    },
+    "NZJR": {
+     "label": "Global Unite",
+     "n": 354,
+     "nrev": 17,
+     "dx": "All diagnoses",
+     "rate": [
+      0.86,
+      0.5,
+      1.38
+     ],
+     "cy": 1969.0,
+     "ref": "Revision rate of individual shoulder prostheses, p. 114",
+     "table": "Revision rate of individual shoulder prostheses"
+    }
+   }
+  },
+  {
+   "id": "global-ap-tsa",
+   "name": "Global AP / Advantage (anatomic)",
+   "maker": "DePuy Synthes",
+   "group": "tsa",
+   "entries": {
+    "NJR": {
+     "label": "Global Anchor Peg[G.Ana]: Global AP[HH. Stand]: Global AP[H.Mod]",
+     "n": 1105,
+     "dx": "Elective (all indications)",
+     "cpr": {
+      "1": [
+       0.36,
+       0.14,
+       0.97
+      ],
+      "3": [
+       1.28,
+       0.76,
+       2.16
+      ],
+      "5": [
+       1.76,
+       1.13,
+       2.75
+      ],
+      "7": [
+       2.17,
+       1.45,
+       3.25
+      ],
+      "10": [
+       2.99,
+       2.07,
+       4.31
+      ],
+      "13": [
+       3.31,
+       2.26,
+       4.84
+      ]
+     },
+     "ref": "Table 3.S10, p. 57",
+     "table": "KM estimates of cumulative revision by brand construct (Stemmed TSR)",
+     "alts": [
+      {
+       "label": "Global[G.Ana]: Global Advantage[HH.Stand]: Global Advantage[H.Standard]",
+       "n": 591,
+       "dx": "Elective (all indications)",
+       "cpr": {
+        "1": [
+         0.51,
+         0.16,
+         1.57
+        ],
+        "3": [
+         1.36,
+         0.68,
+         2.71
+        ],
+        "5": [
+         2.25,
+         1.31,
+         3.84
+        ],
+        "7": [
+         2.25,
+         1.31,
+         3.84
+        ],
+        "10": [
+         3.52,
+         2.15,
+         5.75
+        ],
+        "13": [
+         6.17,
+         3.19,
+         11.76
+        ]
+       },
+       "ref": "Table 3.S10, p. 57",
+       "table": "KM estimates of cumulative revision by brand construct (Stemmed TSR)"
+      },
+      {
+       "label": "Global Anchor Peg[G.Ana]: Global Advantage[HH. Stand]: Global Advantage[H.Standard]",
+       "n": 337,
+       "dx": "Elective (all indications)",
+       "cpr": {
+        "1": [
+         0.3,
+         0.04,
+         2.11
+        ],
+        "3": [
+         2.15,
+         1.03,
+         4.46
+        ],
+        "5": [
+         2.89,
+         1.51,
+         5.51
+        ],
+        "7": [
+         2.89,
+         1.51,
+         5.51
+        ],
+        "10": [
+         3.59,
+         1.88,
+         6.78
+        ],
+        "13": [
+         5.22,
+         2.46,
+         10.91
+        ]
+       },
+       "ref": "Table 3.S10, p. 57",
+       "table": "KM estimates of cumulative revision by brand construct (Stemmed TSR)"
+      }
+     ]
+    },
+    "LROI": {
+     "label": "Global AP + Global APG+",
+     "n": 381,
+     "nrev": 24,
+     "dx": "Osteoarthritis",
+     "cpr": {
+      "1": [
+       1.05,
+       0.03,
+       2.08
+      ],
+      "3": [
+       3.44,
+       1.6,
+       5.28
+      ],
+      "5": [
+       5.13,
+       2.88,
+       7.38
+      ],
+      "7": [
+       5.79,
+       3.38,
+       8.2
+      ],
+      "10": [
+       7.36,
+       4.39,
+       10.33
+      ]
+     },
+     "hospitals": 16,
+     "age": "66 (60 - 71)",
+     "types": {
+      "total": 18,
+      "major partial": 2,
+      "minor partial": 1,
+      "other": 1
+     },
+     "ref": "LROI table S049",
+     "table": "Cumulative revision percentages of primary anatomical total shoulder arthroplasties by prosthesis component combination of patients who underwent a ATSA for osteoarthritis in the Netherlands in 2014-2025 (n=5,689)",
+     "note": "No reported use of this combination in the Netherlands in 2025"
+    },
+    "NZJR": {
+     "label": "Global AP",
+     "n": 555,
+     "nrev": 24,
+     "dx": "All diagnoses",
+     "rate": [
+      0.44,
+      0.28,
+      0.66
+     ],
+     "cy": 5450.5,
+     "ref": "Revision rate of individual shoulder prostheses, p. 114",
+     "table": "Revision rate of individual shoulder prostheses",
+     "alts": [
+      {
+       "label": "Global Advantage",
+       "n": 501,
+       "nrev": 36,
+       "dx": "All diagnoses",
+       "rate": [
+        0.6,
+        0.42,
+        0.83
+       ],
+       "cy": 6015.1,
+       "ref": "Revision rate of individual shoulder prostheses, p. 114",
+       "table": "Revision rate of individual shoulder prostheses"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "comprehensive-tsa",
+   "name": "Comprehensive (anatomic)",
+   "maker": "Zimmer Biomet",
+   "group": "tsa",
+   "entries": {
+    "AOA": {
+     "label": "Comprehensive + Comprehensive",
+     "n": 937,
+     "nrev": 63,
+     "dx": "Osteoarthritis",
+     "cpr": {
+      "1": [
+       3.7,
+       2.7,
+       5.2
+      ],
+      "3": [
+       5.1,
+       3.9,
+       6.7
+      ],
+      "5": [
+       5.9,
+       4.5,
+       7.6
+      ],
+      "7": [
+       6.4,
+       5.0,
+       8.3
+      ],
+      "10": [
+       7.8,
+       6.0,
+       10.0
+      ]
+     },
+     "ref": "Table SSR131, p. 140",
+     "table": "Cumulative Percent Revision of Primary Total Stemmed Anatomic Shoulder Replacement by Prosthesis Combination (Primary Diagnosis OA)"
+    },
+    "NJR": {
+     "label": "Comprehensive[G.Peg]: Comprehensive[G.Ana]: Versa-Dial[HH.Stand]: Comprehensive[H.Standard]",
+     "n": 1392,
+     "dx": "Elective (all indications)",
+     "cpr": {
+      "1": [
+       1.87,
+       1.28,
+       2.74
+      ],
+      "3": [
+       4.21,
+       3.25,
+       5.43
+      ],
+      "5": [
+       5.41,
+       4.28,
+       6.83
+      ],
+      "7": [
+       5.52,
+       4.38,
+       6.96
+      ],
+      "10": [
+       5.71,
+       4.52,
+       7.21
+      ],
+      "13": [
+       6.96,
+       5.08,
+       9.49
+      ]
+     },
+     "ref": "Table 3.S10, p. 57",
+     "table": "KM estimates of cumulative revision by brand construct (Stemmed TSR)"
+    },
+    "NZJR": {
+     "label": "Comprehensive",
+     "n": 98,
+     "nrev": 5,
+     "dx": "All diagnoses",
+     "rate": [
+      1.07,
+      0.35,
+      2.49
+     ],
+     "cy": 468.0,
+     "ref": "Revision rate of individual shoulder prostheses, p. 114",
+     "table": "Revision rate of individual shoulder prostheses"
+    }
+   }
+  },
+  {
+   "id": "equinoxe-tsa",
+   "name": "Equinoxe (anatomic)",
+   "maker": "Exactech",
+   "group": "tsa",
+   "entries": {
+    "AOA": {
+     "label": "Equinoxe + Equinoxe",
+     "n": 747,
+     "nrev": 100,
+     "dx": "Osteoarthritis",
+     "cpr": {
+      "1": [
+       3.0,
+       2.0,
+       4.5
+      ],
+      "3": [
+       6.1,
+       4.6,
+       8.1
+      ],
+      "5": [
+       9.4,
+       7.4,
+       12.0
+      ],
+      "7": [
+       14.1,
+       11.3,
+       17.4
+      ],
+      "10": [
+       24.6,
+       19.5,
+       30.8
+      ]
+     },
+     "ref": "Table SSR131, p. 140",
+     "table": "Cumulative Percent Revision of Primary Total Stemmed Anatomic Shoulder Replacement by Prosthesis Combination (Primary Diagnosis OA)"
+    },
+    "NJR": {
+     "label": "Equinoxe[G.Ana:HH.Stand:H.Mod]",
+     "n": 1691,
+     "dx": "Elective (all indications)",
+     "cpr": {
+      "1": [
+       1.62,
+       1.11,
+       2.35
+      ],
+      "3": [
+       3.94,
+       3.09,
+       5.02
+      ],
+      "5": [
+       5.26,
+       4.24,
+       6.51
+      ],
+      "7": [
+       7.48,
+       6.17,
+       9.06
+      ],
+      "10": [
+       11.37,
+       9.32,
+       13.82
+      ],
+      "13": [
+       13.69,
+       10.83,
+       17.24
+      ]
+     },
+     "ref": "Table 3.S10, p. 57",
+     "table": "KM estimates of cumulative revision by brand construct (Stemmed TSR)"
+    },
+    "NZJR": {
+     "label": "Equinoxe",
+     "n": 72,
+     "nrev": 2,
+     "dx": "All diagnoses",
+     "rate": [
+      1.21,
+      0.15,
+      4.39
+     ],
+     "cy": 164.7,
+     "ref": "Revision rate of individual shoulder prostheses, p. 114",
+     "table": "Revision rate of individual shoulder prostheses"
+    }
+   }
+  },
+  {
+   "id": "smr-tsa",
+   "name": "SMR (anatomic)",
+   "maker": "Lima / Enovis",
+   "group": "tsa",
+   "entries": {
+    "AOA": {
+     "label": "SMR + SMR",
+     "n": 562,
+     "nrev": 37,
+     "dx": "Osteoarthritis",
+     "cpr": {
+      "1": [
+       2.4,
+       1.4,
+       4.1
+      ],
+      "3": [
+       4.9,
+       3.4,
+       7.1
+      ],
+      "5": [
+       5.5,
+       3.9,
+       7.9
+      ],
+      "7": [
+       6.3,
+       4.5,
+       8.8
+      ],
+      "10": [
+       6.9,
+       4.9,
+       9.5
+      ],
+      "14": [
+       7.8,
+       5.6,
+       10.8
+      ]
+     },
+     "ref": "Table SSR131, p. 140",
+     "table": "Cumulative Percent Revision of Primary Total Stemmed Anatomic Shoulder Replacement by Prosthesis Combination (Primary Diagnosis OA)"
+    },
+    "NJR": {
+     "label": "SMR[G.BP:G.Lin:HH.Stand:H.NeckBody:H.Dia]",
+     "n": 491,
+     "dx": "Elective (all indications)",
+     "cpr": {
+      "1": [
+       4.57,
+       3.03,
+       6.86
+      ],
+      "3": [
+       8.55,
+       6.34,
+       11.47
+      ],
+      "5": [
+       10.77,
+       8.24,
+       14.02
+      ],
+      "7": [
+       11.58,
+       8.93,
+       14.94
+      ],
+      "10": [
+       14.53,
+       11.27,
+       18.64
+      ],
+      "13": [
+       15.54,
+       11.89,
+       20.17
+      ]
+     },
+     "ref": "Table 3.S10, p. 57",
+     "table": "KM estimates of cumulative revision by brand construct (Stemmed TSR)"
+    },
+    "LROI": {
+     "label": "SMR stem Cementless + SMR uncemented glenoid",
+     "n": 56,
+     "nrev": 11,
+     "dx": "Osteoarthritis",
+     "cpr": {
+      "1": [
+       1.79,
+       0.0,
+       5.25
+      ],
+      "3": [
+       9.03,
+       1.48,
+       16.58
+      ]
+     },
+     "hospitals": 5,
+     "age": "69 (62 - 73)",
+     "types": {
+      "total": 1,
+      "major partial": 9,
+      "minor partial": 0,
+      "other": 1
+     },
+     "ref": "LROI table S049",
+     "table": "Cumulative revision percentages of primary anatomical total shoulder arthroplasties by prosthesis component combination of patients who underwent a ATSA for osteoarthritis in the Netherlands in 2014-2025 (n=5,689)",
+     "note": "No reported use of this combination in the Netherlands in 2025"
+    }
+   }
+  },
+  {
+   "id": "epoca",
+   "name": "Epoca",
+   "maker": "DePuy Synthes (Synthes)",
+   "group": "tsa",
+   "entries": {
+    "NJR": {
+     "label": "Epoca[G.Ana:HH.Stand:H.Mod]",
+     "n": 320,
+     "dx": "Elective (all indications)",
+     "cpr": {
+      "1": [
+       0.31,
+       0.04,
+       2.2
+      ],
+      "3": [
+       1.28,
+       0.48,
+       3.38
+      ],
+      "5": [
+       1.95,
+       0.88,
+       4.29
+      ],
+      "7": [
+       2.32,
+       1.11,
+       4.81
+      ],
+      "10": [
+       4.51,
+       2.56,
+       7.87
+      ],
+      "13": [
+       7.28,
+       4.39,
+       11.94
+      ]
+     },
+     "ref": "Table 3.S10, p. 57",
+     "table": "KM estimates of cumulative revision by brand construct (Stemmed TSR)"
+    }
+   }
+  },
+  {
+   "id": "affinis-tsa",
+   "name": "Affinis (stemmed anatomic)",
+   "maker": "Mathys",
+   "group": "tsa",
+   "entries": {
+    "AOA": {
+     "label": "Affinis + Affinis",
+     "n": 208,
+     "nrev": 22,
+     "dx": "Osteoarthritis",
+     "cpr": {
+      "1": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "3": [
+       2.1,
+       0.8,
+       5.6
+      ],
+      "5": [
+       5.0,
+       2.6,
+       9.4
+      ],
+      "7": [
+       6.2,
+       3.5,
+       10.9
+      ],
+      "10": [
+       8.8,
+       5.4,
+       14.2
+      ],
+      "14": [
+       14.2,
+       9.3,
+       21.2
+      ]
+     },
+     "ref": "Table SSR131, p. 140",
+     "table": "Cumulative Percent Revision of Primary Total Stemmed Anatomic Shoulder Replacement by Prosthesis Combination (Primary Diagnosis OA)"
+    }
+   }
+  }
+ ]
+}

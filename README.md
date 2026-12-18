@@ -185,6 +185,32 @@ shoulder-muscle model is licence-gated and has no in-browser build. So the app r
 * fat fraction is compared with the mean 3D fat fraction per Goutallier grade (Werthel 2022). These are group means,
   not validated cut-offs, and the app says so.
 
+## Implant comparison (registry survivorship)
+
+*Implant comparison* (top bar, or the *Implants* tab beside a study) shows revision of the most-used shoulder implants
+in every national registry that publishes implant-level results, each from its latest report, in four tables:
+stemmed reverse, hemiarthroplasty (stemmed, stemless and resurfacing, pyrocarbon included), stemless anatomic and
+stemmed anatomic. In each table, separately for each registry, the lowest revision at the chosen time is green, the
+next two blue and the highest three red; implants with fewer than 100 procedures are shown but not ranked. Hover a cell
+for the registry's own figures (procedures, revisions, cumulative revision with 95% CI at every reported year,
+alternative constructs, source table); click it to add that curve to a survivorship plot shared by all registries.
+
+| Registry | Source used | Measure |
+|---|---|---|
+| AOANJRR (Australia) | Shoulder Replacement in Australia, 2026 supplementary report | KM cumulative percent revision by prosthesis combination, OA |
+| NJR (UK) | 23rd Annual Report 2026, Shoulders, Table 3.S10 | KM cumulative revision by brand construct, elective |
+| LROI (Netherlands) | 2026 online report, read from its JSON data feed | KM cumulative revision by component combination, OA |
+| NZJR (New Zealand) | Twenty-Six Year Report (Nov 2025) | revisions per 100 component-years (drawn as a constant-rate curve) |
+| NAR (Norway) | Fevang et al., Acta Orthop 2024 (registry data 2007–2022; the annual report has no brand survival) | KM survival by brand, reverse only |
+
+Sweden (SSAR) and Denmark (DSR) publish shoulder survival by implant type only; Switzerland (SIRIS) began shoulder
+registration in 2025; the AAOS Shoulder & Elbow Registry's report is not openly downloadable. The numbers are copied,
+not pooled or adjusted, and the registries differ in case mix, era and definitions, so the page says to compare
+shapes and confidence intervals rather than small gaps. `tools/registry/` re-extracts everything when new reports
+appear: `fetch.sh` and `fetch_lroi.py` download, `parse_aoa.py`, `parse_njr.py` and `parse_nz.py` read the PDF tables
+(PyMuPDF), and `build.py` maps registry rows to implants and writes `src/registry/data.json`. The reports themselves
+are not stored in the repository.
+
 ## Using it
 
 1. Pick the study type and drop files (DICOM radiographs, a CT folder, a `.zip`, or PNG/JPEG images).
