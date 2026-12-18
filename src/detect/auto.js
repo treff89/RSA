@@ -19,6 +19,7 @@ import MODEL from './model.json' with { type: 'json' };
 
 const WORK = 640;                    // working size of the shorter image side
 const BONY = 0.45, PRIOR = 0.3;      // confidence of a snapped / proportion-only bony landmark
+const ARC = 0.5;                     // an end of the head's articular arc, read off the implant outline
 
 function mulberry32(a) {
   return () => { a |= 0; a = (a + 0x6d2b79f5) | 0; let t = Math.imul(a ^ (a >>> 15), 1 | a); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
@@ -1077,6 +1078,26 @@ function humeralCutMedial(P, M, g, stem, L) {
   return pt([stem.prox[0] + md[0] * 0.9 * R - d[0] * 0.4 * R, stem.prox[1] + md[1] * 0.9 * R - d[1] * 0.4 * R], PRIOR);
 }
 
+/**
+ * Which way a prosthetic head's dome faces: the mean direction, from the circle centre, of the metal on a ring just
+ * inside the circle. The dome fills its half of the ring and the cut side holds only the neck, so the mean points
+ * at the dome (about 0.3 long for a hemisphere, near 0 for a whole ball).
+ */
+function domeDirection(M, w, h, C, R, label) {
+  let sx = 0, sy = 0, tot = 0;
+  for (let y = Math.max(0, Math.floor(C[1] - R)); y <= Math.min(h - 1, Math.ceil(C[1] + R)); y++) {
+    for (let x = Math.max(0, Math.floor(C[0] - R)); x <= Math.min(w - 1, Math.ceil(C[0] + R)); x++) {
+      const dx = x - C[0], dy = y - C[1], d = Math.hypot(dx, dy);
+      if (d < 0.7 * R || d > 0.97 * R) continue;
+      tot++;
+      const i = y * w + x;
+      if (!M.mask[i] || (label && M.labels[i] !== label)) continue;
+      sx += dx / d; sy += dy / d;
+    }
+  }
+  return tot ? { x: sx / tot, y: sy / tot } : { x: 0, y: 0 };
+}
+
 function headLandmarks(P, M, c, stem, L, isImplant) {
   const out = {};
   const C = [c.cx, c.cy], R = c.r;
@@ -1088,8 +1109,8 @@ function headLandmarks(P, M, c, stem, L, isImplant) {
       const e = c.arc.map((a) => [C[0] + R * Math.cos(a * Math.PI / 180), C[1] + R * Math.sin(a * Math.PI / 180)]);
       const latness = (p) => (p[0] - C[0]) * L - (p[1] - C[1]);     // lateral and superior
       const [hi, lo] = latness(e[0]) > latness(e[1]) ? [e[0], e[1]] : [e[1], e[0]];
-      if (Math.hypot(hi[0] - pB[0], hi[1] - pB[1]) < 0.9 * R) { pB = hi; cB = BONY; }
-      if (Math.hypot(lo[0] - pC[0], lo[1] - pC[1]) < 0.9 * R) { pC = lo; cC = BONY; }
+      if (Math.hypot(hi[0] - pB[0], hi[1] - pB[1]) < 0.9 * R) { pB = hi; cB = ARC; }
+      if (Math.hypot(lo[0] - pC[0], lo[1] - pC[1]) < 0.9 * R) { pC = lo; cC = ARC; }
     }
     out.pcB = pt(pB, cB); out.pcC = pt(pC, cC);
   }
@@ -1323,20 +1344,55 @@ export function autoLandmarks(img, opts = {}) {
     };
   }
   // hemiarthroplasty: the head faces medially, so lateral is the other way from where the head sits off the stem
-  let L = -1;
+  let L = -1, Lstem = 0, medX = 0;
   if (stem) {
     const off = (C[0] - stem.tip[0]) * stem.n[0] + (C[1] - stem.tip[1]) * stem.n[1];   // signed offset from the stem axis
-    const medX = off * stem.n[0];
-    L = Math.abs(medX) > 0.05 * R ? (medX > 0 ? -1 : 1) : (C[0] > w / 2 ? 1 : -1);
+    medX = off * stem.n[0];
+    Lstem = Math.abs(medX) > 0.05 * R ? (medX > 0 ? -1 : 1) : 0;
   }
+  const dome = domeDirection(M, w, h, C, R, domeLabel);
+  const Ldome = Math.abs(dome.x) > 0.06 ? (dome.x > 0 ? -1 : 1) : 0;
+  log(`side: stem says ${Lstem} (head ${(medX / R).toFixed(2)} R off the axis), dome faces (${dome.x.toFixed(2)},${dome.y.toFixed(2)}) so ${Ldome}`);
+  L = Lstem || Ldome || (C[0] > w / 2 ? 1 : -1);
   const est = headLandmarks(P, M, circle, stem, L, true);
   const cf = toFull(C);
+  if (opts.trace) log(`heuristic ${JSON.stringify({ L, Lstem, Ldome, dome, arc: circle.arc || null, est: scaleOut(est) })}`);
   return {
     kind: 'hemi', confidence: circle.score, metalFraction: M.fraction,
     side: L > 0 ? 'right-of-glenoid' : 'left-of-glenoid',
     reverse: null, head: { cx: cf[0], cy: cf[1], r: R * f, score: circle.score, kind: 'implant', arcDeg: circle.run },
-    stem: stemOut, estimates: { 'pyc-ap': withLearned(scaleOut(est), img, 'hemi', { centre: cf, r: R * f, stem: stemOut }, L) },
+    stem: stemOut, estimates: { 'pyc-ap': hemiPriors(withLearned(scaleOut(est), img, 'hemi', { centre: cf, r: R * f, stem: stemOut }, L), cf, R * f, L) },
   };
+}
+
+/**
+ * Median positions of the bony landmarks around a head replacement, in head radii, from 87 annotated literature
+ * films (rsa-oa-corpus hemi set, Dec 2026). `chord`: frame turned with the line between the ends of the head's
+ * articular arc (lateral = away from the dome, origin the circle centre); `img`: image axes, lateral to the
+ * humerus side. Left out, scored on each film in turn, these beat the learned templates on that set (median error
+ * in head radii, chord / img / learned): pcA 0.31 / 0.42 / 0.62, gts 0.26 / 0.42 / 0.50, sgt 0.22 / 0.24 / 0.45,
+ * igr 0.30 / 0.39 / 0.48, acu 0.39 / 0.31 / 0.72, acr 0.29 / 0.57 / 0.49.
+ */
+// Only the landmarks whose median AND 75th-centile error both improved on 87 annotated films (v2 vs the learned model):
+// gts, acr and acu improved at the median but grew a worse tail, so they stay with the learned model.
+const HEMI_PRIOR = {
+  chord: { pcA: [0.808, 0.864], sgt: [-1.32, -0.058], igr: [-0.543, -1.17] },
+  img: { pcA: [1.133, 0.302], sgt: [-1.106, 0.772], igr: [-1.107, -0.631] },
+};
+function hemiPriors(est, C, R, L) {
+  const b = est.pcB, c = est.pcC, arc = b && c && b.confidence === ARC && c.confidence === ARC;
+  let F;
+  if (arc) {
+    let dx = b.x - c.x, dy = b.y - c.y; const n = Math.hypot(dx, dy) || 1; dx /= n; dy /= n;
+    let lat = [dy, -dx]; if (lat[0] * L < 0) lat = [-dy, dx];
+    let sup = [lat[1], -lat[0]]; if (sup[1] > 0) sup = [-sup[0], -sup[1]];
+    F = { lat, sup, q: HEMI_PRIOR.chord };
+  } else F = { lat: [L, 0], sup: [0, -1], q: HEMI_PRIOR.img };
+  const out = { ...est };
+  for (const [id, q] of Object.entries(F.q)) {
+    out[id] = { x: C[0] + (q[0] * F.lat[0] + q[1] * F.sup[0]) * R, y: C[1] + (q[0] * F.lat[1] + q[1] * F.sup[1]) * R, confidence: PRIOR };
+  }
+  return out;
 }
 
 /**
@@ -1349,7 +1405,10 @@ function withLearned(est, img, kind, imp, L) {
   const F = learnedFrames(imp, L);
   if (!F) return est;
   const g = { width: img.width, height: img.height, data: img.data };
-  return { ...est, ...placeLearned(g, F, m) };
+  const out = { ...est, ...placeLearned(g, F, m) };
+  // the ends of the head's own articular arc beat any learned position for the circle points on it
+  for (const id of ['pcB', 'pcC']) if (est[id] && est[id].confidence === ARC) out[id] = est[id];
+  return out;
 }
 
 /** Bony landmark estimates for a native shoulder, given the humeral head circle (full-resolution px). */

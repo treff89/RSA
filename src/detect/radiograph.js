@@ -22,7 +22,7 @@ export function detectXray(image, opts = {}) {
     const implant = opts.implant === 'reverse' ? 'reverse' : opts.implant === 'native' ? 'native' : opts.implant ? 'hemi' : undefined;
     out.implant = opts.implant || null;
     const status = {};
-    const a = implant === 'native' ? null : autoLandmarks(img, { mmPerPx, implant, axisMode: opts.axisMode, status, headFinder: (im) => xdet.detectHead(im) });
+    const a = implant === 'native' ? null : autoLandmarks(img, { mmPerPx, implant, axisMode: opts.axisMode, status, trace: opts.trace, headFinder: (im) => xdet.detectHead(im) });
     if (a) {
       // cortices traced along the stem: canal widths, and the bone outline shown when the arm is normalised
       try {
