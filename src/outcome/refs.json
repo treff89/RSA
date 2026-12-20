@@ -1,0 +1,531 @@
+{
+"10.1007/s00402-021-03755-w": {
+"cite": "Kääb et al. Arch Orthop Trauma Surg 2022",
+"n": 211,
+"design": "cohort",
+"quotes": [
+"the Hamada classification did not correlate with clinical outcomes at 24 (P = 0.98) and > 30 months (P = 0.29). Revision-free implant component survival was similar between groups (P = 0.17)"
+]
+},
+"10.1007/s00402-023-04935-6": {
+"cite": "Ducharne et al. Arch Orthop Trauma Surg 2023",
+"n": 501,
+"design": "cohort (multicentre)",
+"quotes": [
+"postoperative ER1 decreased with age (β, - 0.35), increased with lateralisation shoulder angle (LSA) (β, 0.26)... but worse in shoulders with absent/atrophic teres minor muscles (β, - 10.06)",
+"Multivariable analyses revealed postoperative ER1 decreased with age (β, - 0.35)",
+"worse in shoulders operated for primary OA with rotator cuff (RC) tears (β, - 16.26), for secondary OA due to RC tears (β, - 16.06), or for mRCT (β, - 18.96)"
+]
+},
+"10.1007/s11999-010-1695-8": {
+"cite": "Lévigne et al. Clin Orthop Relat Res 2011",
+"n": 461,
+"design": "cohort (multicentre)",
+"quotes": [
+"Notching occurred in 68% of cases... It also correlated with a higher rate in patients with preoperative superior erosion"
+]
+},
+"10.1007/s11999.0000000000000270": {
+"cite": "Friedman et al. Clin Orthop Relat Res 2018",
+"n": 660,
+"design": "cohort (multicentre, mixed model)",
+"quotes": [
+"Constant scores (MD = 6.70 [95% CI, 4.80-8.59], p < 0.001), ASES scores (MD = 7.58 [95% CI, 5.27-9.89], p < 0.001)",
+"Constant scores (MD = 6.70 [95% CI, 4.80-8.59], p < 0.001)",
+"men had better SST scores (mean difference [MD] = 1.41 points [95% confidence interval {CI}, 1.07-1.75], p < 0.001)"
+]
+},
+"10.1016/j.jcot.2019.09.002": {
+"cite": "Klein et al. J Clin Orthop Trauma 2020",
+"n": 978,
+"design": "meta-analysis",
+"quotes": [
+"The postoperative ASES score of 68.6 for patients with a BMI >40 kg/m^2^ was significantly lower than the ASES score of 76.8 in patients with a BMI <40 kg/m^2^ (p = 0.007)"
+]
+},
+"10.1016/j.jse.2011.04.020": {
+"cite": "Lädermann et al. J Shoulder Elbow Surg 2012",
+"n": 183,
+"design": "multicentre retrospective, CT/X-ray comparison with contralateral side",
+"quotes": [
+"the postoperative AAE was significantly greater after arm lengthening, 145° versus 122°, with a mean difference of 23° (95% confidence interval, 13° to 33°) (P < .001).",
+"lengthening of greater than 1 cm to 2.5 cm, mean AAE of 144°; and lengthening of greater than 2.5 cm, mean AAE of 147°."
+]
+},
+"10.1016/j.jse.2016.09.051": {
+"cite": "Otto et al. J Shoulder Elbow Surg 2017",
+"n": 67,
+"design": "cohort",
+"quotes": [
+"In group 1, ASES score improved from 24.4 to 40.8 (P = .003)... In group 2, ASES score improved from 28.1 to 58.6 (P < .001)"
+]
+},
+"10.1016/j.jse.2019.06.017": {
+"cite": "Theodoulou et al. J Shoulder Elbow Surg 2019",
+"n": null,
+"design": "meta-analysis",
+"quotes": [
+"patients who were obese were at increased odds of a dislocation (OR, 2.49; 95% confidence interval [CI], 2.32-2.66), fracture (OR, 1.92; 95% CI, 1.77-2.08), and revision (OR, 1.49; 95% CI, 1.40-1.58)",
+"fracture (OR, 1.92; 95% CI, 1.77-2.08), and revision (OR, 1.49; 95% CI, 1.40-1.58) following TSA or RTSA",
+"and revision (OR, 1.49; 95% CI, 1.40-1.58) following TSA or RTSA"
+]
+},
+"10.1016/j.jse.2019.11.014": {
+"cite": "Kim et al. J Shoulder Elbow Surg 2020",
+"n": 182,
+"design": "cohort",
+"quotes": [
+"Neurologic deficit after RTSA was found in 34 shoulders (19%)... all patients with neurologic complications achieved complete recovery",
+"Significant differences in terms of postoperative distalization of the humerus were seen between group 1 (24.5 ± 9.4 mm) and group 2 (20.5 ± 8.3 mm) (P = .009).",
+"Neurologic deficit after RTSA was found in 34 shoulders (19%). The mean postoperative acromiohumeral distance was 34.1 ± 11.0 mm in group 1 and 29.4 ± 7.6 mm in group 2 (P = .015)."
+]
+},
+"10.1016/j.jse.2020.04.015": {
+"cite": "Lunati et al. J Shoulder Elbow Surg 2021",
+"n": 22623,
+"design": "registry (claims)",
+"quotes": [
+"revision within 1 year (OR, 1.92; 95% CI, 1.45-2.55; P < .001), prosthetic joint infection within 1 year (OR, 1.41; 95% CI, 1.04-1.90; P = .025)",
+"prosthetic joint infection within 1 year (OR, 1.41; 95% CI, 1.04-1.90; P = .025)",
+"prosthetic complication (OR, 1.54; 95% CI, 1.26-1.88; P < .001), and wound complication (OR, 1.84; 95% CI, 1.2-2.79; P = .004)"
+]
+},
+"10.1016/j.jse.2020.10.007": {
+"cite": "Lopiz et al. J Shoulder Elbow Surg 2021",
+"n": null,
+"design": "retrospective cohort, multivariable",
+"quotes": [
+"Multivariate analysis revealed an increased risk of severe scapular notching mainly associated with superior tilt (OR = 2.52, P = .036) and a high (OR = 2.68, P = .019) or excessively high (OR = 7.55, P = .013) position",
+"a high (OR = 2.68, P = .019) or excessively high (OR = 7.55, P = .013) position",
+"an increased risk of loosening signs associated with superior tilt (OR = 8.92, P = 9.1 × 10-6)."
+]
+},
+"10.1016/j.jse.2021.06.002": {
+"cite": "Cointat et al. J Shoulder Elbow Surg 2022",
+"n": 64,
+"design": "consecutive cohort, Mears circle method",
+"quotes": [
+"Nonanatomic reconstruction of the proximal humerus (center of rotation of the prosthesis > 3 mm from the anatomic center) occurred in 29% (18 of 62 patients) and was associated with significantly lower functional and subjective results, more complications",
+"The severity of preoperative and postoperative glenoid wear (Sperling grade 3 or 4) had no influence on the functional results."
+]
+},
+"10.1016/j.jse.2021.08.003": {
+"cite": "Tabeayo et al. J Shoulder Elbow Surg 2022",
+"n": null,
+"design": "matched case-control",
+"quotes": [
+"Revised cases had a higher likelihood of a CSA ≥35° (odds ratio [OR] = 2.41, 95% confidence interval [CI] = 1.27-4.59)... Every 5° increase in CSA had higher odds of overall revision (OR = 1.62, 95% CI = 1.18-2.21)",
+"Revised cases had a higher likelihood of a CSA ≥35° (odds ratio [OR] = 2.41, 95% confidence interval [CI] = 1.27-4.59).",
+"Every 5° increase in CSA had higher odds of overall revision (OR = 1.62, 95% CI = 1.18-2.21), glenoid loosening (OR = 2.50, 95% CI = 1.27-4.92), and rotator cuff tear (OR = 1.51, 95% CI = 1.07-2.14)."
+]
+},
+"10.1016/j.jse.2021.11.012": {
+"cite": "Kriechling et al. J Shoulder Elbow Surg 2022",
+"n": 860,
+"design": "single-centre retrospective (Zurich)",
+"quotes": [
+"Patients with ASF or ASR demonstrated inferior clinical outcomes (CS, 44 ± 21 and 48 ± 18; SSV, 52% ± 25% and 57% ± 27%) compared with the control group (CS, 66 ± 14; SSV, 82% ± 22%)"
+]
+},
+"10.1016/j.jse.2022.05.002": {
+"cite": "Larose et al. J Shoulder Elbow Surg 2022",
+"n": 1447,
+"design": "systematic review + meta-analysis, 12 studies",
+"quotes": [
+"the inlay group showed more instances of scapular notching (93 of 322 patients vs. 70 of 415 patients; odds ratio, 0.35; P < .001) but fewer scapular spine fractures",
+"the American Shoulder and Elbow Surgeons score was higher in the inlay group (mean difference, 2.53 [95% confidence interval, 0.27-4.78]; P = .03)."
+]
+},
+"10.1016/j.jse.2022.07.001": {
+"cite": "Jensen et al. J Shoulder Elbow Surg 2023",
+"n": 2217,
+"design": "registry (Danish)",
+"quotes": [
+"The adjusted hazard ratio for revision owing to PJI for patients with previous rotator cuff repair was 2.2 (95% confidence interval, 1.04-4.60) compared with patients without previous surgery",
+"The 14-year cumulative rate of revision owing to PJI was 14.1% for patients with previous rotator cuff repair and 2.7% for patients without previous surgery"
+]
+},
+"10.1016/j.jse.2022.09.029": {
+"cite": "Marigi et al. J Shoulder Elbow Surg 2023",
+"n": 734,
+"design": "cohort (matched)",
+"quotes": [
+"Higher rates of complications (5.4% vs. 1.6%; P = .008) and revision surgery (4.1% vs. 0.5%; P = .002) were observed in aTSA compared with rTSA",
+"the SAS score (82.3 vs. 77.6; P < .001) and SST score (10.8 vs. 10.3; P = .003) remained greater in aTSA postoperatively"
+]
+},
+"10.1016/j.jse.2022.12.005": {
+"cite": "Park et al. J Shoulder Elbow Surg 2023",
+"n": 536,
+"design": "systematic review + meta-analysis, 12 studies",
+"quotes": [
+"Radiographically, 22.8% of patients (n = 536, 8 studies) had evidence of glenoid erosion, 10.4% had changes in implant positioning, and 9.9% had tuberosity thinning."
+]
+},
+"10.1016/j.jse.2023.05.015": {
+"cite": "ASES Complications of RSA Research Group. J Shoulder Elbow Surg 2023",
+"n": 4764,
+"design": "cohort (multicentre)",
+"quotes": [
+"Presence of inflammatory arthritis (odds ratio [OR] 2.90, 95% confidence interval [CI] 1.08-7.78; P = .035) was the sole predictive factor of stress fractures in GHOA",
+"inflammatory arthritis (OR 1.86, 95% CI 1.19-2.89; P = .016), female sex (OR 1.81, 95% CI 1.20-2.72; P = .007), and osteoporosis (OR 1.56, 95% CI 1.02-2.37; P = .003) in the CTA/MCT cohort",
+"female sex (OR 1.81, 95% CI 1.20-2.72; P = .007), and osteoporosis (OR 1.56, 95% CI 1.02-2.37; P = .003) in the CTA/MCT cohort"
+]
+},
+"10.1016/j.jse.2023.05.024": {
+"cite": "Haeffner et al. J Shoulder Elbow Surg 2023",
+"n": null,
+"design": "systematic review (22 studies), meta-analysis of 2 AGT studies",
+"quotes": [
+"greater humeral lengthening was found in patients with fractures for studies using the AGT (mean difference 4.5 mm, 95% CI 0.7-8.3) but not the AHD.",
+"Of 11 studies that assessed forward elevation, a positive association with humeral lengthening was found in 6, a negative association was found in 1, and 4 studies reported no association."
+]
+},
+"10.1016/j.jse.2023.05.027": {
+"cite": "Kleim et al. J Shoulder Elbow Surg 2024",
+"n": 31,
+"design": "single-centre consecutive cohort, radiographic erosion scaled to head diameter",
+"quotes": [
+"Mean medial glenoid erosion measured 1.4 mm at an average of 5.5 years of follow-up. In the first year, 0.8 mm of erosion was observed, significantly more than the average erosion per year of 0.3 mm (P < .001).",
+"There was a weak correlation (r = 0.37) between erosion and pain improvement (P = .039) and no correlation between erosion and change in Constant score (r = 0.06)."
+]
+},
+"10.1016/j.jse.2023.05.031": {
+"cite": "Imiolczyk et al. J Shoulder Elbow Surg 2024",
+"n": 630,
+"design": "two-registry retrospective cohort, 5 implant systems (NSA 135–155°), CTA only",
+"quotes": [
+"The mean LSA was 78° (standard deviation [SD], 10°; range, 6°-107°)... Neither the linear nor parabolic regression calculations for the LSA or DSA revealed significant associations with any of the clinical outcomes.",
+"the mean DSA was 51° (SD, 10°; range, 7°-91°). The average Constant score at 24 months' follow-up was 68.1 points... Neither the linear nor parabolic regression calculations for the LSA or DSA revealed significant associations"
+]
+},
+"10.1016/j.jse.2023.06.021": {
+"cite": "Garret et al. J Shoulder Elbow Surg 2024",
+"n": 37,
+"design": "prospective cohort",
+"quotes": [
+"At the second follow-up, glenoid erosion was moderate in 9 (24%) and severe in 3 (8.1%). ... 10 shoulders exhibited progression of glenoid erosion by 1 grade (n = 9) or 2 grades (n = 1)."
+]
+},
+"10.1016/j.jse.2023.08.029": {
+"cite": "Simovitch et al. J Shoulder Elbow Surg 2024",
+"n": 576,
+"design": "cohort (multicentre registry)",
+"quotes": [
+"Of the 180 possible pairwise Walch glenoid type and metric comparisons studied for aTSA and rTSA cohorts, <6% and <2% significantly differed in aTSA and rTSA cohorts, respectively",
+"There were no statistically significant differences in humeral lucency rate, glenoid lucency rate (aTSA), scapular notching rate (rTSA), complication rates, or revision rates between Walch glenoid types after TSA"
+]
+},
+"10.1016/j.jse.2023.11.018": {
+"cite": "Pak et al. J Shoulder Elbow Surg 2024",
+"n": 470,
+"design": "cohort (multicentre)",
+"quotes": [
+"For every centimeter increase in delta AHD, there was a 121% increased risk for fracture (OR 2.21, 95% CI 1.33-3.68; P = .012)",
+"there was no relationship between patient age, sex, preoperative acromial thinning, or diagnosis and risk of fracture",
+"RSA on the dominant extremity was predictive of fracture (odds ratio [OR] 2.21, 95% confidence interval [CI] 1.20-5.75; P = .037)"
+]
+},
+"10.1016/j.jse.2023.12.017": {
+"cite": "Parsons et al. J Shoulder Elbow Surg 2024",
+"n": 10023,
+"design": "cohort (multicentre single implant)",
+"quotes": [
+"the dislocation rate increased from 0.9% for a patient cohort with 1 risk factor to 1.0% for 2 risk factors, 1.6% for 3... 2.7% for 4... 5.3% for 5 risk factors, and 7.3% for 6 risk factors",
+"Of the 10,023 primary rTSA patients, 136 (52 female, 83 male, 1 unknown) were reported to have a dislocation for a rate of 1.4%",
+"the dislocation rate increased from 0.9% for a patient cohort with 1 risk factor ... 1.6% for 3 risk factors, 2.7% for 4 risk factors, 5.3% for 5 risk factors, and 7.3% for 6 risk factors."
+]
+},
+"10.1016/j.jse.2024.01.024": {
+"cite": "Bolam et al. J Shoulder Elbow Surg 2024",
+"n": 6862,
+"design": "registry (NZJR)",
+"quotes": [
+"When compared with RTSA for PHF, the adjusted risk of revision was significantly higher for traumatic sequelae (hazard ratio = 2.3, P = .023) but not for other elective indications",
+"At 6 months post-surgery, OSSs were significantly lower for the PHF group compared with the RCA, OA, and RA groups (31.1 vs. 35.6, 37.7, and 36.5, respectively, P < .001)",
+"At 5 years, OSSs were only significantly lower for PHF compared with OA (37.4 vs. 41.0, P < .001)"
+]
+},
+"10.1016/j.jse.2024.01.028": {
+"cite": "Sahoo et al. J Shoulder Elbow Surg 2024",
+"n": 1042,
+"design": "prospective cohort (multivariable)",
+"quotes": [
+"Insurance status (vs. private)\tWorker's compensation\t−19.82 (−31.14,-8.49)\t.005 (Table V)",
+"Smoking status (vs. never)\tQuit\t−0.57 (−2.31, 1.17)\t.01\n\tCurrent\t−5.29 (−9.29, −1.29) (Table V)",
+"CTA-rTSA patients have 1-year PSS total cores that are 4.89 points lower on average respectively than GHOA-rTSA patients, after controlling for all other variables"
+]
+},
+"10.1016/j.jse.2024.03.049": {
+"cite": "Clinker et al. J Shoulder Elbow Surg 2024",
+"n": 216,
+"design": "single-surgeon retrospective cohort, Grammont-style RSA, multivariable regression (2-week post-op film)",
+"quotes": [
+"In the multivariable models, more lateralization (LSA) was associated with worse final ASES scores -0.52 (95% confidence interval [CI]: -0.88, -0.17; P = .004)",
+"more distalization (DSA) was associated with better final ASES scores 0.40 (95% CI: 0.11, 0.69; P = .007).",
+"More lateralization (LSA) was associated with worse final SST scores -0.06 (95% CI: -0.11, -0.003; P = .039)."
+]
+},
+"10.1016/j.jse.2024.04.022": {
+"cite": "Marigi et al. J Shoulder Elbow Surg 2025",
+"n": 3837,
+"design": "cohort",
+"quotes": [
+"Those experiencing a surgical complication were more likely to be current smokers (Odds ratio [OR] = 1.71; P = .003), have prior surgery (OR = 1.60; P < .001)",
+"more likely to be current smokers (Odds ratio [OR] = 1.71; P = .003), have prior surgery (OR = 1.60; P < .001)",
+"have an underlying diagnosis of sequalae of instability (OR = 4.59; P < .001) or nonunion (OR = 3.09; P < .001)"
+]
+},
+"10.1016/j.jse.2024.05.026": {
+"cite": "Barret et al. J Shoulder Elbow Surg 2025",
+"n": null,
+"design": "cohort",
+"quotes": [
+"Revision surgery was significantly higher in biconcave (type B2) glenoid (44%) compared with concentric (type A) glenoid (2%), respectively (P = .002)",
+"the survival rate was 90% (95% confidence interval [CI] 82.8-96.8) at 5 years and 87% (95% CI 79-94.8) at a 10-year follow-up. Survival was 100% in PTOA... and in PIOA as well as 95% in primary OA"
+]
+},
+"10.1016/j.jse.2025.06.021": {
+"cite": "Boileau et al. J Shoulder Elbow Surg 2026",
+"n": 103,
+"design": "cohort",
+"quotes": [
+"The revision-free rate was 94% at 5 years and 89% at 10 years... There was no difference in outcomes and prosthesis survival between primary and secondary OA, and between shoulders with and without glenoid reaming",
+"Overall, 88% (91 of 103) of the patients were satisfied with the procedure; 92% (73 of 79) could return to work and 93% (55 of 59) to sport practice",
+"Nonanatomic humeral reconstruction with oversizing of the pyrocarbon head occurred in 24% and was associated with significantly higher rates of increased glenoid erosion (odds ratio 3.46, 95% confidence interval 1.13-10.55, P = .0295)"
+]
+},
+"10.1016/j.jse.2025.11.028": {
+"cite": "Secci et al. J Shoulder Elbow Surg 2026",
+"n": 196,
+"design": "cohort",
+"quotes": [
+"The 10-year prosthesis survival, using Kaplan-Meier method with revision as end point, was 98% (95% confidence interval 94%-99%)... The mean Constant score was 72 ± 14 points and mean Subjective Shoulder Value 80% ± 18%",
+"Glenoid loosening occurred in 5 cases (2.5%): 3 cases of aseptic loosening (all with superior tilt of the glenoid)... Severe (grade 3 or 4) scapular notching occurred in 32%"
+]
+},
+"10.1016/j.jse.2026.04.041": {
+"cite": "Kirkham et al. J Shoulder Elbow Surg 2026",
+"n": 217,
+"design": "retrospective consecutive cohort, mixed designs",
+"quotes": [
+"Greater post-operative LSA and HLA values had higher odds of reoperation (post LSA odds ratio = 1.11, P = .011; post HLA odds ratio = 1.10, P = .047).",
+"Greater positive change from pre-operative to post-operative LSA and smaller post-operative distalization shoulder angle were significantly correlated with improved SSV in both univariable and multivariable analysis."
+]
+},
+"10.1016/j.jsea.2026.100017": {
+"cite": "Timmerman et al. JSES Arthroplasty 2026",
+"n": 102,
+"design": "retrospective cohort, mean 65 mo",
+"quotes": [
+"A ≥10% cortical thinning threshold at L1 is associated with a lower aCMS (77 vs. 86, P = .051). Stem-related parameters, including filling ratio, did not correlate with cortical thinning."
+]
+},
+"10.1016/j.jsea.2026.100108": {
+"cite": "Rice et al. JSES Arthroplasty 2026",
+"n": 789,
+"design": "systematic review + meta-analysis, 10 studies",
+"quotes": [
+"The pooled all-cause revision rate was 5.0% (95% CI 3.3%-7.4%; I2 = 24.1%), and the pooled atraumatic revision rate was 4.5% (95% CI 3.1%-6.6%; I2 = 15.7%).",
+"Across multiple independent cohorts, radiographic glenoid erosion progression was not associated with functional outcomes. Humeral head oversizing was consistently noted as the most modifiable factor associated with glenoid erosion and revision."
+]
+},
+"10.1016/j.jseint.2020.09.019": {
+"cite": "Kwapisz et al. JSES Int 2021",
+"n": null,
+"design": "cohort",
+"quotes": [
+"in a more lateralized RSA, neither teres minor nor infraspinatus fatty infiltration appear to negatively influence ROM or PROs"
+]
+},
+"10.1016/j.jseint.2025.04.004": {
+"cite": "Surucu et al. JSES Int 2025",
+"n": 974,
+"design": "systematic review + random-effects meta-analysis of 4 cohorts",
+"quotes": [
+"The overall correlation coefficient for LSA and DSA with postoperative outcomes was 0.023 (95% confidence interval [CI]: -0.056 to 0.101, P = .572).",
+"the random effects model showing an effect size of -0.097 (95% CI: -0.231 to 0.037, P = .156) for AAE and DSA",
+"0.056 (95% CI: -0.052 to 0.165, P = .309) for AAE and LSA."
+]
+},
+"10.1016/j.jses.2019.06.003": {
+"cite": "Chelli et al. JSES Open Access 2019",
+"n": 417,
+"design": "systematic review",
+"quotes": [
+"The mean weighted American Shoulder and Elbow Surgeons score, active forward elevation, and external rotation were 64 points, 121°, and 29°, respectively"
+]
+},
+"10.1016/j.jses.2019.09.010": {
+"cite": "Friedman et al. JSES Open Access 2019",
+"n": 2421,
+"design": "cohort (multicentre)",
+"quotes": [
+"For rTSA, greater postoperative ASES scores were significantly influenced by greater preoperative ASES scores, no history of shoulder surgery, no history of tobacco use, less preoperative passive external rotation, and greater preoperative active external rotation",
+"Tobacco use negatively influenced the postoperative IR score by 0.7 points... the postoperative SST score by 1.2 points, the postoperative UCLA score by 1.6 points, and the postoperative ASES score by 8.7 points",
+"A history of shoulder surgery negatively influenced... the postoperative SST score by 0.5 points, the postoperative UCLA score by 1.1 points, and the postoperative ASES score by 3.2 points and negatively influenced postoperative active forward flexion by 7°"
+]
+},
+"10.1016/j.orcp.2020.01.001": {
+"cite": "Theodoulou et al. Obes Res Clin Pract 2020",
+"n": null,
+"design": "meta-analysis",
+"quotes": [
+"Odds of infection increased with increasing BMI, from 2.37 (95%CI [1.653.41]) times in patients who were obese, to greater than five times (OR=5.04; 95%CI [4.705.39]) in patients who were morbidly obese",
+"Odds of infection increased with increasing BMI, from 2.37 (95%CI [1.653.41]) times in patients who were obese"
+]
+},
+"10.1016/j.xrrt.2022.02.009": {
+"cite": "Olson et al. JSES Rev Rep Tech 2022",
+"n": 7885,
+"design": "systematic review",
+"quotes": [
+"Instability following RSA occurs infrequently (1-5%) following primary RSA and more commonly following revision RSA (1-49%). RSA for acute proximal humerus fracture and fracture sequelae carries a higher risk of instability"
+]
+},
+"10.1097/CORR.0000000000000340": {
+"cite": "Tashjian et al. Clin Orthop Relat Res 2018",
+"n": 97,
+"design": "retrospective cohort, multivariable",
+"quotes": [
+"the only factors associated with instability were greater superior baseplate inclination (larger β angle; odds ratio [OR], 1.15 [95% confidence interval {CI}, 1.042-1.258]; p = 0.005)",
+"a greater change into superior inclination from preoperative to postoperative (greater positive change in ß angle; OR, 1.08 [1.009-1.165]; p = 0.027).",
+"Patients with any instability (Grades 2-4) reported lower final ASES scores than did patients without instability (Grade 1) (61 ± 16 versus 72 ± 19 mean difference 11 [95% CI, 0-22]; p = 0.032)."
+]
+},
+"10.1097/CORR.0000000000001114": {
+"cite": "Baram et al. Clin Orthop Relat Res 2020",
+"n": null,
+"design": "registry (Danish)",
+"quotes": [
+"higher in men than in women (hazard ratio 2.7; 95% CI, 1.6 to 4.7; p < 0.01)",
+"gender (6.0%; 95% CI, 3.0% to 9.0% for women and 13.1%; 95% CI, 7.1% to 19.1% for men)",
+"only previous surgery was associated with a worse WOOS score (mean difference -10.6; 95% CI, -15.2 to -5.9; p < 0.01)"
+]
+},
+"10.1177/17585732231187124": {
+"cite": "Kunze et al. Shoulder Elbow 2024",
+"n": 1117,
+"design": "cohort",
+"quotes": [
+"Walch B-C glenoid morphologies (49.5% vs. 37.9%, p < 0.001), and greater BMI (30.1 vs. 26.5 kg/m^2^, p = 0.038) were observed in aTSA nonachievers compared with aTSA achievers",
+"Walch B-C glenoid morphologies (49.5% vs. 37.9%, p < 0.001), and greater BMI (30.1 vs. 26.5 kg/m^2^, p = 0.038) were observed in aTSA nonachievers",
+"A higher proportion of males (65.6% vs. 54.9%, p = 0.022), Walch B-C glenoid morphologies (49.5% vs. 37.9%, p < 0.001)"
+]
+},
+"10.1186/s10195-026-00968-w": {
+"cite": "He et al. J Orthop Traumatol 2026",
+"n": 16309,
+"design": "meta-analysis, 13 studies (inlay 17.74% vs onlay 9.41%)",
+"quotes": [
+"the inlay humeral prosthesis demonstrated significantly higher rates of scapular notch complications (inlay 17.74% versus onlay 9.41%, p = 0.0008)",
+"the differences in fracture, dislocation, loosening rates, revision rates, and American Shoulder and Elbow Surgeons Score (ASES) and visual analog scale (VAS) scores were not statistically significant (p > 0.05)."
+]
+},
+"10.1302/0301-620X.101B6.BJJ-2018-1348.R1": {
+"cite": "Moeini et al. Bone Joint J 2019",
+"n": 17730,
+"design": "registry (NARA)",
+"quotes": [
+"The ten-year cumulative rate of revision due to infection was 1.4% overall, but 3.1% for reverse shoulder arthroplasties and 8.0% for reverse shoulder arthroplasties in men",
+"Reverse shoulder arthroplasties were associated with an increased risk of revision due to infection also when adjusted for sex, age, primary diagnosis, and year of surgery (relative risk 2.41 (95% conﬁdence interval 1.26 to 5.59)"
+]
+},
+"10.1302/0301-620X.102B11.BJJ-2020-0449.R1": {
+"cite": "Jang et al. Bone Joint J 2020",
+"n": null,
+"design": "meta-analysis of 11 studies (level III–IV)",
+"quotes": [
+"Statistical significance was found for the CMS (WMD -3.11; 95% confidence interval (CI) -4.98 to -1.23), the ASES score (WMD -6.50; 95% CI -10.80 to -2.19)",
+"the ASES score (WMD -6.50; 95% CI -10.80 to -2.19), FF (WMD -6.3°; 95% CI -9.9° to -2.6°), and abduction (WMD -9.4°; 95% CI -17.8° to -1.0°), but not for ER",
+"FF (WMD -6.3°; 95% CI -9.9° to -2.6°), and abduction (WMD -9.4°; 95% CI -17.8° to -1.0°), but not for ER (WMD -0.6°; 95% CI -3.7° to 2.5°)."
+]
+},
+"10.1302/2633-1462.66.BJO-2025-0017.R1": {
+"cite": "O'Malley et al.  2025",
+"n": null,
+"design": "registry (NJR UK)",
+"quotes": [
+"For trauma sequalae, they were 4.25% (95% CI 3.4 to 5.29) at one year and 7.12% (95% CI 5.90 to 8.59) at five years. Between indications, the revision rates were not statistically different except for trauma sequalae",
+"The revision rates for RSA for CTA were 1.53% (95% CI 1.31 to 1.78) at one year, 3.21% (95% CI 2.86 to 3.60) at five years, and 4.97% (95% CI 4.23 to 5.84) at nine years",
+"For primary OA, they were 1.21% (95% CI 0.95 to 1.54) at one year, 2.71% (95% CI 2.25 to 3.37) at five years, and 5.00% (95% CI 3.62 to 6.88) at nine years"
+]
+},
+"10.2106/JBJS.19.01071": {
+"cite": "Fraser et al. J Bone Joint Surg Am 2020",
+"n": 124,
+"design": "RCT",
+"quotes": [
+"At 2 years, the mean Constant score was 68.0 points (95% CI, 63.7 to 72.4 points) for the reverse TSA group compared with 54.6 points (95% CI, 48.5 to 60.7 points) for the ORIF group"
+]
+},
+"10.2106/JBJS.23.01203": {
+"cite": "Moverman et al. J Bone Joint Surg Am 2024",
+"n": 6320,
+"design": "cohort (multicentre, 15 US institutions)",
+"quotes": [
+"ASF risk factors included inflammatory arthritis (odds ratio [OR] = 2.29, p < 0.001), a massive rotator cuff tear (OR = 2.05, p = 0.010), osteoporosis (OR = 2.00, p < 0.001)",
+"a massive rotator cuff tear (OR = 2.05, p = 0.010), osteoporosis (OR = 2.00, p < 0.001), prior shoulder surgery (OR = 1.82, p < 0.001), cuff tear arthropathy (OR = 1.76, p = 0.002)",
+"osteoporosis (OR = 2.00, p < 0.001), prior shoulder surgery (OR = 1.82, p < 0.001), cuff tear arthropathy (OR = 1.76, p = 0.002), female sex (OR = 1.74, p = 0.003)"
+]
+},
+"10.2106/JBJS.I.00912": {
+"cite": "Mulieri et al. J Bone Joint Surg Am 2010",
+"n": 60,
+"design": "cohort",
+"quotes": [
+"The survivorship at a mean of fifty-two months (range, twenty-four to 101 months) was 90.7% for all patients, 91.8% for Group A, and 87% for Group B",
+"the average American Shoulder and Elbow Surgeons score improved from 33.3 to 75.4 (p < 0.0001)... the average forward flexion improved from 53° to 134°"
+]
+},
+"10.2106/JBJS.OA.23.00171": {
+"cite": "Kriechling et al. JBJS Open Access 2024",
+"n": 135,
+"design": "single-centre prospective database, linear regression; 155° onlay humeral-lateralised implant (Zimmer Anatomical Inverse)",
+"quotes": [
+"grade-II notching (coefficient, −10.05; 95% CI, −20.02 to −0.08; p = 0.048)",
+"resorption of the tuberosities (coefficient, −12.28; 95% CI, −22.17 to −2.38; p = 0.015)",
+"radiolucent lines of <2 mm around the glenoid (coefficient, −10.88; 95% CI, −19.65 to −2.11; p = 0.015"
+]
+},
+"10.3390/jcm11102677": {
+"cite": "Chelli et al. J Clin Med 2022",
+"n": 1611,
+"design": "cohort (6 centres)",
+"quotes": [
+"At 10 years, the survival without revision surgery was 91.0% in primary RSAs and 80.9% in revision RSAs for failed arthroplasty (p < 0.001)",
+"MCT and FCR led to 10-year survivals for over 95% but fracture sequelae and tumors had the lowest 10-year survivals (83.9% and 53.1%)",
+"In revision RSAs, male patients had a significantly lower survival than females (72.3% vs. 84.5% at 10 years, p = 0.020)"
+]
+},
+"10.3390/jcm11144245": {
+"cite": "Seok et al. J Clin Med 2022",
+"n": 28884,
+"design": "meta-analysis",
+"quotes": [
+"males were more likely to develop infection after shoulder arthroplasty than females (pooled OR = 1.71; 95% CI = 1.41, 2.09; I^2^ = 4%)",
+"No correlations were revealed between age and PJI (pooled OR = 0.85; 95% CI = 0.60,1.21; I^2^ = 0%)",
+"the fixed-effects pooled OR for obesity compared with BMI < 30 kg/m^2^ was 0.66 (95% CI = 0.48, 0.92; I^2^ = 0%), suggesting that obesity is not a risk factor for PJI"
+]
+},
+"10.4055/cios23319": {
+"cite": "Rhee et al. Clin Orthop Surg 2025",
+"n": 156,
+"design": "cohort",
+"quotes": [
+"The postoperative DWA, DMA, and improvement of clinical scores were not significantly different between the groups (p > 0.05). Five patients (3.2%) experienced acromion fractures... 1 in the intermediate CSA group and 4 in the high CSA group",
+"The postoperative DWA, DMA, and improvement of clinical scores were not significantly different between the groups (p > 0.05).",
+"Five patients (3.2%) experienced acromion fractures in the postoperative period, including 1 in the intermediate CSA group and 4 in the high CSA group."
+]
+},
+"10.5435/JAAOS-D-21-00797": {
+"cite": "Saini et al. J Am Acad Orthop Surg 2022",
+"n": null,
+"design": "cohort",
+"quotes": [
+"Patients with GHOA demonstrated significantly better postoperative ASES (86.8 versus 76.6; P < 0.01)... substantial clinical benefit was achieved by 90.4% of patients with GHOA and 71.7% of patients with CTA",
+"Patients with a preoperative diagnosis of GHOA demonstrated significantly better postoperative active forward elevation (138.6° versus 127.3°; P < 0.01), external rotation (54.2° versus 43.8°; P < 0.01)",
+"Minimal clinically important difference for ASES score was achieved by 97.5% of patients with GHOA compared with 86.7% of patients with CTA... substantial clinical benefit was achieved by 90.4% of patients with GHOA and 71.7%"
+]
+}
+}

@@ -518,3 +518,28 @@ body.working { height: 100vh; overflow: hidden; }
 #tab-implants .rt th.ri { min-width: 120px; }
 /* Outside the workspace the page scrolls: let main grow with its content so the footer stays below it. */
 body:not(.working) > main { flex: 1 0 auto; }
+
+/* ── Outcome tab ── */
+.oc-form { gap: 8px; }
+.oc-row { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+.oc-row input, .oc-row select { width: 100%; min-width: 0; }
+.oc-checks { display: flex; flex-wrap: wrap; gap: 4px 14px; }
+.oc-checks label.check span { font-size: 12.8px; }
+.oc-imp summary { cursor: pointer; font-size: 12.8px; color: var(--muted); }
+.oc-imp .oc-checks { margin-top: 6px; }
+.oc-for { font-size: 12.8px; color: var(--muted); margin: 4px 0 2px; }
+.oc-sec { margin-top: 14px; }
+.oc-sec h3 { margin: 0 0 6px; }
+.oc-big { display: flex; align-items: baseline; gap: 10px; border: 1px solid var(--line); border-left-width: 5px; border-radius: 10px; padding: 8px 12px; background: var(--card-2); }
+.oc-big.good { border-left-color: var(--ok); } .oc-big.borderline { border-left-color: var(--warn); } .oc-big.out { border-left-color: var(--err); } .oc-big.pending { border-left-color: var(--line); }
+.oc-num { font-size: 22px; font-weight: 700; white-space: nowrap; }
+.oc-lab { font-size: 12.8px; color: var(--muted); }
+.oc-txt { font-size: 13px; color: #c6ced8; margin: 6px 0 0; }
+.oc-src { font-size: 11.5px; color: var(--faint); margin: 3px 0 0; }
+.oc-src .doi { font-family: var(--mono); font-size: 10.5px; }
+.oc-ref { cursor: help; }
+.oc-items { list-style: none; margin: 8px 0 0; padding: 0; display: flex; flex-direction: column; gap: 7px; font-size: 12.8px; color: #c6ced8; }
+.oc-items li { border-left: 3px solid var(--line); padding: 2px 0 2px 9px; }
+.oc-items li.worse { border-left-color: var(--warn); } .oc-items li.better { border-left-color: var(--ok); }
+.oc-items li b { color: var(--text); }
+.oc-eff { font-family: var(--mono); font-size: 11px; color: var(--muted); margin-left: 4px; }

@@ -18,6 +18,8 @@ import * as panel from './panel.js';
 import * as training from './training.js';
 import { buildText, buildCsv, buildJson } from './report.js';
 import { mountRegistry } from './registry.js';
+import { outcomeGuide } from '../outcome/guide.js';
+import { outcomeView } from './outcome.js';
 
 const $ = (id) => document.getElementById(id);
 const STATUS_COLOR = { good: '#4ecb8f', borderline: '#f2c14e', out: '#ff7b72', info: '#7fa7d6', pending: '#6f7b8a' };
@@ -959,7 +961,7 @@ function renderTabs(b) {
       t.innerHTML = `Measurements${badge}`;
     }
   }
-  for (const id of ['landmarks', 'measure', 'muscle', 'decision', 'compare', 'appraisal', 'implants']) $(`tab-${id}`).hidden = id !== state.tab;
+  for (const id of ['landmarks', 'measure', 'muscle', 'decision', 'compare', 'appraisal', 'outcome', 'implants']) $(`tab-${id}`).hidden = id !== state.tab;
 }
 
 function renderPanel(b) {
@@ -997,6 +999,10 @@ function renderPanel(b) {
   } else if (state.tab === 'implants') {
     const g = { reverse: 'reverse', pyc: 'hemi', native: 'stemless' }[typeOf(item)] || 'reverse';
     if (!registryPanel) registryPanel = mountRegistry($('implants'), { open: [g], compact: true });
+  } else if (state.tab === 'outcome') {
+    const values = Object.fromEntries(b.results.filter((r) => Number.isFinite(r.value)).map((r) => [r.id, r.value]));
+    const g = outcomeGuide({ type: typeOf(item), clinical: state.clinical, values, findings: item.findings[p.id] || {} });
+    $('outcome').innerHTML = outcomeView(g, state.clinical, typeOf(item));
   } else if (state.tab === 'appraisal') {
     let html = panel.appraisalView(b.appraisal);
     $('appraisal').innerHTML = html;

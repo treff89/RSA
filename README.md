@@ -214,6 +214,32 @@ appear: `fetch.sh` and `fetch_lroi.py` download, `parse_aoa.py`, `parse_njr.py` 
 (PyMuPDF), and `build.py` maps registry rows to implants and writes `src/registry/data.json`. The reports themselves
 are not stored in the repository.
 
+## Likely outcome (Outcome tab)
+
+The Outcome tab turns age, sex, BMI, ASA grade, indication and a few yes/no factors (osteoporosis, previous surgery,
+smoking, diabetes, depression and others), plus whatever the current film shows, into a short summary of published
+outcomes for patients like this one. It works for a planned replacement (from a native film) and for a post-operative
+reverse or hemiarthroplasty film.
+
+- **Revision**: the AOANJRR 2026 shoulder supplementary report's cumulative percent revision for the class and
+  diagnosis. This is adjusted by the registry's own age, sex, ASA and BMI figures within that diagnosis, multiplied
+  together, and then broken down by reason for revision. `tools/registry/parse_aoa_demog.py` and
+  `build_outcome.py` regenerate `src/outcome/registry.json` from the report PDF.
+- **Dislocation** after a reverse, by the number of risk factors (Parsons 2024). **Acromial / scapular spine stress
+  fracture**, from anchor rates by indication times the multivariable odds ratios of Moverman 2024. **Infection**
+  and **function**, from large series and meta-analyses, including one adjusted regression of the 1-year Penn
+  Shoulder Score (Sahoo 2024).
+- **This film**: rules for parameters measured or graded on the film. On a reverse these are notching grade,
+  glenosphere tilt, inferior overhang, LSA/DSA, acromion–tuberosity distance, onlay/inlay, baseplate lucency,
+  acromial fracture and stress shielding. On a pyrocarbon hemiarthroplasty: head oversizing, centre-of-rotation
+  offset and glenoid erosion. On a pre-operative film: CSA, Hamada, Favard and Walch. Each rule states what the
+  literature found, including null results where large series contradict smaller ones.
+
+Every number links to its source (DOI) and carries a verbatim quote, kept in `src/outcome/refs.json` (built by
+`tools/outcome/build_refs.py`). A test checks that every DOI cited in `src/outcome/evidence.js` has a quote. These
+are population figures, not a validated individual prediction: no published model combines film geometry with
+demographics, and multiplying factors assumes they act independently.
+
 ## Using it
 
 1. Pick the study type and drop files (DICOM radiographs, a CT folder, a `.zip`, or PNG/JPEG images).
