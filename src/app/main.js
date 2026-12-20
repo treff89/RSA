@@ -906,12 +906,13 @@ function renderStudy(item, b) {
     if (weak && T === 'reverse') notes.push('<span>The glenosphere was found with low confidence. Check its circle before reading any number: drag the centre and the edge handle, or place it again with three clicks on the dome outline.</span>');
     if (!d.reverse && !d.error && T === 'reverse' && d.implant === 'reverse') notes.push('<span>The implant could not be found automatically on this image. Place the glenosphere by hand: press + next to "Glenosphere outline" and click three points on the dome; the bony landmarks are then estimated around it when you press Detect again.</span>');
     if (T === 'pyc' && !d.head && !d.error && d.implant === 'pyc') notes.push('<span>The prosthetic head could not be found automatically. Place it by hand with three clicks on its outline.</span>');
-    for (const w of item.image.warnings || []) notes.push(`<span>${panel.esc(w)}</span>`);
   } else {
     if (T === 'reverse' && !d.reverse) notes.push('<span>No glenosphere was found automatically in this scan. Place the glenosphere by hand, or switch the study type.</span>');
     if (d.metal && d.metal.saturated) notes.push('<span class="info">Metal is clipped at the scanner\'s maximum CT number; implant edges are taken at half-maximum and may read slightly large.</span>');
-    for (const w of (item.volume.info && item.volume.info.warnings) || []) notes.push(`<span>${panel.esc(w)}</span>`);
   }
+  // notes about the file itself (format, scale, burned-in text): folded away, they repeat the scale line and the export warning
+  const fileNotes = (item.kind === 'xray' ? item.image.warnings : item.volume.info && item.volume.info.warnings) || [];
+  if (fileNotes.length) notes.push(`<details class="file-notes"><summary>${fileNotes.length} note${fileNotes.length === 1 ? '' : 's'} on this image file</summary>${fileNotes.map((w) => `<span>${panel.esc(w)}</span>`).join('')}</details>`);
   $('detect-note').innerHTML = notes.join('');
   // calibration
   const cal = b.protocol.calibration;

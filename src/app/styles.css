@@ -543,3 +543,9 @@ body:not(.working) > main { flex: 1 0 auto; }
 .oc-items li.worse { border-left-color: var(--warn); } .oc-items li.better { border-left-color: var(--ok); }
 .oc-items li b { color: var(--text); }
 .oc-eff { font-family: var(--mono); font-size: 11px; color: var(--muted); margin-left: 4px; }
+
+/* ── side panel tidy (panel-tidy branch) ── */
+/* notes on the image file, folded under one line in the Study card */
+.file-notes summary { font-size: 12.5px; color: var(--muted); }
+.file-notes[open] summary { margin-bottom: 4px; }
+.file-notes > span { display: block; margin-top: 3px; }
