@@ -85,7 +85,11 @@ analysed as that type. On a radiograph **every landmark is placed automatically*
 * **Bony landmarks are learned.** Positions of the acromion, glenoid rim, tuberosity, fossa floor and best-fit-circle
   points were learned from annotated radiographs, relative to the implant (`src/detect/model.json`, written by
   `test/corpus/learn.mjs`). Each landmark uses whichever method scored best in leave-one-out testing: its learned
-  position, a search for its learned local appearance, or the extreme point of the bony outline nearby. They are
+  position, a search for its learned local appearance, or the extreme point of the bony outline nearby. In December
+  2026 the reverse model was extended from 120 to 237 films (`test/corpus/learn-pool.mjs` pools new annotations into
+  the shipped statistics and keeps a landmark as it was unless the new films, scored held-out, show a gain). Median
+  error on the 117 new films, in glenosphere radii: acromion undersurface 0.48 → 0.38, inferior glenoid 0.26 → 0.23,
+  greater tuberosity top 0.43 → 0.41, superior glenoid 0.32 → 0.31; acromion edge and lateral tuberosity unchanged. They are
   drawn dashed and listed as "Estimated — check"; measurements resting on them are **provisional** until confirmed.
 * **Correct the implant and the rest follows.** Dragging or re-placing the glenosphere, its face, the head or the
   stem re-places every bony landmark that is still an estimate; anything you placed or confirmed stays where it is.
