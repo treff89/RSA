@@ -557,7 +557,7 @@ body:not(.working) > main { flex: 1 0 auto; }
 .kr { display: inline-flex; align-items: baseline; gap: 4px; max-width: 100%; min-width: 0; background: var(--card-2); border: 1px solid var(--line); border-left: 3px solid var(--line); border-radius: 7px; padding: 2px 8px 2px 6px; font-size: 12.5px; cursor: pointer; }
 .kr:hover { border-color: #4a586b; }
 .kr:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
-.kr.good { border-left-color: var(--ok); } .kr.borderline { border-left-color: var(--warn); } .kr.out { border-left-color: var(--err); }
+.kr.good { border-left-color: var(--ok); } .kr.borderline { border-left-color: var(--warn); } .kr.out { border-left-color: var(--err); } .kr.info { border-left-color: var(--info); }
 .kr.prov { border-style: dashed; border-left-style: solid; }
 .kr-l { color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 15em; }
 .kr-v { font-family: var(--mono); font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap; }

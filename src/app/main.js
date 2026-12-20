@@ -965,10 +965,18 @@ function renderTabs(b) {
   for (const id of ['landmarks', 'measure', 'muscle', 'decision', 'compare', 'appraisal', 'outcome', 'implants']) $(`tab-${id}`).hidden = id !== state.tab;
 }
 
+function outcomeFor(b) {
+  const values = Object.fromEntries(b.results.filter((r) => Number.isFinite(r.value)).map((r) => [r.id, r.value]));
+  return outcomeGuide({ type: typeOf(b.item), clinical: state.clinical, values, findings: b.item.findings[b.protocol.id] || {} });
+}
+
 function renderPanel(b) {
   const item = b.item, set = lmSet(item), p = b.protocol;
   renderTabs(b);
-  $('key-results').innerHTML = panel.keyResults(b.appraisal);
+  const og = outcomeFor(b);
+  const rev5 = og.ready && og.revision ? og.revision.est['5'] : null;
+  $('key-results').innerHTML = panel.keyResults(b.appraisal) + (Number.isFinite(rev5) && state.tab !== 'outcome'
+    ? `<button class="kr info" data-act="outcome-go" title="Likely outcome: registry revision risk adjusted for this patient — open the Outcome tab"><span class="kr-l">Revision 5 y</span> <span class="kr-v">${rev5.toFixed(1)}%</span></button>` : '');
   if (state.tab === 'landmarks') {
     const lm = p.landmarks.find((l) => l.id === state.active);
     const need = lm ? (lm.kind === 'circle' ? 3 : lm.kind === 'point' ? 1 : 2) : 0;
@@ -1002,9 +1010,7 @@ function renderPanel(b) {
     const g = { reverse: 'reverse', pyc: 'hemi', native: 'stemless' }[typeOf(item)] || 'reverse';
     if (!registryPanel) registryPanel = mountRegistry($('implants'), { open: [g], compact: true });
   } else if (state.tab === 'outcome') {
-    const values = Object.fromEntries(b.results.filter((r) => Number.isFinite(r.value)).map((r) => [r.id, r.value]));
-    const g = outcomeGuide({ type: typeOf(item), clinical: state.clinical, values, findings: item.findings[p.id] || {} });
-    $('outcome').innerHTML = outcomeView(g, state.clinical, typeOf(item));
+    $('outcome').innerHTML = outcomeView(og, state.clinical, typeOf(item));
   } else if (state.tab === 'appraisal') {
     let html = panel.appraisalView(b.appraisal);
     $('appraisal').innerHTML = html;
@@ -1293,6 +1299,7 @@ function bind() {
         case 'lm-clear': delete set.values[id]; delete set.state[id]; if (state.active === id) disarm(); refresh(); break;
         case 'lm-confirm': set.state[id] = 'manual'; refresh(); break;
         case 'lm-go': goTo(id); break;
+        case 'outcome-go': setTab('outcome'); break;
         case 'key-go': state.selMetric = act.dataset.metric || null; setTab('measure'); { const r = act.dataset.findingGo ? $('f-list') : document.querySelector('#m-list .m.sel'); if (r) r.scrollIntoView({ block: 'nearest' }); } break;
         case 'switch': setImplant(act.dataset.implant); break;
         case 'roi': roiStart(act.dataset.muscle, act.dataset.kind); break;
