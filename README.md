@@ -29,7 +29,7 @@ film. With both films normalised, the Compare tab compares them at the same arm 
 
 **Comparison.** Drop the post-operative and pre-operative films together: on a reverse study a film with no implant
 is taken as the pre-operative film, analysed as a native shoulder (head, glenoid, acromion, tuberosity and shaft line
-placed automatically), and the Comparison tab opens with two headline cards — **distalisation** (DSA change and arm
+placed automatically), and the Compare tab opens with two headline cards — **distalisation** (DSA change and arm
 lengthening) and **lateralisation** (LSA change and humeral lateralisation) — at matched arm position. The match can run
 either way (post-op humerus turned to the pre-op arm position, or pre-op to post-op) or bring both to the standard
 position (SHARA 104°). Alternatively, on a reverse film, *Add pre-op X-ray* in the *Comparison* tab loads the pre-operative film (anonymised
