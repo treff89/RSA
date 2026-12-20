@@ -563,3 +563,8 @@ body:not(.working) > main { flex: 1 0 auto; }
 .kr-v { font-family: var(--mono); font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .kr.good .kr-v { color: var(--ok); } .kr.borderline .kr-v { color: var(--warn); } .kr.out .kr-v { color: var(--err); }
 .kr-more { font-size: 12px; }
+/* tab bar: compact, so six tabs fit one row at 1440 px; with more tabs (or a narrower panel) the extra ones wrap
+   left-aligned instead of one tab stretching across a second row */
+.tabs { gap: 2px; padding: 3px; }
+.tabs button { flex: 0 1 auto; padding: 6px; font-size: 12.5px; }
+.tabs button .n { margin-left: 3px; padding: 0 5px; }
