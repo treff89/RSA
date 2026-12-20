@@ -125,7 +125,9 @@ export function outlineExtreme(g, F, q0, sd, kind, span) {
 export function templateSearch(g, F, m, opts = {}) {
   const { N, half } = m.patch || DEFAULT_PATCH;
   const lambda = opts.lambda ?? m.lambda ?? 0.15;
-  const T = m.template, E = (m.exemplars || []).map((e) => e.p).filter((p) => p && p.length === N * N);
+  // the mean template, plus any cluster templates (a few looks of the same landmark, learned from the corpus)
+  const Ts = [m.template, ...(m.templates || [])].filter((t) => t && t.length === N * N);
+  const T = Ts.length ? Ts : null, E = (m.exemplars || []).map((e) => e.p).filter((p) => p && p.length === N * N);
   if (!T && !E.length) return null;
   let best = null, bv = -Infinity, bc = 0, bx = false;
   const [sx, sy] = m.sd;
@@ -139,7 +141,8 @@ export function templateSearch(g, F, m, opts = {}) {
     const pen = lambda * ((dx / sx) ** 2 + (dy / sy) ** 2) / 2;
     let c = -Infinity, v = -Infinity, ex = false;
     if (T) {
-      c = 0; for (let t = 0; t < T.length; t++) c += p[t] * T[t]; c /= T.length; v = c - pen;
+      for (const Tk of T) { let ck = 0; for (let t = 0; t < Tk.length; t++) ck += p[t] * Tk[t]; ck /= Tk.length; if (ck > c) c = ck; }
+      v = c - pen;
       if (!tops[0] || v > tops[0].v) tops[0] = { v, dx, dy };
     }
     for (let i = 0; i < E.length; i++) {

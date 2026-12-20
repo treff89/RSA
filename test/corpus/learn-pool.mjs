@@ -32,6 +32,33 @@ const W = +opt('--weight', '1');
 const only = opt('--only', null) ? new Set(opt('--only').split(',')) : null;
 const OUTLINE = { reverse: { gtl: 'lateral', acr: 'lateral', gts: 'superior' }, hemi: { pcA: 'lateral', acr: 'lateral', gts: 'superior', pcB: 'superior' } }[type] || {};
 const LAMBDAS = [0.05, 0.15, 0.35];
+const MIX = +opt('--mix', '0');   // > 0: also try the mean template plus up to MIX cluster templates
+
+// spherical k-means of patches into k cluster templates, each rescaled to the RMS of the mean template so the
+// position penalty keeps its meaning; clusters with fewer than 4 films are dropped
+function clusters(ps, k, ref) {
+  if (k < 1 || ps.length < 4 * k) return [];
+  const len = ref.length, rms = (v) => Math.sqrt(v.reduce((a, x) => a + x * x, 0) / v.length) || 1;
+  const dot = (a, b) => { let s = 0; for (let t = 0; t < len; t++) s += a[t] * b[t]; return s; };
+  const C = [];
+  // farthest-point start: the patch least like the mean template, then least like those chosen
+  while (C.length < k) {
+    let bi = -1, bv = Infinity;
+    ps.forEach((r, i) => { const v = Math.max(dot(r.p, ref) / rms(ref), ...C.map((c) => dot(r.p, c) / rms(c))); if (v < bv) { bv = v; bi = i; } });
+    C.push(ps[bi].p.slice());
+  }
+  let lab = [];
+  for (let it = 0; it < 8; it++) {
+    lab = ps.map((r) => { let b = 0, bv = -Infinity; C.forEach((c, j) => { const v = dot(r.p, c) / rms(c); if (v > bv) { bv = v; b = j; } }); return b; });
+    for (let j = 0; j < k; j++) {
+      const mem = ps.filter((_, i) => lab[i] === j);
+      if (!mem.length) continue;
+      for (let t = 0; t < len; t++) C[j][t] = mem.reduce((a, r) => a + r.p[t], 0) / mem.length;
+    }
+  }
+  const R = rms(ref);
+  return C.filter((_, j) => lab.filter((l) => l === j).length >= 4).map((c) => { const f = R / rms(c); return c.map((v) => v * f); });
+}
 
 const med = (xs) => { const s = [...xs].sort((a, b) => a - b); return s.length ? s[Math.floor(s.length / 2)] : NaN; };
 const q75 = (xs) => { const s = [...xs].sort((a, b) => a - b); return s.length ? s[Math.min(s.length - 1, Math.floor(0.75 * s.length))] : NaN; };
@@ -111,10 +138,11 @@ for (const [id, m] of Object.entries(base.landmarks)) {
       template = new Array(len);
       for (let t = 0; t < len; t++) { let s = nT * (T0 ? T0[t] : 0); for (const r of ps) s += r.p[t]; template[t] = s / Math.max(1e-9, nT + ps.length); }
     }
-    return { q, sd, template, patch: P };
+    const templates = MIX && template ? clusters(ps, MIX, template) : [];
+    return { q, sd, template, templates, patch: P };
   };
   const err = { shipped: [], prior: [], outline: [] };
-  for (const l of LAMBDAS) err[`template:${l}`] = [];
+  for (const l of LAMBDAS) { err[`template:${l}`] = []; if (MIX) err[`mix:${l}`] = []; }
   for (const t of have) {
     const d = (q) => Math.hypot(q[0] - t.q[0], q[1] - t.q[1]);
     const g = t.f.g, Fr = t.f.F[fr];
@@ -125,19 +153,32 @@ for (const [id, m] of Object.entries(base.landmarks)) {
     err.shipped.push(d(qs));
     const pm = pool(have.filter((r) => r !== t));
     err.prior.push(d(pm.q));
-    if (pm.template) for (const l of LAMBDAS) { const r = templateSearch(g, Fr, { ...pm, lambda: l }); err[`template:${l}`].push(d(r ? r.q : pm.q)); }
+    if (pm.template) for (const l of LAMBDAS) {
+      const r = templateSearch(g, Fr, { ...pm, templates: [], lambda: l }); err[`template:${l}`].push(d(r ? r.q : pm.q));
+      if (MIX) { const rm = templateSearch(g, Fr, { ...pm, lambda: l }); err[`mix:${l}`].push(d(rm ? rm.q : pm.q)); }
+    }
     if (OUTLINE[id]) { const r = outlineExtreme(g, Fr, pm.q, pm.sd, OUTLINE[id], t.f.span); err.outline.push(d(r || pm.q)); }
   }
   const cands = Object.keys(err).filter((k) => k !== 'shipped' && err[k].length);
   const best = cands.reduce((b, k) => (score(err[k]) < score(err[b]) ? k : b), 'prior');
+  if (score(err.shipped) <= score(err[best]) + 0.02) {
+    // the shipped landmark already does as well on films it never saw: keep it untouched
+    out.landmarks[id] = m;
+    console.log(`  ${id.padEnd(4)} n ${have.length}: shipped ${med(err.shipped).toFixed(2)} (p75 ${q75(err.shipped).toFixed(2)}) beats pooled ${best} ${med(err[best]).toFixed(2)} (p75 ${q75(err[best]).toFixed(2)}) → kept as shipped`);
+    report.push({ id, n: have.length, shipped: [med(err.shipped), q75(err.shipped)], pooled: [med(err[best]), q75(err[best])], method: 'shipped' });
+    continue;
+  }
   const full = pool(have);
-  const method = best.startsWith('template:') ? 'template' : best;
+  const method = best.startsWith('template:') || best.startsWith('mix:') ? 'template' : best;
   const nm = { frame: fr, method, q: full.q.map((v) => +v.toFixed(3)), sd: full.sd.map((v) => +v.toFixed(3)), n: Math.round((m.n || 0) + have.length), looMedian: +med(err[best]).toFixed(3) };
   if (method === 'outline') nm.outline = OUTLINE[id];
-  if (method === 'template') { nm.template = full.template.map((v) => +v.toFixed(3)); nm.patch = P; nm.lambda = +best.split(':')[1]; }
+  if (method === 'template') {
+    nm.template = full.template.map((v) => +v.toFixed(3)); nm.patch = P; nm.lambda = +best.split(':')[1];
+    if (best.startsWith('mix:') && full.templates.length) nm.templates = full.templates.map((t) => t.map((v) => +v.toFixed(3)));
+  }
   else if (full.template) { nm.template = full.template.map((v) => +v.toFixed(3)); nm.patch = P; }   // kept for training mode
   out.landmarks[id] = nm;
-  const line = `  ${id.padEnd(4)} n ${have.length}: shipped ${med(err.shipped).toFixed(2)} (p75 ${q75(err.shipped).toFixed(2)}) | pooled prior ${med(err.prior).toFixed(2)} | ${LAMBDAS.map((l) => `t${l} ${med(err[`template:${l}`]).toFixed(2)}`).join(' ')}${err.outline.length ? ` | outline ${med(err.outline).toFixed(2)}` : ''} → ${best} ${med(err[best]).toFixed(2)} (p75 ${q75(err[best]).toFixed(2)})`;
+  const line = `  ${id.padEnd(4)} n ${have.length}: shipped ${med(err.shipped).toFixed(2)} (p75 ${q75(err.shipped).toFixed(2)}) | pooled prior ${med(err.prior).toFixed(2)} | ${LAMBDAS.map((l) => `t${l} ${med(err[`template:${l}`]).toFixed(2)}${MIX ? `/m ${med(err[`mix:${l}`]).toFixed(2)}` : ''}`).join(' ')}${err.outline.length ? ` | outline ${med(err.outline).toFixed(2)}` : ''} → ${best} ${med(err[best]).toFixed(2)} (p75 ${q75(err[best]).toFixed(2)})`;
   console.log(line);
   report.push({ id, n: have.length, shipped: [med(err.shipped), q75(err.shipped)], pooled: [med(err[best]), q75(err[best])], method: best });
 }
