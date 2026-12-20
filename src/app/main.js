@@ -968,6 +968,7 @@ function renderTabs(b) {
 function renderPanel(b) {
   const item = b.item, set = lmSet(item), p = b.protocol;
   renderTabs(b);
+  $('key-results').innerHTML = panel.keyResults(b.appraisal);
   if (state.tab === 'landmarks') {
     const lm = p.landmarks.find((l) => l.id === state.active);
     const need = lm ? (lm.kind === 'circle' ? 3 : lm.kind === 'point' ? 1 : 2) : 0;
@@ -1292,6 +1293,7 @@ function bind() {
         case 'lm-clear': delete set.values[id]; delete set.state[id]; if (state.active === id) disarm(); refresh(); break;
         case 'lm-confirm': set.state[id] = 'manual'; refresh(); break;
         case 'lm-go': goTo(id); break;
+        case 'key-go': state.selMetric = act.dataset.metric || null; setTab('measure'); { const r = act.dataset.findingGo ? $('f-list') : document.querySelector('#m-list .m.sel'); if (r) r.scrollIntoView({ block: 'nearest' }); } break;
         case 'switch': setImplant(act.dataset.implant); break;
         case 'roi': roiStart(act.dataset.muscle, act.dataset.kind); break;
         case 'roi-clear': cur().rois = cur().rois.filter((r) => r.muscle !== act.dataset.muscle); refresh(); break;

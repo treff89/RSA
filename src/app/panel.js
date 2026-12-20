@@ -237,4 +237,30 @@ function keyCard(k, c) {
   return `<div class="kcard ${st}"><div class="k-title">${esc(k.title)}</div><div class="k-big">${esc(big)}</div>${pre}${dist}${post}${d && d.status !== 'info' && d.say ? `<p class="k-say">${esc(d.say)}</p>` : ''}</div>`;
 }
 
+/** Short names for the key-results chips (the full label is in the chip's title). */
+const KEY_SHORT = {
+  ahd: 'AHD', atd: 'ATD', csa: 'CSA', ai: 'AI', laa: 'LAA', dti: 'DTI', lho: 'LHO', dma: 'DMA', dwa: 'DWA', pat: 'PAT', pac: 'PAC',
+  tilt: 'Tilt', overhang: 'Overhang', stemAlign: 'Stem', frM: 'FR metaphysis', frD: 'FR tip', corInf: 'COR inferior', corLat: 'COR lateral',
+  corDev: 'COR deviation', gtLat: 'GT lateral', gsApparent: 'GS diameter', gsDiam: 'GS diameter', version: 'Version', incl: 'Inclination',
+  sublux: 'Subluxation', subluxScap: 'Subluxation', headSize: 'Head size', headDiam: 'Head diameter', hh: 'Head height', medOff: 'Head offset',
+  glenMed: 'Medialisation', supMig: 'Superior migration', osteophyte: 'Osteophyte', notching: 'Notching', baseplate: 'Baseplate',
+  seating: 'Seating', screws: 'Screws', humLucency: 'Humeral lucency', stressShield: 'Stress shielding', acromion: 'Acromion fracture',
+  instability: 'Instability', ho: 'HO', design: 'Design', hamada: 'Hamada', favard: 'Favard', jointSpace: 'Joint space', walch: 'Walch',
+  glenoidErosion: 'Glenoid erosion', tuberosity: 'Tuberosity', boneLoss: 'Bone stock',
+};
+
+/**
+ * Key results above the tabs: the verdict word and the graded values, concerns first (up to `max`). Each chip opens
+ * that row on the Measurements tab. Empty when nothing is graded yet.
+ */
+export function keyResults(a, max = 5) {
+  const graded = [...a.concerns, ...a.borderline, ...a.reassuring];
+  if (!graded.length) return '';
+  const short = (x) => { const m = /\(([A-Za-z]{2,6})\)$/.exec(x.label); return m ? m[1] : KEY_SHORT[x.id] || x.label; };
+  const val = (x) => String(x.text).replace(/\s*\(.*\)$/, '').replace(/ — .*$/, '');
+  const chips = graded.slice(0, max).map((x) => `<button class="kr ${x.status}${x.provisional ? ' prov' : ''}" data-act="key-go" ${x.kind === 'metric' ? `data-metric="${esc(x.id)}"` : 'data-finding-go="1"'} title="${esc(`${x.label}: ${x.text}${x.tag ? ` (${x.tag})` : ''}${x.provisional ? ' — provisional: rests on estimated landmarks' : ''}`)}"><span class="kr-l">${esc(short(x))}</span> <span class="kr-v">${esc(val(x))}</span></button>`).join('');
+  const more = graded.length > max ? `<button class="link kr-more" data-act="key-go">+${graded.length - max} more</button>` : '';
+  return `<span class="kr-word ${a.verdict.status}">${VERDICT_WORD[a.verdict.status]}</span>${chips}${more}`;
+}
+
 export { bandFor };
