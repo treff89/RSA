@@ -68,7 +68,7 @@ function refsHtml(keys) {
 export function measurementRow(r, selected) {
   let body;
   if (r.status === 'pending') {
-    const why = r.needsScale ? 'needs a calibrated image (enter the implant size)' : r.missing.length ? `needs: ${r.missing.map((m) => esc(r.missingLabels?.[m] || m)).join(', ')}` : 'cannot be computed from these landmarks';
+    const why = r.needsScale ? 'needs calibration (implant size)' : r.missing.length ? `needs: ${r.missing.map((m) => esc(r.missingLabels?.[m] || m)).join(', ')}` : 'cannot be computed from these landmarks';
     body = `<div class="m-head"><span class="m-label">${esc(r.label)}</span><span class="m-value none">—</span></div><p class="m-why">${why}</p>`;
   } else {
     body = `<div class="m-head"><span class="m-label">${esc(r.label)}</span><span class="m-value">${esc(r.text)}</span></div>
