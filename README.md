@@ -81,15 +81,20 @@ analysed as that type. On a radiograph **every landmark is placed automatically*
   boxes are ignored. The stem is traced on the most elongated metal body; the glenosphere or head is the best
   convex arc of the metal outline that is anatomically placed (beyond the stem for a glenosphere, on it for a head);
   when the outline is lobed (a lateralised glenosphere overlapped by the humeral tray) a looser second search is
-  made and the result flagged low-confidence. The glenosphere face comes from the implant's own straight back edge.
+  made and the result flagged low-confidence. On reverse films the choice among the candidate circles, and which side
+  is lateral, are learned (`src/detect/circle-rank.json`): with whole articles held out, the right glenosphere was
+  chosen on 84% of 261 annotated published films, against 67% for the earlier rules. A "stem" that starts medial to
+  the glenosphere is really the glenoid screws, and is searched for again on the humeral side. When the app does not ask you to
+  check the circle it was right about 95% of the time; when it does, about 7 times in 10.
+  The glenosphere face comes from the implant's own straight back edge.
 * **Bony landmarks are learned.** Positions of the acromion, glenoid rim, tuberosity, fossa floor and best-fit-circle
   points were learned from annotated radiographs, relative to the implant (`src/detect/model.json`, written by
   `test/corpus/learn.mjs`). Each landmark uses whichever method scored best in leave-one-out testing: its learned
   position, a search for its learned local appearance, or the extreme point of the bony outline nearby. In December
-  2026 the reverse model was extended from 120 to 237 films (`test/corpus/learn-pool.mjs` pools new annotations into
-  the shipped statistics and keeps a landmark as it was unless the new films, scored held-out, show a gain). Median
-  error on the 117 new films, in glenosphere radii: acromion undersurface 0.48 → 0.38, inferior glenoid 0.26 → 0.23,
-  greater tuberosity top 0.43 → 0.41, superior glenoid 0.32 → 0.31; acromion edge and lateral tuberosity unchanged. They are
+  2026 about 260 more reverse films were annotated and scored against the model (`test/corpus/learn-pool.mjs`; whole
+  articles held out, so films of one patient never help each other). Only the acromion undersurface improved beyond
+  chance (median error 0.46 → 0.34 glenosphere radii on 183 films, 95% interval of the change −0.16 to −0.08); the
+  other landmarks were already as good and are unchanged. They are
   drawn dashed and listed as "Estimated — check"; measurements resting on them are **provisional** until confirmed.
 * **Correct the implant and the rest follows.** Dragging or re-placing the glenosphere, its face, the head or the
   stem re-places every bony landmark that is still an estimate; anything you placed or confirmed stays where it is.

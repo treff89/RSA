@@ -16,6 +16,7 @@
 import { downsample, gaussianBlur, connectedComponents, distanceTransformSq, percentiles, fitCircle, fitLine, median } from './image.js';
 import { frames as learnedFrames, placeLearned } from './learned.js';
 import MODEL from './model.json' with { type: 'json' };
+import RANK from './circle-rank.json' with { type: 'json' };
 
 const WORK = 640;                    // working size of the shorter image side
 const BONY = 0.45, PRIOR = 0.3;      // confidence of a snapped / proportion-only bony landmark
@@ -822,7 +823,7 @@ function findCircle(P, M, stem, opts, log = () => {}) {
   }
   log(`outline ${B.n} px; radius ${rmin.toFixed(1)}–${rmax.toFixed(1)}; ${cands.length} candidates`);
   if (opts.debug) Object.assign(opts.debug, { P, M, B, cands, rmin, rmax });
-  if (!cands.length) return null;
+  if (!cands.length || opts.sampleOnly) return null;
   cands.sort((p, q) => q.deg - p.deg);
   let best = null;
   const all = [];
@@ -878,6 +879,165 @@ function findCircle(P, M, stem, opts, log = () => {}) {
   log(`best circle ${best ? `(${best.cx.toFixed(0)},${best.cy.toFixed(0)}) r ${best.r.toFixed(1)} run ${best.run} cov ${best.deg} fill ${best.fill.toFixed(2)}` : 'none'}`);
   if (!alts.length) return null;
   return { ...alts[0], alts, sizes };
+}
+
+/**
+ * Every distinct circle the implant outline supports, each with scale-free features for the learned choice
+ * (circle-rank.js). Wider than findCircle's own shortlist: strict and relaxed passes, circles that share a centre
+ * but differ in size, no veto by fill.
+ */
+export const CIRCLE_FEATURES = ['run', 'deg', 'fill', 'domeFill', 'edge', 'edgeAll', 'inEdge', 'ringFar', 'ringNear', 'sizeStem', 'sizeFilm',
+  'along', 'off', 'border', 'nested', 'holds', 'relaxed', 'noStem', 'offAxis', 'height'];
+export function circleCandidates(P, M, stem, opts = {}) {
+  const { w, h, ub } = P, short = Math.min(w, h), B = boundary(P, M), out = [];
+  const same = (a, b, dc, dr) => Math.hypot(a.cx - b.cx, a.cy - b.cy) < dc * Math.min(a.r, b.r) && Math.abs(a.r - b.r) < dr * Math.min(a.r, b.r);
+  for (const relax of [false, true]) {
+    const dbg = {};
+    findCircle(P, M, stem, { ...opts, relax, debug: dbg, sampleOnly: true });
+    if (!dbg.cands || !dbg.cands.length) continue;
+    const tol = Math.max(1.2, 0.035 * dbg.rmin) * (relax ? 2.5 : 1), dotMin = relax ? 0.6 : 0.8;
+    const seeds = [];
+    for (const c of [...dbg.cands].sort((a, b) => b.deg - a.deg)) {
+      if (seeds.some((s) => same(s, c, 0.15, 0.1))) continue;
+      seeds.push(c); if (seeds.length >= 40) break;
+    }
+    for (const c of seeds) {
+      let cur = c;
+      for (let k = 0; k < 2; k++) {
+        const pts = [];
+        for (const i of coverage(B, cur.cx, cur.cy, cur.r, tol, dotMin).idx) pts.push(B.px[i], B.py[i]);
+        const fit = pts.length >= 16 ? fitCircle(pts) : null;
+        if (fit && fit.r >= dbg.rmin * 0.9 && fit.r <= dbg.rmax * 1.1) cur = { cx: fit.cx, cy: fit.cy, r: fit.r };
+      }
+      if (out.some((o) => same(o, cur, 0.12, 0.08))) continue;
+      const cov = coverage(B, cur.cx, cur.cy, cur.r, tol, dotMin), arc = longestArc(cov.bins), run = arc ? arc[1] - arc[0] : 0;
+      if (run < 40) continue;
+      out.push({ ...cur, deg: cov.deg, run, arc, relaxed: relax ? 1 : 0 });
+    }
+  }
+  const at = (a, x, y) => { x = Math.round(x); y = Math.round(y); return x < 0 || y < 0 || x >= w || y >= h ? 0 : a[y * w + x]; };
+  for (const c of out) {
+    const { cx, cy, r } = c;
+    // brightness step across the circle itself, on its best arc and all round: seen also where the mask is not
+    let e1 = 0, n1 = 0, e2 = 0;
+    for (let k = 0; k < 120; k++) {
+      const d = k * 3, t = d * Math.PI / 180, ux = Math.cos(t), uy = Math.sin(t);
+      const v = Math.max(-0.3, Math.min(0.3, at(ub, cx + 0.92 * r * ux, cy + 0.92 * r * uy) - at(ub, cx + 1.08 * r * ux, cy + 1.08 * r * uy)));
+      e2 += v / 120;
+      if (c.arc && (d >= c.arc[0] ? d : d + 360) <= c.arc[1]) { e1 += v; n1++; }
+    }
+    // implant outline running through the inside of the disc: the circle spans more than one part, or is not a dome
+    let ins = 0;
+    for (let i = 0; i < B.n; i++) if (Math.hypot(B.px[i] - cx, B.py[i] - cy) < 0.8 * r) ins++;
+    const ref = stem ? stem.prox : [cx, cy + r];
+    let ex = cx - ref[0], ey = cy - ref[1]; const el = Math.hypot(ex, ey) || 1; ex /= el; ey /= el;
+    let ff = 0, fn = 0, nf = 0, nn = 0;
+    for (let k = 0; k < 72; k++) {
+      const t = k * 5 * Math.PI / 180, ux = Math.cos(t), uy = Math.sin(t), away = ux * ex + uy * ey;
+      for (const q of [1.15, 1.35, 1.6]) { const m = at(M.mask, cx + q * r * ux, cy + q * r * uy) ? 1 : 0; if (away > 0.2) { ff += m; fn++; } else { nf += m; nn++; } }
+    }
+    let nested = 0, holds = 0;
+    for (const o of out) {
+      if (o === c) continue;
+      const d = Math.hypot(o.cx - cx, o.cy - cy);
+      if (o.r > 1.15 * r && d + 0.6 * r < o.r) nested = Math.max(nested, o.run / 360);
+      if (r > 1.15 * o.r && d + 0.6 * o.r < r) holds = Math.max(holds, o.run / 360);
+    }
+    const along = stem ? ((cx - stem.tip[0]) * stem.d[0] + (cy - stem.tip[1]) * stem.d[1]) / stem.len : 1.2;
+    const off = stem ? Math.abs((cx - stem.tip[0]) * stem.n[0] + (cy - stem.tip[1]) * stem.n[1]) / r : 1.2;
+    const cl = (v, a, b) => Math.max(a, Math.min(b, v));
+    c.f = [c.run / 360, c.deg / 360, fill(P, M, cx, cy, r), c.arc ? halfFill(P, M, cx, cy, r, (c.arc[0] + c.arc[1]) / 2) : 0,
+      n1 ? 5 * e1 / n1 : 0, 5 * e2, cl(ins / (2 * Math.PI * r), 0, 2), fn ? ff / fn : 0, nn ? nf / nn : 0,
+      stem ? cl(Math.log(r / (1.8 * stem.wd)), -2, 1.5) : 0, cl(Math.log(r / (0.12 * short)), -2, 1.5), cl(along, -0.5, 2), cl(off, 0, 4),
+      cl(Math.min(cx, cy, w - cx, h - cy) / r, -1, 3), nested, holds, c.relaxed, stem ? 0 : 1,
+      stem ? cl(Math.abs(off * r / Math.max(1, stem.len)), 0, 1.5) : 0.2, cl(cy / h, 0, 1)];
+  }
+  return out;
+}
+
+/**
+ * The glenosphere among circleCandidates(), by weights learned from annotated reverse films (circle-rank.json; a
+ * conditional logit). Scored on articles left out of the fit, it finds the glenosphere on 84% of films where the
+ * rules (arc length x fill x position on the stem) found 67%. `hand`: the rules' choice, kept among the alternatives.
+ * p is the probability mass on this circle and its near-duplicates; the score puts p = 0.7 (above it 95% were right,
+ * below it 72%) at the 0.6 under which the app asks the reader to check the circle.
+ */
+export function rankCircles(cands, hand = null) {
+  if (!cands.length) return null;
+  const { mu, sd, w } = RANK;
+  for (const c of cands) c.s = w.reduce((t, wk, k) => t + wk * Math.max(-4, Math.min(4, (c.f[k] - mu[k]) / (sd[k] || 1))), 0);
+  const all = [...cands].sort((a, b) => b.s - a.s), top = all[0];
+  let tot = 0, near = 0;
+  for (const c of all) {
+    const q = Math.exp(c.s - top.s); tot += q; c.q = q;
+    if (Math.hypot(c.cx - top.cx, c.cy - top.cy) < 0.3 * top.r && c.r > 0.75 * top.r && c.r < 1.33 * top.r) near += q;
+  }
+  const p = near / tot, score = (v) => (v < 0.7 ? v * 6 / 7 : 0.6 + (v - 0.7) * 7 / 6);
+  const alts = [];
+  for (const c of all) {
+    if (alts.some((a) => Math.hypot(a.cx - c.cx, a.cy - c.cy) < 0.3 * Math.min(a.r, c.r) && Math.abs(a.r - c.r) < 0.2 * Math.min(a.r, c.r))) continue;
+    alts.push({ cx: c.cx, cy: c.cy, r: c.r, score: score(c === top ? p : c.q / tot) });
+    if (alts.length >= 5) break;
+  }
+  return { cx: top.cx, cy: top.cy, r: top.r, run: top.run, deg: top.deg, fill: top.f[2], arc: top.arc, p, score: score(p),
+    alts: [...alts, ...(hand ? hand.alts || [hand] : [])], sizes: (hand && hand.sizes) || [] };
+}
+
+/**
+ * Which way is lateral, seen from the glenosphere? Cues, each signed (+ = towards the right of the image) and in radii
+ * where they are lengths: the stem axis at the height of the circle, the middle and the tip of the stem, the middle
+ * of the dome's arc, metal on one side against the other (screws and baseplate are medial), and film brightness
+ * beside the implant (the chest side is brighter).
+ */
+export const SIDE_CUES = ['axisX', 'midX', 'tipX', 'arcX', 'metalX', 'screwX', 'brightX'];
+// logistic weights on 263 annotated reverse films; on articles left out of the fit the side was wrong on 5 of them (none
+// of the 229 with the right circle), against 17 for "away from the top of the stem", which fails when the stem is traced
+// on through the joint
+const SIDE_W = [0.697, 0.373, 0.285, 1.219, 0.299, -3.332, -1.298];
+export function sideCues(P, M, stem, c) {
+  const { w, h, ub } = P, { cx, cy, r } = c, cl = (v, a) => Math.max(-a, Math.min(a, v));
+  const o = [0, 0, 0, 0, 0, 0, 0];
+  if (stem) {
+    const t = Math.abs(stem.d[1]) > 0.3 ? (cy - stem.tip[1]) / stem.d[1] : 0;
+    o[0] = t ? cl((stem.tip[0] + t * stem.d[0] - cx) / r, 2) : 0;
+    o[1] = cl(((stem.prox[0] + stem.tip[0]) / 2 - cx) / r, 3); o[2] = cl((stem.tip[0] - cx) / r, 4);
+  }
+  if (c.arc) o[3] = Math.cos((c.arc[0] + c.arc[1]) / 2 * Math.PI / 180);
+  let ml = 0, mr = 0, sl = 0, sr = 0, bl = 0, br = 0, nl = 0, nr = 0;
+  const step = Math.max(1, Math.round(r / 20));
+  for (let y = Math.max(0, Math.floor(cy - 1.2 * r)); y <= Math.min(h - 1, cy + 2 * r); y += step) for (let x = Math.max(0, Math.floor(cx - 3.2 * r)); x <= Math.min(w - 1, cx + 3.2 * r); x += step) {
+    const dx = x - cx, dy = y - cy, i = y * w + x;
+    if (dx * dx + dy * dy < 1.2 * r * r) continue;
+    if (M.mask[i]) { if (dy < 0.9 * r) { if (dx < 0) ml++; else mr++; if (dy < 0.6 * r && dy > -0.9 * r && Math.abs(dx) < 2.4 * r) { if (dx < 0) sl++; else sr++; } } } else if (Math.abs(dx) > 1.6 * r) { if (dx < 0) { bl += ub[i]; nl++; } else { br += ub[i]; nr++; } }
+  }
+  const k = Math.PI * r * r / (step * step);
+  o[4] = cl((mr - ml) / k, 1.5); o[5] = cl((sr - sl) / k, 1.5); o[6] = nl > 20 && nr > 20 ? cl(4 * (br / nr - bl / nl), 1.5) : nl > nr ? -0.5 : nr > nl ? 0.5 : 0;
+  return o;
+}
+
+/**
+ * The humeral stem, given the glenosphere and the lateral direction. Glenoid screws and the glenosphere together can
+ * be the most elongated metal on the film and get traced as "the stem": its top is then medial to the centre of the
+ * glenosphere, where no humeral stem starts. Look again in the metal on the humeral side only. Returns the stem as it
+ * was when it is sound, the new one, or null.
+ */
+export function humeralStem(P, M, stem, c, lat) {
+  if (!stem || !lat) return stem;
+  const { w, h } = P, top = (s) => (s.prox[0] - c.cx) * lat / c.r;
+  if (top(stem) >= -0.25 && Math.hypot(stem.prox[0] - c.cx, stem.prox[1] - c.cy) >= 0.5 * c.r) return stem;
+  // The metal search keeps the most conspicuous implant body, here the glenoid one, so the humeral part is usually not
+  // in the mask at all: search again with the dome, and all that is medial to it at its level or above, painted over.
+  if (!P.u) return null;
+  const bone = [], hide = (x, y) => { const dx = (x - c.cx) * lat, dy = y - c.cy; return dx * dx + dy * dy < 1.1 * c.r * c.r || (dx < 0.2 * c.r && dy < 1.3 * c.r); };
+  for (let i = 0; i < P.n; i += 7) if (!M.mask[i] && P.u[i] > 0.02) bone.push(P.u[i]);
+  const tissue = bone.length ? median(bone) : 0.3, u = Float32Array.from(P.u);
+  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) if (hide(x, y)) u[y * w + x] = tissue;
+  const P2 = { ...P, u, ub: gaussianBlur(u, w, h, 1.1) };
+  const M2 = unionMasks(P2, crispMetalMask(P2), watershedMetal(P2)) || metalMask(P2);
+  if (!M2 || !M2.area) return null;
+  addNear(P2, M2); dropLabelBoxes(P2, M2);
+  const s = M2.area ? traceStem(P2, M2) : null;
+  return s && top(s) >= -0.25 && s.len > 1.2 * c.r && s.tip[1] > c.cy + c.r ? { ...s, redone: true } : null;
 }
 
 /**
@@ -1214,6 +1374,17 @@ export function autoLandmarks(img, opts = {}) {
     }
     circle = pick ? { ...pick, alts: circle.alts, sizes: circle.sizes } : null;
   }
+  if (opts.implant === 'reverse' && (circle || M.fraction >= 0.03)) {
+    // The rules above settle whether there is an implant to read; which circle is the glenosphere is a learned choice.
+    // Where the rules found no circle at all it must be more likely than not: a fracture plate is metal too.
+    const c = rankCircles(circleCandidates(P, M, stem, opts), circle);
+    if (c && (circle || c.p >= 0.5)) {
+      log(`learned choice: circle (${c.cx.toFixed(0)},${c.cy.toFixed(0)}) r ${c.r.toFixed(0)}, probability ${c.p.toFixed(2)}${circle ? `; the rules chose (${circle.cx.toFixed(0)},${circle.cy.toFixed(0)}) r ${circle.r.toFixed(0)}` : '; the rules found none'}`);
+      // a stem whose axis passes nowhere near the glenosphere was traced on something else
+      if (stem) c.dropStem = Math.abs((c.cx - stem.tip[0]) * stem.n[0] + (c.cy - stem.tip[1]) * stem.n[1]) > 3 * c.r;
+      circle = c;
+    }
+  }
   if (circle && circle.dropStem) stem = null;
   if (!circle && stem && opts.headFinder) {
     // A head less dense than the stem (some pyrocarbon heads) is not part of the metal mask. Fall back to a
@@ -1234,6 +1405,13 @@ export function autoLandmarks(img, opts = {}) {
   const ref = stem ? stem.prox : [C[0], C[1] + R];
   let ex = C[0] - ref[0], ey = C[1] - ref[1];
   const el = Math.hypot(ex, ey) || 1; ex /= el; ey /= el;
+  const lat = opts.implant === 'reverse' ? Math.sign(sideCues(P, M, stem, circle).reduce((t, v, k) => t + v * SIDE_W[k], 0)) : 0;
+  if (lat && ex * lat > 0) { ex = -lat; ey = 0; }                        // "away from the stem" must point medially
+  if (lat && stem) {
+    const s2 = humeralStem(P, M, stem, circle, lat);
+    if (s2 !== stem) { log(`the stem starts medial to the glenosphere (screws): ${s2 ? `traced again, len ${s2.len.toFixed(0)}` : 'dropped'}`); stem = s2; }
+  }
+  if (lat) log(`lateral is to the ${lat > 0 ? 'right' : 'left'}`);
   // only metal connected to the dome itself counts (baseplate and screws are attached to it; separate bodies are not)
   const cnt = new Map();
   for (let y = Math.max(0, Math.floor(C[1] - 0.7 * R)); y <= Math.min(h - 1, Math.ceil(C[1] + 0.7 * R)); y++) {
@@ -1275,6 +1453,7 @@ export function autoLandmarks(img, opts = {}) {
     // assume the dome faces the stem's proximal end
     let ax = far ? C[0] - fx / far : (stem ? stem.prox[0] - C[0] : 1), ay = far ? C[1] - fy / far : (stem ? stem.prox[1] - C[1] : 0);
     const al = Math.hypot(ax, ay) || 1; ax /= al; ay /= al;
+    if (lat && ax * lat <= 0) { ax = lat; ay = 0; }
     // Refine the direction from the implant's own straight edges: the flat back of the dome where it shows beside
     // the baseplate, and the baseplate's medial edge, are both parallel to the face. (The centroid of the screws
     // alone is off by 15° or more when the screws are not symmetric.)
@@ -1305,10 +1484,11 @@ export function autoLandmarks(img, opts = {}) {
     if (!plausible([ax, ay])) {
       const alts = [fl ? [fl.nx, fl.ny, 'back edge'] : null, pca ? [pca[0], pca[1], 'screw direction'] : null, far ? [C[0] - fx / far, C[1] - fy / far, 'screw centroid'] : null]
         .filter((v) => v && plausible(v));
-      const L0 = stem ? Math.sign(stem.prox[0] - C[0]) || 1 : (ax >= 0 ? 1 : -1);
+      const L0 = lat || (stem ? Math.sign(stem.prox[0] - C[0]) || 1 : (ax >= 0 ? 1 : -1));
       const pick = alts.find((v) => Math.sign(v[0]) === L0) || [L0, 0, 'horizontal (implant orientation not readable)'];
       const l = Math.hypot(pick[0], pick[1]); ax = pick[0] / l; ay = pick[1] / l; how = pick[2];
     }
+    if (lat && ax * lat < 0) { ax = lat; ay = 0; how += ', turned to the lateral side'; }
     log(`axis chosen (${ax.toFixed(2)},${ay.toFixed(2)}) by ${how}`);
     const L = ax >= 0 ? 1 : -1;
     // superior in-face direction

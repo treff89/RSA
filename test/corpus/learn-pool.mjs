@@ -1,8 +1,9 @@
 // Pool newly annotated radiographs into the existing landmark model (src/detect/model.json) without the original
 // annotation set: the shipped model's positions, spreads and templates count as the n films they were learned from,
-// and the new films are added to them. Every new film is scored held-out (leave-one-out over the new films; the
-// shipped model never saw them), against the shipped model as it is, and the best placement method per landmark is
-// re-chosen on those scores.
+// and the new films are added to them. Every new film is scored held-out (leave-one-article-out over the new films;
+// the shipped model never saw them), against the shipped model as it is, and the best placement method per landmark is
+// re-chosen on those scores. A landmark changes only when the gain, with the choice itself made on the other articles,
+// has a 95% interval (bootstrap over articles) below zero. Always pool into a model the new films are not already in.
 //
 //   node test/corpus/learn-pool.mjs --type reverse --root <corpus> --gt a.json,b.json --frames run.jsonl[,run2.jsonl]
 //        [--model src/detect/model.json] [--out pooled.json] [--weight 1] [--only sgt,igr]
@@ -82,6 +83,8 @@ for (const f of gtFiles) for (const [k, v] of Object.entries(JSON.parse(readFile
 const det = {};
 for (const f of runFiles) for (const l of readFileSync(f, 'utf8').trim().split('\n')) { if (!l) continue; const r = JSON.parse(l); det[r.file] = r; }
 
+// films of one article often show the same patient or implant: they are always held out together
+const article = (file) => (/PMC\d+/.exec(file) || [file])[0];
 const circleKey = type === 'reverse' ? 'gs' : 'head';
 const films = [];
 let skipped = { bad: 0, nocircle: 0, noframe: 0, missing: 0 };
@@ -106,7 +109,7 @@ for (const [file, a] of Object.entries(gt)) {
   const tub = [a.pcA, a.gtl, a.gts].find(isPt);
   const F = frames(imp, tub ? Math.sign(tub[0] - imp.centre[0]) : 0);
   if (!F) { skipped.noframe++; continue; }
-  films.push({ file, a, F, detAgree: !!agree });
+  films.push({ file, a, F, art: article(file), detAgree: !!agree });
 }
 console.log(`${type}: ${films.length} usable new films (skipped ${JSON.stringify(skipped)}); shipped model n ${base.n}`);
 for (const f of films) { f.g = load(join(root, f.file)); f.span = intensitySpan(f.g); }
@@ -151,7 +154,7 @@ for (const [id, m] of Object.entries(base.landmarks)) {
     if (m.method === 'template' && m.template) { const r = templateSearch(g, Fr, m); if (r) qs = r.q; }
     else if (m.method === 'outline') { const r = outlineExtreme(g, Fr, m.q, m.sd, m.outline, t.f.span); if (r) qs = r; }
     err.shipped.push(d(qs));
-    const pm = pool(have.filter((r) => r !== t));
+    const pm = pool(have.filter((r) => r.f.art !== t.f.art));
     err.prior.push(d(pm.q));
     if (pm.template) for (const l of LAMBDAS) {
       const r = templateSearch(g, Fr, { ...pm, templates: [], lambda: l }); err[`template:${l}`].push(d(r ? r.q : pm.q));
@@ -161,11 +164,32 @@ for (const [id, m] of Object.entries(base.landmarks)) {
   }
   const cands = Object.keys(err).filter((k) => k !== 'shipped' && err[k].length);
   const best = cands.reduce((b, k) => (score(err[k]) < score(err[b]) ? k : b), 'prior');
-  if (score(err.shipped) <= score(err[best]) + 0.02) {
+  // what the choice itself is worth: for each article, choose the method on the other articles' films only
+  const choose = (idx) => {
+    const sc = (k) => score(idx.map((i) => err[k][i]));
+    const b = cands.reduce((x, k) => (sc(k) < sc(x) ? k : x), 'prior');
+    return sc('shipped') <= sc(b) + 0.02 ? 'shipped' : b;
+  };
+  const arts = [...new Set(have.map((r) => r.f.art))], nested = new Array(have.length);
+  for (const x of arts) {
+    const k = choose(have.map((r, i) => i).filter((i) => have[i].f.art !== x));
+    have.forEach((r, i) => { if (r.f.art === x) nested[i] = err[k][i]; });
+  }
+  // article bootstrap of the change in median error (nested choice minus shipped)
+  let seed = 7; const rnd = () => (seed = (seed * 48271) % 2147483647) / 2147483647;
+  const byArt = arts.map((x) => have.map((r, i) => i).filter((i) => have[i].f.art === x)), diffs = [];
+  for (let b = 0; b < 2000; b++) {
+    const idx = arts.flatMap(() => byArt[Math.floor(rnd() * byArt.length)]);
+    diffs.push(med(idx.map((i) => nested[i])) - med(idx.map((i) => err.shipped[i])));
+  }
+  diffs.sort((a, b) => a - b);
+  const ci = [diffs[50], diffs[1949]], nst = { median: med(nested), p75: q75(nested), ci };
+  console.log(`  ${id.padEnd(4)} n ${have.length} (${arts.length} articles): nested ${nst.median.toFixed(2)} (p75 ${nst.p75.toFixed(2)}) vs shipped ${med(err.shipped).toFixed(2)} (p75 ${q75(err.shipped).toFixed(2)}); change ${(nst.median - med(err.shipped)).toFixed(2)}, 95% CI ${ci.map((v) => v.toFixed(2)).join(' to ')}`);
+  if (score(err.shipped) <= score(err[best]) + 0.02 || ci[1] >= 0) {     // no gain, or one that chance could explain
     // the shipped landmark already does as well on films it never saw: keep it untouched
     out.landmarks[id] = m;
-    console.log(`  ${id.padEnd(4)} n ${have.length}: shipped ${med(err.shipped).toFixed(2)} (p75 ${q75(err.shipped).toFixed(2)}) beats pooled ${best} ${med(err[best]).toFixed(2)} (p75 ${q75(err[best]).toFixed(2)}) → kept as shipped`);
-    report.push({ id, n: have.length, shipped: [med(err.shipped), q75(err.shipped)], pooled: [med(err[best]), q75(err[best])], method: 'shipped' });
+    console.log(`  ${id.padEnd(4)} n ${have.length}: shipped ${med(err.shipped).toFixed(2)} (p75 ${q75(err.shipped).toFixed(2)}) not beaten beyond chance by pooled ${best} ${med(err[best]).toFixed(2)} (p75 ${q75(err[best]).toFixed(2)}) → kept as shipped`);
+    report.push({ id, n: have.length, shipped: [med(err.shipped), q75(err.shipped)], pooled: [med(err[best]), q75(err[best])], method: 'shipped', nested: nst });
     continue;
   }
   const full = pool(have);
@@ -180,7 +204,7 @@ for (const [id, m] of Object.entries(base.landmarks)) {
   out.landmarks[id] = nm;
   const line = `  ${id.padEnd(4)} n ${have.length}: shipped ${med(err.shipped).toFixed(2)} (p75 ${q75(err.shipped).toFixed(2)}) | pooled prior ${med(err.prior).toFixed(2)} | ${LAMBDAS.map((l) => `t${l} ${med(err[`template:${l}`]).toFixed(2)}${MIX ? `/m ${med(err[`mix:${l}`]).toFixed(2)}` : ''}`).join(' ')}${err.outline.length ? ` | outline ${med(err.outline).toFixed(2)}` : ''} → ${best} ${med(err[best]).toFixed(2)} (p75 ${q75(err[best]).toFixed(2)})`;
   console.log(line);
-  report.push({ id, n: have.length, shipped: [med(err.shipped), q75(err.shipped)], pooled: [med(err[best]), q75(err[best])], method: best });
+  report.push({ id, n: have.length, shipped: [med(err.shipped), q75(err.shipped)], pooled: [med(err[best]), q75(err[best])], method: best, nested: nst });
 }
 // lines (supraspinatus fossa): pooled medial / lateral end positions
 for (const [id, l0] of Object.entries(base.lines || {})) {
