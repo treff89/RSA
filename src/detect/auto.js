@@ -406,8 +406,8 @@ function crispMetalMask(P, log = () => {}) {
  *   markers. Each candidate region is then judged on its own: a crisp outline, uniform inside, brighter than its
  *   surroundings, not hugging the border. Accepted regions that touch merge into one implant.
  */
-function watershedMetal(P, log = () => {}) {
-  const { u, ub, w, h, n } = P;
+function watershedMetal(P, log = () => {}, { q = 85, flat = 1, smooth = 0 } = {}) {
+  const { ub, w, h, n } = P, u = smooth ? gaussianBlur(P.u, w, h, smooth) : P.u;
   const r = Math.max(2, Math.round(Math.min(w, h) / 160));
   const u2 = new Float32Array(n);
   for (let i = 0; i < n; i++) u2[i] = u[i] * u[i];
@@ -416,9 +416,9 @@ function watershedMetal(P, log = () => {}) {
   const field = [];
   for (let i = 0; i < n; i++) if (u[i] > 0.03) field.push(i);
   if (field.length < 0.05 * n) return null;
-  const [q50, q85] = percentiles(Float32Array.from(field, (i) => m1[i]), [50, 85]);
+  const [q50, q85] = percentiles(Float32Array.from(field, (i) => m1[i]), [50, q]);
   const [s50] = percentiles(Float32Array.from(field, (i) => sdOf(i)), [50]);
-  const sdMax = Math.max(0.012, 0.6 * s50);
+  const sdMax = flat * Math.max(0.012, 0.6 * s50);
   const fb = new Uint8Array(n);
   for (const i of field) if (m1[i] >= q85 && sdOf(i) <= sdMax) fb[i] = 1;
   const cc = connectedComponents(fb, w, h, 8);
@@ -481,6 +481,7 @@ function watershedMetal(P, log = () => {}) {
   for (let j = 1; j < cands.length; j++) {
     const S = stats[j];
     if (S.A < 0.003 * field.length || S.out < 12) continue;
+    if (S.crisp / S.out < 0.55 || S.edge >= 0.15 * (w + h)) continue;     // fails below whatever its brightness: skip the slow part
     const ins = Float32Array.from(S.ins);
     if (ins.length < 20) continue;
     const [p10, p50, p90] = percentiles(ins, [10, 50, 90]);
@@ -957,10 +958,10 @@ export function circleCandidates(P, M, stem, opts = {}) {
 
 /**
  * The glenosphere among circleCandidates(), by weights learned from annotated reverse films (circle-rank.json; a
- * conditional logit). Scored on articles left out of the fit, it finds the glenosphere on 84% of films where the
- * rules (arc length x fill x position on the stem) found 67%. `hand`: the rules' choice, kept among the alternatives.
- * p is the probability mass on this circle and its near-duplicates; the score puts p = 0.7 (above it 95% were right,
- * below it 72%) at the 0.6 under which the app asks the reader to check the circle.
+ * conditional logit). On 85 films annotated after it was fixed it found the glenosphere on 72%, where the rules (arc
+ * length x fill x position on the stem) found 60%; refitting with those films added did not improve it. `hand`: the
+ * rules' choice, kept among the alternatives. p is the probability mass on this circle and its near-duplicates; the
+ * score puts p = 0.7 (above it 88% were right on those films) at the 0.6 under which the app asks the reader to check.
  */
 export function rankCircles(cands, hand = null) {
   if (!cands.length) return null;
@@ -1317,11 +1318,30 @@ function headLandmarks(P, M, c, stem, L, isImplant) {
  *   null when no implant is found (the caller then falls back to the native-shoulder path).
  */
 export function autoLandmarks(img, opts = {}) {
+  const a = readImplant(img, opts);
+  if (a || opts.implant !== 'reverse' || opts.metal) return a;
+  return readImplant(img, { ...opts, metal: LOOSE, status: null });
+}
+
+// Second look at a reverse film on which nothing was read. The normal search starts from metal that is among the
+// brightest 15% of the film and almost perfectly even; a glenosphere a little darker than the ribs, or grainy, is never
+// considered. This one starts from the brightest 40%, twice as uneven, on a smoothed film. It also takes smooth bone for
+// metal, so it counts only where it fills 5% of the film (37 films of bone alone: at most 3.8%; implants: median 11%) and
+// the circle is more likely right than not; the reader is always asked to check it.
+// Its stem must also be slimmer than a humeral shaft is beside the head: width under 0.85 of the radius (right readings
+// 0.37-0.64, but for one; the shaft of a smooth, drawn humerus 1.03 or more).
+const LOOSE = { q: 60, flat: 2, smooth: 2, share: 0.05, score: 0.5, shaft: 0.85 };
+
+function readImplant(img, opts) {
   const P = prepare(img);
   if (P.flat) return null;
   const log = opts.trace || (() => {});
   let M;
   if (opts.metal === 'watershed') M = watershedMetal(P, log);
+  else if (opts.metal && opts.metal.q) {
+    M = watershedMetal(P, log, opts.metal);
+    if (!M || M.fraction < (opts.metal.share || 0)) { log('second look: no implant'); return null; }
+  }
   else if (opts.metal === 'crisp') M = crispMetalMask(P, log);
   else M = unionMasks(P, crispMetalMask(P, log), watershedMetal(P, log), log);
   M = M || metalMask(P, log) || flatMetalMask(P, log);
@@ -1378,6 +1398,15 @@ export function autoLandmarks(img, opts = {}) {
     // The rules above settle whether there is an implant to read; which circle is the glenosphere is a learned choice.
     // Where the rules found no circle at all it must be more likely than not: a fracture plate is metal too.
     const c = rankCircles(circleCandidates(P, M, stem, opts), circle);
+    const again = opts.metal && opts.metal.share;
+    if (again) {
+      circle = null;
+      if (c && stem && stem.wd > opts.metal.shaft * c.r) { log('second look: a humeral shaft, not a stem'); return null; }
+    }
+    // Hardly any metal on the film: a label disc or a bright scrap at the edge of a film of bone, not an implant (none of
+    // 296 films read correctly had under 1.5%; five of six misread films of bone did). A little more: ask for a check.
+    else if (M.fraction < 0.015) { log('too little metal for an implant'); return null; }
+    if (c && (again || M.fraction < 0.03)) c.score = Math.min(c.score, LOOSE.score);
     if (c && (circle || c.p >= 0.5)) {
       log(`learned choice: circle (${c.cx.toFixed(0)},${c.cy.toFixed(0)}) r ${c.r.toFixed(0)}, probability ${c.p.toFixed(2)}${circle ? `; the rules chose (${circle.cx.toFixed(0)},${circle.cy.toFixed(0)}) r ${circle.r.toFixed(0)}` : '; the rules found none'}`);
       // a stem whose axis passes nowhere near the glenosphere was traced on something else

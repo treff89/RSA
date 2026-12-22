@@ -1,6 +1,8 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { rankCircles, sideCues, humeralStem, CIRCLE_FEATURES, SIDE_CUES } from '../../src/detect/auto.js';
+import { autoLandmarks } from '../../src/detect/auto.js';
+import { makePhantom } from '../../src/sample/xray-phantom.js';
 import RANK from '../../src/detect/circle-rank.json' with { type: 'json' };
 
 // a plausible glenosphere, then the same candidate with some features changed
@@ -52,4 +54,27 @@ test('a stem that starts on the humeral side is left alone; screws traced as a s
   assert.equal(humeralStem(P, M, real, c, 1), real);
   const screws = { prox: [30, 50], tip: [95, 70], d: [-0.95, -0.3], n: [0.3, -0.95], len: 68, wd: 8 };
   assert.equal(humeralStem(P, M, screws, c, 1), null, 'nothing else to trace on an empty film');
+});
+
+test('a pre-op film opened as reverse: neither smooth bone nor a printed label disc is read as an implant', () => {
+  const film = makePhantom({ kind: 'native', side: 'R', seed: 12, width: 600, height: 740, mmPerPx: 0.45 }).image;
+  const labelled = { ...film, data: Float32Array.from(film.data) }, top = labelled.data.reduce((a, b) => Math.max(a, b), 0);
+  for (let y = 0; y < film.height; y++) for (let x = 0; x < film.width; x++) {
+    if (Math.hypot(x - 545, y - 685) < 28) labelled.data[y * film.width + x] = Math.abs(x - 545) < 4 && Math.abs(y - 685) < 14 ? 0 : top;
+  }
+  for (const im of [film, labelled]) {
+    const r = autoLandmarks(im, { implant: 'reverse' });
+    assert.ok(!r || r.confidence < 0.6, 'never without asking for a check');
+    assert.equal(r, null);
+  }
+});
+
+test('a reverse film with grainy, dimmer metal is still read', () => {
+  const ph = makePhantom({ kind: 'reverse', side: 'R', seed: 1, width: 600, height: 740, mmPerPx: 0.45 }), t = ph.truth.glenosphere;
+  let q = 7; const rnd = () => { q = (Math.imul(q, 1664525) + 1013904223) >>> 0; return q / 4294967296; };
+  const top = ph.image.data.reduce((a, b) => Math.max(a, b), 0);
+  const data = Float32Array.from(ph.image.data, (v) => Math.max(0, (v > 0.6 * top ? 0.8 * v : v) + (rnd() + rnd() + rnd() - 1.5) * 0.12 * top * (v > 0.03 * top ? 1 : 0)));
+  const r = autoLandmarks({ ...ph.image, data }, { implant: 'reverse' });
+  assert.ok(r && r.kind === 'reverse');
+  assert.ok(Math.hypot(r.reverse.glenosphere.cx - t.cx, r.reverse.glenosphere.cy - t.cy) < 0.15 * t.r);
 });

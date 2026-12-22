@@ -82,18 +82,21 @@ analysed as that type. On a radiograph **every landmark is placed automatically*
   convex arc of the metal outline that is anatomically placed (beyond the stem for a glenosphere, on it for a head);
   when the outline is lobed (a lateralised glenosphere overlapped by the humeral tray) a looser second search is
   made and the result flagged low-confidence. On reverse films the choice among the candidate circles, and which side
-  is lateral, are learned (`src/detect/circle-rank.json`): with whole articles held out, the right glenosphere was
-  chosen on 84% of 261 annotated published films, against 67% for the earlier rules. A "stem" that starts medial to
-  the glenosphere is really the glenoid screws, and is searched for again on the humeral side. When the app does not ask you to
-  check the circle it was right about 95% of the time; when it does, about 7 times in 10.
+  is lateral, are learned (`src/detect/circle-rank.json`). On 85 published films annotated only afterwards it chose the
+  right glenosphere on 72%, against 60% for the earlier rules; when the app does not ask you to check the circle it was
+  right on 88% of them. (Cross-validation on the films it was developed on had suggested 84% and 95%: too
+  optimistic.) A "stem" that starts medial to the glenosphere is really the glenoid screws, and is searched for again on
+  the humeral side. When nothing is read, a second, more tolerant metal search looks for a glenosphere that is grainy
+  or a little darker than the ribs; what it finds is always offered for checking. A film with hardly any metal on it
+  (under 1.5%) is not read as an implant. Glenospheres of polyethylene cannot be measured: place the circle by hand.
   The glenosphere face comes from the implant's own straight back edge.
 * **Bony landmarks are learned.** Positions of the acromion, glenoid rim, tuberosity, fossa floor and best-fit-circle
   points were learned from annotated radiographs, relative to the implant (`src/detect/model.json`, written by
   `test/corpus/learn.mjs`). Each landmark uses whichever method scored best in leave-one-out testing: its learned
   position, a search for its learned local appearance, or the extreme point of the bony outline nearby. In December
-  2026 about 260 more reverse films were annotated and scored against the model (`test/corpus/learn-pool.mjs`; whole
+  2026 about 330 more reverse films were annotated and scored against the model (`test/corpus/learn-pool.mjs`; whole
   articles held out, so films of one patient never help each other). Only the acromion undersurface improved beyond
-  chance (median error 0.46 → 0.34 glenosphere radii on 183 films, 95% interval of the change −0.16 to −0.08); the
+  chance (median error 0.46 → 0.34 glenosphere radii on 266 films, 95% interval of the change −0.16 to −0.09); the
   other landmarks were already as good and are unchanged. They are
   drawn dashed and listed as "Estimated — check"; measurements resting on them are **provisional** until confirmed.
 * **Correct the implant and the rest follows.** Dragging or re-placing the glenosphere, its face, the head or the
