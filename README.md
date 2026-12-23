@@ -301,7 +301,7 @@ npm run e2e
 Pushing to `main` runs the tests and publishes `dist/` to the `gh-pages` branch (Settings → Pages → Deploy from a
 branch → `gh-pages` / root).
 
-MIT licence.
+Licence: [GNU Affero General Public License v3.0](LICENSE) (AGPL-3.0). Third-party parts keep their own licences.
 
 ## Image credits
 
@@ -311,4 +311,4 @@ Krifter RM et al. (CC BY 2.0). The angle diagram is Figure 1 of Yanagi E, Hiraka
 comparison of humeral and glenoid lateralization and distalization between onlay and inlay reverse total shoulder
 arthroplasty designs in Japanese shoulders. J Shoulder Elbow Arthroplasty 2026;10:100045
 (doi:10.1016/j.jsea.2026.100045), CC BY 4.0, unchanged. All are in `src/app/static/img/` under those licences, not
-the MIT licence of the code. The training corpus itself is not redistributed.
+the AGPL-3.0 licence of the code. The training corpus itself is not redistributed.
